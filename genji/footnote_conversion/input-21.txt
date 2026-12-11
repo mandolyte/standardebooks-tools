@@ -1,0 +1,43 @@
+			<div class="footnote" role="doc-endnotes">
+				<ul class="footnote_items">
+					<li id="Footnote55"><a class="fnanchor pginternal" href="#FNanchor55" role="doc-backlink">55</a> Genji is now 33.</li>
+					<li id="Footnote56"><a class="fnanchor pginternal" href="#FNanchor56" role="doc-backlink">56</a> In the 4th month.</li>
+					<li id="Footnote57"><a class="fnanchor pginternal" href="#FNanchor57" role="doc-backlink">57</a> The laurel and the hollyhock form the garlands worn by worshippers at this festival.</li>
+					<li id="Footnote58"><a class="fnanchor pginternal" href="#FNanchor58" role="doc-backlink">58</a> Her mourning was of dark blue wistaria-colour.</li>
+					<li id="Footnote59"><a class="fnanchor pginternal" href="#FNanchor59" role="doc-backlink">59</a> Her period of mourning is almost over. There is a play of words; <dfn>fuji</dfn> = wistaria, and <dfn>fuchi</dfn> = pool.</li>
+					<li id="Footnote60"><a class="fnanchor pginternal" href="#FNanchor60" role="doc-backlink">60</a> The presents of gay clothing which are customarily made to a person who has just emerged from a period of mourning.</li>
+					<li id="Footnote61"><a class="fnanchor pginternal" href="#FNanchor61" role="doc-backlink">61</a> The professors speak in a mixture of antiquated Japanese and classical Chinese the effect of which I do not attempt to reproduce.</li>
+					<li id="Footnote62"><a class="fnanchor pginternal" href="#FNanchor62" role="doc-backlink">62</a> See my <cite>Nō Plays</cite>, p. 15 seq.</li>
+					<li id="Footnote63"><a class="fnanchor pginternal" href="#FNanchor63" role="doc-backlink">63</a> In eight lines.</li>
+					<li id="Footnote64"><a class="fnanchor pginternal" href="#FNanchor64" role="doc-backlink">64</a> Like Chʻe Yün and Sun Kʻang, two Chinese scholars who had not money enough to buy candles (4th century A.D.).</li>
+					<li id="Footnote65_66"><a class="fnanchor pginternal" href="#FNanchor65" role="doc-backlink">65</a>, <a class="fnanchor pginternal" href="#FNanchor66" role="doc-backlink">66</a> By Ssu-ma Chʻien, 1st century B.C., a book somewhat longer than Gibbon’s <cite>Decline and Fall</cite>; by far the most distinguished Chinese historical work.</li>
+					<li id="Footnote67"><a class="fnanchor pginternal" href="#FNanchor67" role="doc-backlink">67</a> The eldest daughter of Tō no Chūjō.</li>
+					<li id="Footnote68"><a class="fnanchor pginternal" href="#FNanchor68" role="doc-backlink">68</a> Murasaki’s father, who was anxious to place his younger daughter at Court.</li>
+					<li id="Footnote69"><a class="fnanchor pginternal" href="#FNanchor69" role="doc-backlink">69</a> See vol. ii, p. 86. The rhyme-words at the end of the verses were covered and the competitors had to guess them.</li>
+					<li id="Footnote70"><a class="fnanchor pginternal" href="#FNanchor70" role="doc-backlink">70</a> His first wife was a daughter of the Minister of the Right.</li>
+					<li id="Footnote71"><a class="fnanchor pginternal" href="#FNanchor71" role="doc-backlink">71</a> Akikonomu.</li>
+					<li id="Footnote72"><a class="fnanchor pginternal" href="#FNanchor72" role="doc-backlink">72</a> Kumoi.</li>
+					<li id="Footnote73"><a class="fnanchor pginternal" href="#FNanchor73" role="doc-backlink">73</a> The ex-Emperor Suzaku’s little son.</li>
+					<li id="Footnote74"><a class="fnanchor pginternal" href="#FNanchor74" role="doc-backlink">74</a> Using “major” and “minor” as translations of <i>Yō</i> and <i>In</i>. The six strings were tuned to the 1st, 5th, 9th, and 3rd, 7th, 11th, semitones of the diatonic scale.</li>
+					<li id="Footnote75"><a class="fnanchor pginternal" href="#FNanchor75" role="doc-backlink">75</a> “Some such sorrow as mine they too must know, the wild-geese that with sorrowful cry trail through the country of the clouds.”</li>
+					<li id="Footnote76"><a class="fnanchor pginternal" href="#FNanchor76" role="doc-backlink">76</a> A sister of Kōkiden.</li>
+					<li id="Footnote77"><a class="fnanchor pginternal" href="#FNanchor77" role="doc-backlink">77</a> Of Akikonomu as Empress.</li>
+					<li id="Footnote78"><a class="fnanchor pginternal" href="#FNanchor78" role="doc-backlink">78</a> Kumoi’s mother.</li>
+					<li id="Footnote79"><a class="fnanchor pginternal" href="#FNanchor79" role="doc-backlink">79</a> With Fujitsubo, his father’s concubine.</li>
+					<li id="Footnote80"><a class="fnanchor pginternal" href="#FNanchor80" role="doc-backlink">80</a> There is a legend which tells how certain dancing-maidens took the fancy of the gods and were snatched up to the sky.</li>
+					<li id="Footnote81"><a class="fnanchor pginternal" href="#FNanchor81" role="doc-backlink">81</a> Koremitsu’s daughter.</li>
+					<li id="Footnote82"><a class="fnanchor pginternal" href="#FNanchor82" role="doc-backlink">82</a> See vol. ii, pp. 96 and 129.</li>
+					<li id="Footnote83"><a class="fnanchor pginternal" href="#FNanchor83" role="doc-backlink">83</a> 804⁠–⁠872 A.D.</li>
+					<li id="Footnote84"><a class="fnanchor pginternal" href="#FNanchor84" role="doc-backlink">84</a> See vol. i, p. 239 seq.</li>
+					<li id="Footnote85"><a class="fnanchor pginternal" href="#FNanchor85" role="doc-backlink">85</a> Allusion to the death of the old Emperor, Genji’s and Suzaku’s father.</li>
+					<li id="Footnote86"><a class="fnanchor pginternal" href="#FNanchor86" role="doc-backlink">86</a> The song and dance “<cite class="normal">Warbling of the Spring Nightingales</cite>” are attributed to the mythical Chinese Emperor Yao, 3rd millennium B.C.</li>
+					<li id="Footnote87"><a class="fnanchor pginternal" href="#FNanchor87" role="doc-backlink">87</a> See above, p. <a class="pginternal" href="#Page_45">45</a>.</li>
+					<li id="Footnote88"><a class="fnanchor pginternal" href="#FNanchor88" role="doc-backlink">88</a> A <dfn>machi</dfn> is 119 yards.</li>
+					<li id="Footnote89"><a class="fnanchor pginternal" href="#FNanchor89" role="doc-backlink">89</a> The points of the compass indicated by these animal designations are, successively S.W., S.E., N.E., N.W. Houses were planned with reference to Chinese astrological conceptions.</li>
+					<li id="Footnote90"><a class="fnanchor pginternal" href="#FNanchor90" role="doc-backlink">90</a> Used for residence during the Kamo Festival.</li>
+					<li id="Footnote91"><a class="fnanchor pginternal" href="#FNanchor91" role="doc-backlink">91</a> Plucked on the 5th day of the 5th month.</li>
+					<li id="Footnote92"><a class="fnanchor pginternal" href="#FNanchor92" role="doc-backlink">92</a> <i>Quercus dentata</i>.</li>
+					<li id="Footnote93"><a class="fnanchor pginternal" href="#FNanchor93" role="doc-backlink">93</a> Lasts for a week, centring round the autumnal equinox. The Further Shore is Nirvāna, to which Buddha carries us in the Ship of Salvation. The festival is peculiar to Japan.</li>
+					<li id="Footnote94"><a class="fnanchor pginternal" href="#FNanchor94" role="doc-backlink">94</a> Goddess of the autumn; here compared to Akikonomu. The secondary meaning is “You must be more civil to Akikonomu now that she is Empress.”</li>
+				</ul>
+			</div>

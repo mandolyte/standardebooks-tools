@@ -1,0 +1,124 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"regexp"
+	"strconv"
+	"strings"
+)
+
+// Regex to capture everything between </a> and </li>
+// Handles optional leading whitespace and captures the note body.
+var liRegex = regexp.MustCompile(`(?s)<li[^>]*>.*?<a[^>]*>.*?</a>\s*(.*?)\s*</li>`)
+
+func prompt(reader *bufio.Reader, text string) string {
+	fmt.Print(text)
+	input, err := reader.ReadString('\n')
+	if err != nil && len(input) == 0 {
+		fmt.Fprintf(os.Stderr, "Error reading input: %v\n", err)
+		os.Exit(1)
+	}
+	return strings.TrimSpace(input)
+}
+
+func main() {
+	reader := bufio.NewReader(os.Stdin)
+
+	// 1. Prompt for inputs
+	inputFilename := prompt(reader, "Enter input filename: ")
+	if inputFilename == "" {
+		fmt.Fprintln(os.Stderr, "Error: input filename is required.")
+		os.Exit(1)
+	}
+
+	outputFilename := prompt(reader, "Enter output filename: ")
+	if outputFilename == "" {
+		fmt.Fprintln(os.Stderr, "Error: output filename is required.")
+		os.Exit(1)
+	}
+
+	startNumStr := prompt(reader, "Enter starting note number: ")
+	if startNumStr == "" {
+		fmt.Fprintln(os.Stderr, "Error: starting note number is required.")
+		os.Exit(1)
+	}
+	startNum, err := strconv.Atoi(startNumStr)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error: starting note number must be an integer: %v\n", err)
+		os.Exit(1)
+	}
+
+	chapterNumStr := prompt(reader, "Enter chapter number: ")
+	if chapterNumStr == "" {
+		fmt.Fprintln(os.Stderr, "Error: chapter number is required.")
+		os.Exit(1)
+	}
+	chapterNum, err := strconv.Atoi(chapterNumStr)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error: chapter number must be an integer: %v\n", err)
+		os.Exit(1)
+	}
+
+	// 2. Open input file
+	inputFile, err := os.Open(inputFilename)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error opening input file: %v\n", err)
+		os.Exit(1)
+	}
+	defer inputFile.Close()
+
+	// 3. Create output file
+	outputFile, err := os.Create(outputFilename)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error creating output file: %v\n", err)
+		os.Exit(1)
+	}
+	defer outputFile.Close()
+
+	writer := bufio.NewWriter(outputFile)
+	scanner := bufio.NewScanner(inputFile)
+
+	currentNoteNum := startNum
+
+	// 4. Process line-by-line
+	for scanner.Scan() {
+		line := strings.TrimSpace(scanner.Text())
+		if line == "" {
+			continue
+		}
+
+		matches := liRegex.FindStringSubmatch(line)
+		if len(matches) > 1 {
+			noteText := strings.TrimSpace(matches[1])
+
+			output := fmt.Sprintf(
+				"<li id=\"note-%d\">\n\t<p>%s <a href=\"chapter-%d.xhtml#noteref-%d\" epub:type=\"backlink\">↩</a></p>\n</li>\n",
+				currentNoteNum,
+				noteText,
+				chapterNum,
+				currentNoteNum,
+			)
+
+			if _, err := writer.WriteString(output); err != nil {
+				fmt.Fprintf(os.Stderr, "Error writing to output file: %v\n", err)
+				os.Exit(1)
+			}
+
+			currentNoteNum++
+		}
+	}
+
+	if err := scanner.Err(); err != nil {
+		fmt.Fprintf(os.Stderr, "Error reading input file: %v\n", err)
+		os.Exit(1)
+	}
+
+	if err := writer.Flush(); err != nil {
+		fmt.Fprintf(os.Stderr, "Error flushing output buffer: %v\n", err)
+		os.Exit(1)
+	}
+
+	fmt.Printf("Successfully converted %d note(s) into %s\n", currentNoteNum-startNum, outputFilename)
+}
