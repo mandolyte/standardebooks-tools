@@ -1,0 +1,16 @@
+					<tr>
+						<td class="leftt smcap">Aoi, Princess</td>
+						<td class="leftt">Genji’s wife.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Asagao, Princess</td>
+						<td class="leftt">Daughter of Prince Momozono. Courted in vain by Genji from his 17th year onward.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Emperor, The</td>
+						<td class="leftt">Genji’s father.</td>
+					</tr>
+                    <tr>
+						<td class="leftt smcap">Murasaki</td>
+						<td class="leftt">Child of Prince Hyōbukyō. Adopted by Genji. Becomes his second wife.</td>
+                    </tr>                    

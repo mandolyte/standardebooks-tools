@@ -1,0 +1,561 @@
+					<tr>
+						<td class="leftt smcap">Aoi, Princess</td>
+						<td class="leftt">Genji’s wife.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Asagao, Princess</td>
+						<td class="leftt">Daughter of Prince Momozono. Courted in vain by Genji from his 17th year onward.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Emperor, The</td>
+						<td class="leftt">Genji’s father.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Fujitsubo</td>
+						<td class="leftt">The Emperor’s consort. Loved by Genji. Sister of Prince Hyōbukyō; aunt of Murasaki.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Genji, Prince</td>
+						<td class="leftt">Son of the Emperor and his concubine Kiritsubo.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Hyōbukyō, Prince</td>
+						<td class="leftt">Brother of Fujitsubo; father of Murasaki.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Iyo no Suke</td>
+						<td class="leftt">Husband of Utsusemi.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Ki no Kami</td>
+						<td class="leftt">Son of Iyo no Kami, also called Iyo no Suke.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Kiritsubo</td>
+						<td class="leftt">Concubine of the Emperor; Genji’s mother.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Kōkiden</td>
+						<td class="leftt">The Emperor’s original consort; later supplanted by Kiritsubo and Fujitsubo successively.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Koremitsu</td>
+						<td class="leftt">Genji’s retainer.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Left, Minister of the</td>
+						<td class="leftt">Father of Aoi.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Momozono, Prince</td>
+						<td class="leftt">Father of Princess Asagao.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Murasaki</td>
+						<td class="leftt">Child of Prince Hyōbukyō. Adopted by Genji. Becomes his second wife.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Myōbu</td>
+						<td class="leftt">A young Court lady who introduces Genji to Princess Suyetsumuhana.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Nokiba no Ogi</td>
+						<td class="leftt">Ki no Kami’s sister.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Oborozukiyo, Princess</td>
+						<td class="leftt">Sister of Kōkiden.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Ōmyōbu</td>
+						<td class="leftt">Fujitsubo’s maid.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Right, Minister of the</td>
+						<td class="leftt">Father of Kōkiden.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Rokujō, Princess</td>
+						<td class="leftt">Widow of the Emperor’s brother, Prince Zembō. Genji’s mistress from his 17th year onward.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Shōnagon</td>
+						<td class="leftt">Murasaki’s nurse.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Suyetsumuhana, Princess</td>
+						<td class="leftt">Daughter of Prince Hitachi. A timid and eccentric lady.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Tō no Chūjō</td>
+						<td class="leftt">Genji’s brother-in-law and great friend.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Ukon</td>
+						<td class="leftt">Yūgao’s maid.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Utsusemi</td>
+						<td class="leftt">Wife of the provincial governor, Iyo no Suke. Courted by Genji.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Yūgao</td>
+						<td class="leftt">Mistress first of Tō no Chūjō then of Genji. Dies bewitched.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Akashi, Lady of</td>
+						<td class="leftt">Daughter of the old recluse of Akashi.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Akikonomu, Lady</td>
+						<td class="leftt">Vestal Virgin at Ise; daughter of Rokujō.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Aoi, Princess</td>
+						<td class="leftt">Genji’s first wife.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Asagao, Princess</td>
+						<td class="leftt">Genji’s first-cousin; courted by him in vain.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Chūjō</td>
+						<td class="leftt">Short for “Tō no Chūjō.”</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Chūjō, Lady</td>
+						<td class="leftt">Tō no Chūjō’s daughter by his legitimate wife.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Chūnagon</td>
+						<td class="leftt">Maid to Oborozuki.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Emperor, The Old</td>
+						<td class="leftt">Genji’s father.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Fujitsubo</td>
+						<td class="leftt">The Old Emperor’s consort; loved by Genji.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Genji, Prince</td>
+						<td class="leftt">The Old Emperor’s son by a concubine.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Gosechi, Lady</td>
+						<td class="leftt">Dancer at the winter festival; admired by Genji.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Hyōbukyō, Prince</td>
+						<td class="leftt">Fujitsubo’s brother; Murasaki’s father.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Iyo no Suke</td>
+						<td class="leftt">Husband of Utsusemi.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Jijū</td>
+						<td class="leftt">Maid to Suyetsumu.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Jōkyōden, Lady</td>
+						<td class="leftt">Consort of Suzaku.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Ki no Kami</td>
+						<td class="leftt">Son of Iyo no Suke by his first wife.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Kōkiden</td>
+						<td class="leftt">Original consort of the Old Emperor; supplanted first by Genji’s mother, then by Fujitsubo.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Koremitsu</td>
+						<td class="leftt">Retainer to Genji.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Murasaki</td>
+						<td class="leftt">Genji’s second wife.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Oborozukiyo, Princess</td>
+						<td class="leftt">Younger sister of Kōkiden.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Ōmyōbu</td>
+						<td class="leftt">Maid to Fujitsubo.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Reikeiden</td>
+						<td class="leftt">Lady-in-waiting at the Old Emperor’s Court.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Reikeiden, Princess</td>
+						<td class="leftt">Niece of Kōkiden.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Rokujō, Princess</td>
+						<td class="leftt">Widow of the Old Emperor’s brother.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Ryōzen, Emperor</td>
+						<td class="leftt">Son of Genji and Fujitsubo; successor to Suzaku.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Shōnagon</td>
+						<td class="leftt">Murasaki’s old nurse.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Sochi no Miya, Prince</td>
+						<td class="leftt">Genji’s half-brother.</td>
+					</tr>
+					<tr>
+						<td class="leftt"><span class="smcap">Suyetsumu, Lady</span> (Suyetsumuhana)</td>
+						<td class="leftt">Daughter of Prince Hitachi; the red-nosed lady.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Suzaku, Emperor</td>
+						<td class="leftt">Genji’s half-brother; successor to the Old Emperor.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Tō no Chūjō</td>
+						<td class="leftt">Brother of Genji’s first wife, Lady Aoi.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Ukon no Jō (Ukon)</td>
+						<td class="leftt">Faithful retainer to Genji; brother of Ki no Kami.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Utsusemi</td>
+						<td class="leftt">Wife of Iyo no Suke. Courted by Genji.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Village of Falling Flowers, Lady from the</td>
+						<td class="leftt">Sister of Reikeiden; protected by Genji.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Akashi, Lady of</td>
+						<td class="hang1 tdlt">Brought back by Genji from his place of exile.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Akashi, Princess</td>
+						<td class="hang1 tdlt">Daughter of the above.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Akikonomu</td>
+						<td class="hang1 tdlt">Daughter of Rokujō. Consort of the Emperor Ryōzen.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Aoi</td>
+						<td class="hang1 tdlt">Genji’s first wife. Her death is recorded at the end of <abbr>Vol.</abbr> I.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Asagao, Princess</td>
+						<td class="hang1 tdlt">Courted by Genji.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Chūjō, Lady</td>
+						<td class="hang1 tdlt">Daughter of Tō no Chūjō. Concubine of the Emperor Ryōzen.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Chūjō no Omoto</td>
+						<td class="hang1 tdlt">Maid in service of Higekuro.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Crown Prince, The</td>
+						<td class="hang1 tdlt">Son of Suzaku. Afterward ascends the Throne. “The New Emperor.”</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Emperor, The New</td>
+						<td class="hang1 tdlt">See <b class="italic">Crown Prince</b></td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Falling Flowers, Lady from the Village of</td>
+						<td class="hang1 tdlt">A mild and patient lady, entrusted with Yūgiri’s upbringing.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Fujitsubo</td>
+						<td class="hang1 tdlt">Genji’s stepmother. Secretly loved by him.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Genji</td>
+						<td class="hang1 tdlt">The hero.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Higekuro</td>
+						<td class="hang1 tdlt">Husband to Makibashira, who goes mad. Subsequently marries Tamakatsura.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Hyōbukyō, Prince</td>
+						<td class="hang1 tdlt">Murasaki’s father.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Jōkyōden, Princess</td>
+						<td class="hang1 tdlt">Consort of Suzaku.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Kaoru</td>
+						<td class="hang1 tdlt">Son of Nyosan and Kashiwagi. Supposed by the world to be Genji’s son.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Kashiwagi</td>
+						<td class="hang1 tdlt">Son of Tō no Chūjō. In love with Nyosan.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Kōbai</td>
+						<td class="hang1 tdlt">Kashiwagi’s brother.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Kojijū</td>
+						<td class="hang1 tdlt">Maid to Nyosan.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Koremitsu</td>
+						<td class="hang1 tdlt">Genji’s favourite retainer.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Koremitsu’s Daughter</td>
+						<td class="hang1 tdlt">“The Gosechi dancer.” Yūgiri takes a fancy to her at the time when he cannot get access to Kumoi.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Kumoi</td>
+						<td class="hang1 tdlt">Tō no Chūjō’s daughter. Yūgiri’s wife;</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Makibashira</td>
+						<td class="hang1 tdlt">Higekuro’s mad wife.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Moku no Kimi</td>
+						<td class="hang1 tdlt">Maid in service of Higekuro.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Murasaki</td>
+						<td class="hang1 tdlt">Genji’s wife. The low rank of her mother prevented her ever being installed as <i xml:lang="ja-Latn">kita no kata</i> or “legitimate spouse.”</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Niou</td>
+						<td class="hang1 tdlt">Son of the New Emperor and the Akashi Princess. Genji’s grandson.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Nishi no Miya</td>
+						<td class="hang1 tdlt">Murasaki’s eldest sister.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Nyosan</td>
+						<td class="hang1 tdlt">Favourite daughter of the ex-Emperor Suzaku. Accepted by Genji as his <i xml:lang="ja-Latn">kita no kata</i>, in deference to Suzaku’s wishes. Loved by Kashiwagi.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Oborozuki</td>
+						<td class="hang1 tdlt">Consort of Suzaku. Formerly loved by Genji.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Ochiba</td>
+						<td class="hang1 tdlt">Daughter of Suzaku. Married to Kashiwagi; after his death, loved by Yūgiri.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Ōmi, Lady from</td>
+						<td class="hang1 tdlt">Illegitimate daughter of Tō no Chūjō.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Ōmiya, Princess</td>
+						<td class="hang1 tdlt">Tō no Chūjō’s mother. Yūgiri’s maternal grandmother.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Rokujō, Lady</td>
+						<td class="hang1 tdlt">Loved by Genji in his early days. Violently jealous of his other attendants.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Ryōzen, Emperor</td>
+						<td class="hang1 tdlt">Thought by the world to be the son of the Old Emperor (Genji’s father); but in reality son of Genji and the Old Emperor’s consort, Lady Fujitsubo.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Saishō</td>
+						<td class="hang1 tdlt">Maid to Tamakatsura.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Sochi, Prince</td>
+						<td class="hang1 tdlt">Genji’s half-brother.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Suzaku, Ex-Emperor</td>
+						<td class="hang1 tdlt">Genji’s half-brother. Father of Nyosan and Ochiba.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Tamakatsura</td>
+						<td class="hang1 tdlt">Daughter of Tō no Chūjō and Yūgao. Adopted by Genji.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Tō no Chūjō</td>
+						<td class="hang1 tdlt">Genji’s great friend. Brother of Genji’s first wife, Aoi.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Yamato, Governor of</td>
+						<td class="hang1 tdlt">Nephew of Ochiba’s mother.</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Yūgao</td>
+						<td class="hang1 tdlt">Loved by Genji in his youth. Withered by Rokujō’s jealousy. Dies in the deserted mansion (<b class="italic">see</b> <abbr>vol.</abbr> <span epub:type="z3998:roman">i</span>, <abbr>chap.</abbr> <span epub:type="z3998:roman">iv</span>).</td>
+					</tr>
+					<tr>
+						<td class="name tdlt">Yūgiri</td>
+						<td class="hang1 tdlt">Genji’s son by Aoi</td>
+					</tr>
+					<!-- begin vips from vol 3 -->
+					<tr>
+						<td class="leftt smcap">Akashi, Lady of</td>
+						<td class="leftt">Whom Genji courted during his exile.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Akashi, Princess from</td>
+						<td class="leftt">Daughter of the above by Genji.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Akikonomu, Empress</td>
+						<td class="leftt">Daughter of Rokujō.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Aoi</td>
+						<td class="leftt">Genji’s first wife.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Asagao, Princess</td>
+						<td class="leftt">Daughter of Prince Momozono Shikibukyō, courted by Genji since his boyhood, without success.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Ateki</td>
+						<td class="leftt">Daughter of Tamakatsura’s old nurse.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Bugo no Suke</td>
+						<td class="leftt">Brother of the above.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Chūjō, Lady</td>
+						<td class="leftt">Tō no Chūjō’s eldest daughter (called Kōkiden in the original, but this renders her liable to confusion with Genji’s stepmother).</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Emperor, The Old</td>
+						<td class="leftt">Genji’s father.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Falling Flowers, Lady from the Village of</td>
+						<td class="leftt">Sister of one of the Old Emperor’s Sister of one of the Old Emperor’s Court-ladies under Genji’s protection.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Fujitsubo</td>
+						<td class="leftt">Consort of the Old Emperor; loved by Genji.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Genji</td>
+						<td class="leftt">Son of the Old Emperor by a lady-in-waiting.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Higekuro</td>
+						<td class="leftt">Brother of Suzaku’s consort Lady Jōkyōden.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Hyōbukyō, Prince</td>
+						<td class="leftt">Murasaki’s father.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Kashiwagi</td>
+						<td class="leftt">Eldest son of Tō no Chūjō.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Kōbai</td>
+						<td class="leftt">Brother of the above.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Kōkiden</td>
+						<td class="leftt">Consort of the Old Emperor; Genji’s wicked “stepmother.”</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Koremitsu</td>
+						<td class="leftt">Genji’s retainer.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Koremitsu’s Daughter</td>
+						<td class="leftt">Gosechi dancer, admired by Yūgiri.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Kumoi</td>
+						<td class="leftt">Younger daughter of Tō no Chūjō.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Momozono, Prince.</td>
+						<td class="leftt">Brother of the Old Emperor. Father of Asagao.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Murasaki</td>
+						<td class="leftt">Second “wife” of Genji (never, technically speaking, his <i xml:lang="ja-Latn">kita no kata</i> or formal wife).</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Nyogo, Princess</td>
+						<td class="leftt">Younger sister of the Old Emperor.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Oborozuki</td>
+						<td class="leftt">Consort of the ex-Emperor Suzaku. Loved by Genji.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Ōmi, Lady of</td>
+						<td class="leftt">Bastard of Tō no Chūjō, reclaimed by him in error while searching for Tamakatsura.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Ōmiya, Princess</td>
+						<td class="leftt">Mother of Aoi and Tō no Chūjō. Sister of the Old Emperor.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Rokujō</td>
+						<td class="leftt">Widow of a brother of the Old Emperor.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Ryōzen, The Emperor</td>
+						<td class="leftt">Reputed son of the Old Emperor, but really son of Genji and Fujitsubo.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Sanjō</td>
+						<td class="leftt">Yūgao’s maid.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Shōni</td>
+						<td class="leftt">Husband of Tamakatsura’s nurse. Father of Ateki and Bugo no Suke.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Sochi, Prince</td>
+						<td class="leftt">Genji’s stepbrother.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Suyetsumu</td>
+						<td class="leftt">Fantastic lady with red nose, daughter of Prince Hitachi.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Suzaku, The Ex-Emperor</td>
+						<td class="leftt">Genji’s stepbrother; son of Kōkiden.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Tamakatsura</td>
+						<td class="leftt">Child of Tō no Chūjō by Yūgao.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Tayū</td>
+						<td class="leftt">Swashbuckler in Tsukushi.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Utsusemi</td>
+						<td class="leftt">Wife of a provincial governor; loved by Genji.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Yoshikiyo</td>
+						<td class="leftt">Faithful retainer of Genji; followed him into exile.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Yūgao</td>
+						<td class="leftt">Loved first by Tō no Chūjō, then by Genji. Dies in a deserted mansion.</td>
+					</tr>
+					<tr>
+						<td class="leftt smcap">Yūgiri</td>
+						<td class="leftt">Genji’s son by Aoi.</td>
+					</tr>

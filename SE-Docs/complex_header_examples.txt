@@ -1,0 +1,97 @@
+<play>
+		<section data-parent="book-1" id="chapter-1" epub:type="chapter">
+			<header>
+				<hgroup>
+					<h3 epub:type="ordinal z3998:roman">I</h3>
+					<p epub:type="title">TITLE</p>
+				</hgroup>
+				<blockquote epub:type="epigraph">
+					<p>
+						<span>LINE1,</span>
+						<br/>
+						<span>LINE2.</span>
+					</p>
+					<cite>
+						<i epub:type="se:name.publication.play">Macbeth</i>
+					</cite>
+				</blockquote>
+			</header>
+
+<quote>
+		<section data-parent="book-1" id="chapter-2" epub:type="chapter">
+			<header>
+				<hgroup>
+					<h3 epub:type="ordinal z3998:roman">II</h3>
+					<p epub:type="title">TITLE</p>
+				</hgroup>
+				<blockquote epub:type="epigraph">
+					<p>LINE.</p>
+					<cite>AUTHOR</cite> 
+                    -- or --
+					<cite>
+						<i epub:type="se:name.publication.play">PLAY</i>
+					</cite>
+				</blockquote>
+			</header>
+
+            
+<poem>            
+		<section data-parent="book-1" id="chapter-2" epub:type="chapter">
+			<header>
+				<hgroup>
+					<h3 epub:type="ordinal z3998:roman">XII</h3>
+					<p epub:type="title">TITLE</p>
+				</hgroup>
+				<blockquote epub:type="epigraph verse">
+					<p>
+						<span>LINE</span>
+						<br/>
+						<span>LINE</span>
+					</p>
+                    
+                    <cite>AUTHOR</cite> 
+                    -- or --
+					<cite>
+						<i epub:type="se:name.publication.play">PLAY</i>
+					</cite>
+
+				</blockquote>
+			</header>
+
+<drama>
+		<section data-parent="book-2" id="chapter-15" epub:type="chapter">
+			<header>
+				<hgroup>
+					<h3 epub:type="ordinal z3998:roman">XV</h3>
+					<p epub:type="title">TITLE</p>
+				</hgroup>
+				<blockquote epub:type="epigraph">
+					<table epub:type="z3998:drama">
+						<tbody>
+							<tr>
+								<td epub:type="z3998:persona">ACTOR</td>
+								<td>LINE</td>
+							</tr>
+							<tr>
+								<td epub:type="z3998:persona">ACTOR</td>
+								<td>LINE</td>
+							</tr>
+						</tbody>
+					</table>
+					<cite>
+						<i epub:type="se:name.publication.play">PLAY</i>
+					</cite>
+				</blockquote>
+			</header>
+            
+<publication_citation>            
+					<cite>
+						<i epub:type="se:name.publication.play">Measure for Measure</i>
+					</cite>
+            Others:
+                se:name.publication.book
+                se:name.publication.poem
+                se:name.vessel.ship
+                se:name.publication.short-story
+                se:name.legal-case
+             
