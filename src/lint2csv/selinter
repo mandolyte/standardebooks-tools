@@ -1,0 +1,15 @@
+#!/bin/sh
+
+LINTLOC=$HOME/Documents/github.com/mandolyte/standardebooks-tools/src/lint2csv
+
+# run lint
+se lint . > $LINTLOC/lint.txt
+
+# now convert lint output to a CSV file
+cd $LINTLOC
+go run lint2csv.go
+
+# now launch spreadsheet
+ACHOME=$HOME/bin/artcraft
+GRIDEXE=$ACHOME/gridcraft-*-linux-x86_64.AppImage
+$GRIDEXE lint.csv
