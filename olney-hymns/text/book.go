@@ -21,6 +21,7 @@ var romanNumerals = map[int]string{
 	8:  "VIII",
 	9:  "IX",
 	10: "X",
+	11: "Y"
 }
 
 // Define the XML chunk as a constant raw string literal

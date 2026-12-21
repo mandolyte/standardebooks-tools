@@ -10,22 +10,20 @@ import (
 	"unicode/utf8"
 )
 
-// ConvertUnicodeTableToCSV converts the UTF-8 box-drawn table into a 5-column CSV:
+// ParseUnicodeTable reads a UTF-8 box-drawn table and returns a slice of rows:
 // [Code, Severity, File, Line, Message] with empty cell propagation.
-func ConvertUnicodeTableToCSV(r io.Reader, w io.Writer) error {
+func ParseUnicodeTable(r io.Reader) ([][]string, error) {
 	scanner := bufio.NewScanner(r)
-	csvWriter := csv.NewWriter(w)
-	defer csvWriter.Flush()
-
+	var rows [][]string
 	var blockLines []string
 	isHeader := true
 
 	// State carried forward from previous rows
 	var lastCode, lastSeverity, lastFile string
 
-	flushBlock := func(lines []string) error {
+	flushBlock := func(lines []string) {
 		if len(lines) == 0 {
-			return nil
+			return
 		}
 
 		// Split line into cells along all vertical box boundaries and vertical joints
@@ -43,7 +41,7 @@ func ConvertUnicodeTableToCSV(r io.Reader, w io.Writer) error {
 		firstParts := splitCols(lines[0])
 		numCols := len(firstParts)
 		if numCols < 4 {
-			return nil
+			return
 		}
 
 		// Accumulate lines for each column
@@ -62,8 +60,8 @@ func ConvertUnicodeTableToCSV(r io.Reader, w io.Writer) error {
 		// --- Process Header Row ---
 		if isHeader {
 			isHeader = false
-			header := []string{"Code", "Severity", "File", "Line", "Message"}
-			return csvWriter.Write(header)
+			rows = append(rows, []string{"Code", "Severity", "File", "Line", "Message"})
+			return
 		}
 
 		// --- Process Data Rows ---
@@ -99,10 +97,10 @@ func ConvertUnicodeTableToCSV(r io.Reader, w io.Writer) error {
 
 		// Discard purely empty rows
 		if code == "" && severity == "" && fileName == "" && lineNum == "" && message == "" {
-			return nil
+			return
 		}
 
-		return csvWriter.Write([]string{code, severity, fileName, lineNum, message})
+		rows = append(rows, []string{code, severity, fileName, lineNum, message})
 	}
 
 	for scanner.Scan() {
@@ -115,9 +113,7 @@ func ConvertUnicodeTableToCSV(r io.Reader, w io.Writer) error {
 		// If this is a horizontal divider/boundary line, flush any accumulated row block
 		if isHorizontalBorder(trimmed) {
 			if len(blockLines) > 0 {
-				if err := flushBlock(blockLines); err != nil {
-					return err
-				}
+				flushBlock(blockLines)
 				blockLines = nil
 			}
 			continue
@@ -127,21 +123,77 @@ func ConvertUnicodeTableToCSV(r io.Reader, w io.Writer) error {
 	}
 
 	if len(blockLines) > 0 {
-		if err := flushBlock(blockLines); err != nil {
+		flushBlock(blockLines)
+	}
+
+	return rows, scanner.Err()
+}
+
+// WriteCSV writes parsed rows to an io.Writer in RFC 4180 CSV format.
+func WriteCSV(rows [][]string, w io.Writer) error {
+	csvWriter := csv.NewWriter(w)
+	if err := csvWriter.WriteAll(rows); err != nil {
+		return err
+	}
+	return csvWriter.Error()
+}
+
+// WriteMarkdownTable writes parsed rows to an io.Writer as a GitHub-Flavored Markdown table.
+func WriteMarkdownTable(rows [][]string, w io.Writer) error {
+	if len(rows) == 0 {
+		return nil
+	}
+
+	bw := bufio.NewWriter(w)
+
+	writeRow := func(row []string) error {
+		escaped := make([]string, len(row))
+		for i, cell := range row {
+			escaped[i] = escapeMarkdownCell(cell)
+		}
+		_, err := fmt.Fprintf(bw, "| %s |\n", strings.Join(escaped, " | "))
+		return err
+	}
+
+	// Header row
+	if err := writeRow(rows[0]); err != nil {
+		return err
+	}
+
+	// Separator row
+	sep := make([]string, len(rows[0]))
+	for i := range sep {
+		sep[i] = "---"
+	}
+	if _, err := fmt.Fprintf(bw, "| %s |\n", strings.Join(sep, " | ")); err != nil {
+		return err
+	}
+
+	// Data rows
+	for _, row := range rows[1:] {
+		if err := writeRow(row); err != nil {
 			return err
 		}
 	}
 
-	return scanner.Err()
+	return bw.Flush()
+}
+
+// escapeMarkdownCell escapes pipes and converts newlines to <br> so multi-line
+// cells stay inside a single Markdown table row.
+func escapeMarkdownCell(s string) string {
+	s = strings.ReplaceAll(s, "|", `\|`)
+	s = strings.ReplaceAll(s, "\r\n", "<br>")
+	s = strings.ReplaceAll(s, "\n", "<br>")
+	return s
 }
 
 // cleanCellContent trims whitespace and removes residual box-drawing characters.
 func cleanCellContent(s string) string {
 	borderRunes := "┏┳┓┗┻┛├┼┤┡╇┩━─-+|│┃└┴┘┌┬┐"
-	cleaned := strings.TrimFunc(s, func(r rune) bool {
+	return strings.TrimFunc(s, func(r rune) bool {
 		return strings.ContainsRune(borderRunes, r) || r == ' ' || r == '\t' || r == '\r' || r == '\n'
 	})
-	return cleaned
 }
 
 // extractFileAndLine separates left-aligned filenames from right-aligned "Line X" indicators.
@@ -215,14 +267,35 @@ func main() {
 	}
 	defer inFile.Close()
 
-	outFile, err := os.Create("lint.csv")
+	rows, err := ParseUnicodeTable(inFile)
 	if err != nil {
-		fmt.Fprintf(os.Stderr, "Error creating output: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Parsing failed: %v\n", err)
 		return
 	}
-	defer outFile.Close()
 
-	if err := ConvertUnicodeTableToCSV(inFile, outFile); err != nil {
-		fmt.Fprintf(os.Stderr, "Conversion failed: %v\n", err)
+	// Write CSV output
+	csvFile, err := os.Create("lint.csv")
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error creating lint.csv: %v\n", err)
+		return
+	}
+	defer csvFile.Close()
+
+	if err := WriteCSV(rows, csvFile); err != nil {
+		fmt.Fprintf(os.Stderr, "CSV conversion failed: %v\n", err)
+		return
+	}
+
+	// Write Markdown output
+	mdFile, err := os.Create("lint.md")
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error creating lint.md: %v\n", err)
+		return
+	}
+	defer mdFile.Close()
+
+	if err := WriteMarkdownTable(rows, mdFile); err != nil {
+		fmt.Fprintf(os.Stderr, "Markdown conversion failed: %v\n", err)
+		return
 	}
 }

@@ -76,5 +76,6 @@ This code was written by Gemini and tested by myself. Here are the prompts used:
     1. the first two columns are sometimes empty. In those cases, copy the content from the cell above into the empty cell.
     2. the third column has both filenames and line numbers. The filenames are left-justified and the line number text is right-justified. Separate these into two different columns: one for the filenames and one for the line numbers. Again copy content from a prior cell to fill in empty cells.
 3. There is one bug to fix. The first column in the last row has the UTF-8 cell boundary characters in it. It should have the code from the row above it (in this case "m-045").
+4. [update] Also convert the CSV file to a markdown table. Write this file out as `lint.md`
 
 
