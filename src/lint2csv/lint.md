@@ -1,7 +1,5 @@
 | Code | Severity | File | Line | Message |
 | --- | --- | --- | --- | --- |
-| x-018 | Error | appendix-2.xhtml |  | Unused @id attribute. |
-| x-018 | Error | appendix-2.xhtml | Line 18 | <a href="endnotes.xhtml#note-706" id="noteref-706" epub:type="noteref"> |
 | y-031 | Manual Review | chapter-2.xhtml |  | Possible typo: Dialog tag missing punctuation. |
 | y-031 | Manual Review | chapter-2.xhtml | Line 39 | <p>Tō no Chūjō nodded. “Some” he said “have imagined that by arousing a baseless suspicion in the mind of the beloved we can revive a waning devotion. But this experiment is very dangerous. Those who recommend it are confident that so long as resentment is groundless one need only suffer it in silence and all will soon be well. I have observed however that this is by no means the case.</p> |
 | y-031 | Manual Review | chapter-2.xhtml | Line 83 | <p>“Well” said Genji “and did she write a message to go with it?” “Oh nothing very out-of-the-ordinary,” said Tō no Chūjō. “She wrote: ‘Though tattered be the hillman’s hedge, deign sometimes to look with kindness upon the Child-flower that grows so sweetly there.’ This brought me to her side. As usual she did not reproach me, but she looked sad enough, and when I considered the dreary desolation of this home where every object wore an aspect no less depressing than the wailing voices of the crickets in the grass, she seemed to me like some unhappy princess in an ancient story, and wishing her to feel that it was for the mother’s sake and not the child’s that I had come, I answered with a poem in which I called the Child-flower by its other name ‘Bed-flower,’ and she replied with a poem that darkly hinted at the cruel tempest which had attended this Bed-flower’s birth. She spoke lightly and did not seem to be downright angry with me; and when a few tears fell she was at great pains to hide them, and seemed more distressed at the thought that I might imagine her to be unhappy than actually resentful of my conduct towards her. So I went away with an easy mind and it was some while before I came again. When at last I returned she had utterly disappeared, and if she is alive she must be living a wretched vagrant life. If while I still loved her she had but shown some outward sign of her resentment, she would not have ended thus as an outcast and wanderer; for I should never have dared to leave her so long neglected, and might in the end have acknowledged her and made her mine forever. The child too was a sweet creature, and I have spent much time in searching for them, but still without success.</p> |
@@ -257,9 +255,69 @@
 | s-046 | Manual Review | endnotes.xhtml | Line 1287 | <p><br>         <span>Well may this house grow rich and thrive⁠—</span><br>         <br/><br>         <span>Oh, the saki-grass, the saki-grass so sweet⁠—</span><br>         <br/><br>         <span>Of the saki-grass, three leaves, four leaves, so trim</span><br>         <br/><br>         <span>Are the walls of this house made.</span><br> </p> |
 | s-046 | Manual Review | endnotes.xhtml | Line 1358 | <p><br>         <span>“With a thread of green from the willow-tree⁠—Ohé!</span><br>         <br/><br>         <span>The nightingale has stitched himself a hat⁠—Ohé!</span><br>         <br/><br>         <span>A hat of plum-blossom, they say⁠—Ohé!</span><br> </p> |
 | s-056 | Error | endnotes.xhtml |  | Last <p> child of endnote missing backlink. |
-| s-056 | Error | endnotes.xhtml | Line 1285 | <li id="note-423"> |
-| s-056 | Error | endnotes.xhtml | Line 1356 | <li id="note-443"> |
+| s-056 | Error | endnotes.xhtml | Line 1285 | <li id="note-424"> |
+| s-056 | Error | endnotes.xhtml | Line 1356 | <li id="note-444"> |
 | s-057 | Error | endnotes.xhtml |  | Backlink noteref fragment identifier doesn’t match endnote number. |
+| s-057 | Error | endnotes.xhtml | Line 1109 | <a href="chapter-21.xhtml#noteref-364" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1112 | <a href="chapter-21.xhtml#noteref-365" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1115 | <a href="chapter-21.xhtml#noteref-366" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1118 | <a href="chapter-21.xhtml#noteref-367" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1121 | <a href="chapter-21.xhtml#noteref-368" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1124 | <a href="chapter-21.xhtml#noteref-369" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1127 | <a href="chapter-21.xhtml#noteref-370" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1130 | <a href="chapter-21.xhtml#noteref-371" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1133 | <a href="chapter-21.xhtml#noteref-372" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1136 | <a href="chapter-21.xhtml#noteref-373" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1139 | <a href="chapter-21.xhtml#noteref-374" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1142 | <a href="chapter-21.xhtml#noteref-375" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1145 | <a href="chapter-21.xhtml#noteref-376" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1148 | <a href="chapter-21.xhtml#noteref-377" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1151 | <a href="chapter-21.xhtml#noteref-378" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1154 | <a href="chapter-21.xhtml#noteref-379" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1157 | <a href="chapter-21.xhtml#noteref-380" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1160 | <a href="chapter-21.xhtml#noteref-381" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1163 | <a href="chapter-21.xhtml#noteref-382" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1166 | <a href="chapter-21.xhtml#noteref-383" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1169 | <a href="chapter-21.xhtml#noteref-384" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1172 | <a href="chapter-21.xhtml#noteref-385" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1175 | <a href="chapter-21.xhtml#noteref-386" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1178 | <a href="chapter-21.xhtml#noteref-387" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1181 | <a href="chapter-21.xhtml#noteref-388" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1184 | <a href="chapter-21.xhtml#noteref-389" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1187 | <a href="chapter-21.xhtml#noteref-390" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1190 | <a href="chapter-21.xhtml#noteref-391" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1193 | <a href="chapter-21.xhtml#noteref-392" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1196 | <a href="chapter-22.xhtml#noteref-393" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1199 | <a href="chapter-22.xhtml#noteref-394" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1202 | <a href="chapter-22.xhtml#noteref-395" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1205 | <a href="chapter-22.xhtml#noteref-396" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1208 | <a href="chapter-22.xhtml#noteref-397" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1211 | <a href="chapter-22.xhtml#noteref-398" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1214 | <a href="chapter-22.xhtml#noteref-399" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1217 | <a href="chapter-22.xhtml#noteref-400" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1220 | <a href="chapter-22.xhtml#noteref-401" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1223 | <a href="chapter-22.xhtml#noteref-402" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1226 | <a href="chapter-22.xhtml#noteref-403" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1229 | <a href="chapter-22.xhtml#noteref-404" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1232 | <a href="chapter-22.xhtml#noteref-405" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1235 | <a href="chapter-22.xhtml#noteref-406" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1238 | <a href="chapter-22.xhtml#noteref-407" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1241 | <a href="chapter-22.xhtml#noteref-408" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1244 | <a href="chapter-22.xhtml#noteref-409" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1247 | <a href="chapter-22.xhtml#noteref-410" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1250 | <a href="chapter-22.xhtml#noteref-411" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1253 | <a href="chapter-23.xhtml#noteref-412" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1256 | <a href="chapter-23.xhtml#noteref-413" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1259 | <a href="chapter-23.xhtml#noteref-414" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1262 | <a href="chapter-23.xhtml#noteref-415" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1265 | <a href="chapter-23.xhtml#noteref-416" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1268 | <a href="chapter-23.xhtml#noteref-417" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1271 | <a href="chapter-23.xhtml#noteref-418" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1274 | <a href="chapter-23.xhtml#noteref-419" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1277 | <a href="chapter-23.xhtml#noteref-420" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1280 | <a href="chapter-23.xhtml#noteref-421" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1283 | <a href="chapter-23.xhtml#noteref-422" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1297 | <a href="chapter-23.xhtml#noteref-423" epub:type="backlink"> |
 | s-057 | Error | endnotes.xhtml | Line 1300 | <a href="chapter-23.xhtml#noteref-423" epub:type="backlink"> |
 | s-057 | Error | endnotes.xhtml | Line 1303 | <a href="chapter-23.xhtml#noteref-424" epub:type="backlink"> |
 | s-057 | Error | endnotes.xhtml | Line 1306 | <a href="chapter-23.xhtml#noteref-425" epub:type="backlink"> |
@@ -272,8 +330,275 @@
 | s-057 | Error | endnotes.xhtml | Line 1327 | <a href="chapter-23.xhtml#noteref-432" epub:type="backlink"> |
 | s-057 | Error | endnotes.xhtml | Line 1330 | <a href="chapter-23.xhtml#noteref-433" epub:type="backlink"> |
 | s-057 | Error | endnotes.xhtml | Line 1333 | <a href="chapter-23.xhtml#noteref-434" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1336 | <a href="chapter-24.xhtml#noteref-436" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1339 | <a href="chapter-24.xhtml#noteref-437" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1342 | <a href="chapter-24.xhtml#noteref-438" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1345 | <a href="chapter-24.xhtml#noteref-439" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1348 | <a href="chapter-24.xhtml#noteref-440" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1351 | <a href="chapter-24.xhtml#noteref-441" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1354 | <a href="chapter-24.xhtml#noteref-442" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1366 | <a href="chapter-24.xhtml#noteref-443" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1369 | <a href="chapter-24.xhtml#noteref-444" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1372 | <a href="chapter-24.xhtml#noteref-445" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1375 | <a href="chapter-24.xhtml#noteref-446" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1378 | <a href="chapter-24.xhtml#noteref-447" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1381 | <a href="chapter-24.xhtml#noteref-448" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1384 | <a href="chapter-24.xhtml#noteref-449" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1387 | <a href="chapter-24.xhtml#noteref-450" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1390 | <a href="chapter-24.xhtml#noteref-451" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1393 | <a href="chapter-24.xhtml#noteref-452" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1396 | <a href="chapter-25.xhtml#noteref-453" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1399 | <a href="chapter-25.xhtml#noteref-454" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1402 | <a href="chapter-25.xhtml#noteref-455" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1405 | <a href="chapter-25.xhtml#noteref-456" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1408 | <a href="chapter-25.xhtml#noteref-457" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1411 | <a href="chapter-25.xhtml#noteref-458" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1414 | <a href="chapter-25.xhtml#noteref-459" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1417 | <a href="chapter-25.xhtml#noteref-460" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1420 | <a href="chapter-25.xhtml#noteref-461" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1423 | <a href="chapter-25.xhtml#noteref-462" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1426 | <a href="chapter-25.xhtml#noteref-463" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1429 | <a href="chapter-25.xhtml#noteref-464" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1432 | <a href="chapter-25.xhtml#noteref-465" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1435 | <a href="chapter-25.xhtml#noteref-466" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1438 | <a href="chapter-25.xhtml#noteref-467" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1441 | <a href="chapter-25.xhtml#noteref-468" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1444 | <a href="chapter-25.xhtml#noteref-469" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1447 | <a href="chapter-25.xhtml#noteref-470" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1450 | <a href="chapter-25.xhtml#noteref-471" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1453 | <a href="chapter-25.xhtml#noteref-472" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1456 | <a href="chapter-26.xhtml#noteref-473" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1459 | <a href="chapter-26.xhtml#noteref-474" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1462 | <a href="chapter-26.xhtml#noteref-475" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1465 | <a href="chapter-26.xhtml#noteref-476" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1468 | <a href="chapter-26.xhtml#noteref-477" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1471 | <a href="chapter-26.xhtml#noteref-478" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1474 | <a href="chapter-26.xhtml#noteref-479" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1477 | <a href="chapter-26.xhtml#noteref-480" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1480 | <a href="chapter-26.xhtml#noteref-481" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1483 | <a href="chapter-26.xhtml#noteref-482" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1486 | <a href="chapter-26.xhtml#noteref-483" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1489 | <a href="chapter-26.xhtml#noteref-484" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1492 | <a href="chapter-26.xhtml#noteref-485" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1495 | <a href="chapter-26.xhtml#noteref-486" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1498 | <a href="chapter-27.xhtml#noteref-487" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1501 | <a href="chapter-27.xhtml#noteref-488" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1504 | <a href="chapter-28.xhtml#noteref-489" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1507 | <a href="chapter-28.xhtml#noteref-490" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1510 | <a href="chapter-28.xhtml#noteref-491" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1513 | <a href="chapter-28.xhtml#noteref-492" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1516 | <a href="chapter-28.xhtml#noteref-493" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1519 | <a href="chapter-28.xhtml#noteref-494" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1522 | <a href="chapter-29.xhtml#noteref-495" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1525 | <a href="chapter-29.xhtml#noteref-496" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1528 | <a href="chapter-29.xhtml#noteref-497" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1531 | <a href="chapter-29.xhtml#noteref-498" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1534 | <a href="chapter-29.xhtml#noteref-499" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1537 | <a href="chapter-29.xhtml#noteref-500" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1540 | <a href="chapter-29.xhtml#noteref-501" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1543 | <a href="chapter-29.xhtml#noteref-502" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1546 | <a href="chapter-29.xhtml#noteref-503" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1549 | <a href="chapter-29.xhtml#noteref-504" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1552 | <a href="chapter-29.xhtml#noteref-505" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1555 | <a href="chapter-29.xhtml#noteref-506" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1558 | <a href="chapter-29.xhtml#noteref-507" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1561 | <a href="chapter-29.xhtml#noteref-508" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1564 | <a href="chapter-29.xhtml#noteref-509" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1567 | <a href="chapter-29.xhtml#noteref-510" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1570 | <a href="chapter-29.xhtml#noteref-511" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1573 | <a href="chapter-29.xhtml#noteref-512" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1577 | <a href="chapter-30.xhtml#noteref-513" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1580 | <a href="chapter-30.xhtml#noteref-514" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1583 | <a href="chapter-30.xhtml#noteref-515" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1586 | <a href="chapter-30.xhtml#noteref-516" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1590 | <a href="chapter-30.xhtml#noteref-517" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1594 | <a href="chapter-31.xhtml#noteref-518" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1597 | <a href="chapter-31.xhtml#noteref-519" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1600 | <a href="chapter-31.xhtml#noteref-520" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1603 | <a href="chapter-31.xhtml#noteref-521" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1606 | <a href="chapter-31.xhtml#noteref-522" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1609 | <a href="chapter-31.xhtml#noteref-523" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1612 | <a href="chapter-31.xhtml#noteref-524" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1615 | <a href="chapter-31.xhtml#noteref-525" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1618 | <a href="chapter-31.xhtml#noteref-526" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1621 | <a href="chapter-31.xhtml#noteref-527" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1624 | <a href="chapter-31.xhtml#noteref-528" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1627 | <a href="chapter-31.xhtml#noteref-529" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1630 | <a href="chapter-31.xhtml#noteref-530" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1633 | <a href="chapter-31.xhtml#noteref-531" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1636 | <a href="chapter-31.xhtml#noteref-532" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1639 | <a href="chapter-31.xhtml#noteref-533" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1642 | <a href="chapter-31.xhtml#noteref-534" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1645 | <a href="chapter-31.xhtml#noteref-535" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1648 | <a href="chapter-31.xhtml#noteref-536" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1651 | <a href="chapter-31.xhtml#noteref-537" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1654 | <a href="chapter-31.xhtml#noteref-538" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1657 | <a href="chapter-31.xhtml#noteref-539" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1660 | <a href="chapter-31.xhtml#noteref-540" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1663 | <a href="chapter-31.xhtml#noteref-541" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1667 | <a href="chapter-31.xhtml#noteref-542" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1671 | <a href="chapter-32.xhtml#noteref-543" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1674 | <a href="chapter-32.xhtml#noteref-544" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1677 | <a href="chapter-32.xhtml#noteref-545" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1680 | <a href="chapter-32.xhtml#noteref-546" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1683 | <a href="chapter-32.xhtml#noteref-547" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1686 | <a href="chapter-32.xhtml#noteref-548" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1689 | <a href="chapter-32.xhtml#noteref-549" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1692 | <a href="chapter-32.xhtml#noteref-550" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1695 | <a href="chapter-32.xhtml#noteref-551" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1699 | <a href="chapter-32.xhtml#noteref-552" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1703 | <a href="chapter-33.xhtml#noteref-553" epub:type="backlink"> |
 | s-057 | Error | endnotes.xhtml | Line 1706 | <a href="chapter-33.xhtml#noteref-553" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1709 | <a href="chapter-33.xhtml#noteref-555" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1712 | <a href="chapter-33.xhtml#noteref-556" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1715 | <a href="chapter-33.xhtml#noteref-557" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1718 | <a href="chapter-33.xhtml#noteref-558" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1721 | <a href="chapter-33.xhtml#noteref-559" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1724 | <a href="chapter-33.xhtml#noteref-560" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1727 | <a href="chapter-33.xhtml#noteref-561" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1730 | <a href="chapter-33.xhtml#noteref-562" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1733 | <a href="chapter-33.xhtml#noteref-563" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1736 | <a href="chapter-33.xhtml#noteref-564" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1739 | <a href="chapter-33.xhtml#noteref-565" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1742 | <a href="chapter-33.xhtml#noteref-566" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1745 | <a href="chapter-33.xhtml#noteref-567" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1748 | <a href="chapter-33.xhtml#noteref-568" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1751 | <a href="chapter-33.xhtml#noteref-569" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1754 | <a href="chapter-33.xhtml#noteref-570" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1757 | <a href="chapter-33.xhtml#noteref-571" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1760 | <a href="chapter-33.xhtml#noteref-572" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1763 | <a href="chapter-33.xhtml#noteref-573" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1766 | <a href="chapter-33.xhtml#noteref-574" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1769 | <a href="chapter-33.xhtml#noteref-575" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1773 | <a href="chapter-33.xhtml#noteref-576" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1777 | <a href="chapter-34.xhtml#noteref-577" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1780 | <a href="chapter-34.xhtml#noteref-578" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1783 | <a href="chapter-34.xhtml#noteref-579" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1786 | <a href="chapter-34.xhtml#noteref-580" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1789 | <a href="chapter-34.xhtml#noteref-581" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1792 | <a href="chapter-34.xhtml#noteref-582" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1795 | <a href="chapter-34.xhtml#noteref-583" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1798 | <a href="chapter-34.xhtml#noteref-584" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1801 | <a href="chapter-34.xhtml#noteref-585" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1804 | <a href="chapter-34.xhtml#noteref-586" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1807 | <a href="chapter-34.xhtml#noteref-587" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1810 | <a href="chapter-34.xhtml#noteref-588" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1813 | <a href="chapter-34.xhtml#noteref-589" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1816 | <a href="chapter-34.xhtml#noteref-590" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1819 | <a href="chapter-34.xhtml#noteref-591" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1822 | <a href="chapter-34.xhtml#noteref-592" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1825 | <a href="chapter-34.xhtml#noteref-593" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1828 | <a href="chapter-34.xhtml#noteref-594" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1831 | <a href="chapter-34.xhtml#noteref-595" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1834 | <a href="chapter-34.xhtml#noteref-596" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1837 | <a href="chapter-34.xhtml#noteref-597" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1840 | <a href="chapter-34.xhtml#noteref-598" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1843 | <a href="chapter-34.xhtml#noteref-599" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1847 | <a href="chapter-34.xhtml#noteref-600" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1851 | <a href="chapter-35.xhtml#noteref-601" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1854 | <a href="chapter-35.xhtml#noteref-602" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1857 | <a href="chapter-35.xhtml#noteref-603" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1860 | <a href="chapter-35.xhtml#noteref-604" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1863 | <a href="chapter-35.xhtml#noteref-605" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1866 | <a href="chapter-35.xhtml#noteref-606" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1869 | <a href="chapter-35.xhtml#noteref-607" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1872 | <a href="chapter-35.xhtml#noteref-608" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1875 | <a href="chapter-35.xhtml#noteref-609" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1878 | <a href="chapter-35.xhtml#noteref-610" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1881 | <a href="chapter-35.xhtml#noteref-611" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1884 | <a href="chapter-35.xhtml#noteref-612" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1887 | <a href="chapter-35.xhtml#noteref-613" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1890 | <a href="chapter-35.xhtml#noteref-614" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1893 | <a href="chapter-35.xhtml#noteref-615" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1896 | <a href="chapter-35.xhtml#noteref-616" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1899 | <a href="chapter-35.xhtml#noteref-617" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1903 | <a href="chapter-35.xhtml#noteref-618" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1907 | <a href="chapter-36.xhtml#noteref-619" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1910 | <a href="chapter-36.xhtml#noteref-620" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1913 | <a href="chapter-36.xhtml#noteref-621" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1916 | <a href="chapter-36.xhtml#noteref-622" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1919 | <a href="chapter-36.xhtml#noteref-623" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1922 | <a href="chapter-36.xhtml#noteref-624" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1925 | <a href="chapter-36.xhtml#noteref-625" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1929 | <a href="chapter-36.xhtml#noteref-626" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1933 | <a href="chapter-37.xhtml#noteref-627" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1936 | <a href="chapter-37.xhtml#noteref-628" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1939 | <a href="chapter-37.xhtml#noteref-629" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1942 | <a href="chapter-37.xhtml#noteref-630" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1945 | <a href="chapter-37.xhtml#noteref-631" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1948 | <a href="chapter-37.xhtml#noteref-632" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1951 | <a href="chapter-37.xhtml#noteref-633" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1954 | <a href="chapter-37.xhtml#noteref-634" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1958 | <a href="chapter-37.xhtml#noteref-635" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1962 | <a href="chapter-39.xhtml#noteref-636" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1965 | <a href="chapter-39.xhtml#noteref-637" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1968 | <a href="chapter-39.xhtml#noteref-638" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1971 | <a href="chapter-39.xhtml#noteref-639" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1974 | <a href="chapter-39.xhtml#noteref-640" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1977 | <a href="chapter-39.xhtml#noteref-641" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1980 | <a href="chapter-39.xhtml#noteref-642" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1983 | <a href="chapter-39.xhtml#noteref-643" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1986 | <a href="chapter-39.xhtml#noteref-644" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1989 | <a href="chapter-39.xhtml#noteref-645" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1992 | <a href="chapter-39.xhtml#noteref-646" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1995 | <a href="chapter-39.xhtml#noteref-647" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 1998 | <a href="chapter-39.xhtml#noteref-648" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2001 | <a href="chapter-39.xhtml#noteref-649" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2004 | <a href="chapter-39.xhtml#noteref-650" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2007 | <a href="chapter-39.xhtml#noteref-651" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2011 | <a href="chapter-39.xhtml#noteref-652" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2015 | <a href="chapter-40.xhtml#noteref-653" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2018 | <a href="chapter-40.xhtml#noteref-654" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2024 | <a href="chapter-40.xhtml#noteref-655" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2028 | <a href="chapter-40.xhtml#noteref-656" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2031 | <a href="chapter-40.xhtml#noteref-657" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2034 | <a href="chapter-40.xhtml#noteref-658" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2037 | <a href="chapter-40.xhtml#noteref-659" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2041 | <a href="chapter-40.xhtml#noteref-660" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2045 | <a href="chapter-41.xhtml#noteref-661" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2048 | <a href="chapter-41.xhtml#noteref-662" epub:type="backlink"> |
 | s-057 | Error | endnotes.xhtml | Line 2051 | <a href="chapter-41.xhtml#noteref-632" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2054 | <a href="chapter-41.xhtml#noteref-664" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2057 | <a href="chapter-41.xhtml#noteref-665" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2060 | <a href="chapter-41.xhtml#noteref-666" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2063 | <a href="chapter-41.xhtml#noteref-667" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2066 | <a href="chapter-41.xhtml#noteref-668" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2069 | <a href="chapter-41.xhtml#noteref-669" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2072 | <a href="chapter-41.xhtml#noteref-670" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2075 | <a href="chapter-41.xhtml#noteref-671" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2078 | <a href="chapter-41.xhtml#noteref-672" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2082 | <a href="chapter-41.xhtml#noteref-673" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2085 | <a href="introduction-2.xhtml#noteref-674" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2088 | <a href="introduction-2.xhtml#noteref-675" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2091 | <a href="introduction-2.xhtml#noteref-676" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2094 | <a href="introduction-2.xhtml#noteref-677" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2097 | <a href="introduction-2.xhtml#noteref-678" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2100 | <a href="introduction-2.xhtml#noteref-679" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2103 | <a href="introduction-2.xhtml#noteref-680" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2106 | <a href="introduction-2.xhtml#noteref-681" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2109 | <a href="introduction-2.xhtml#noteref-682" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2112 | <a href="introduction-2.xhtml#noteref-683" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2115 | <a href="introduction-2.xhtml#noteref-684" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2118 | <a href="introduction-2.xhtml#noteref-685" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2121 | <a href="introduction-2.xhtml#noteref-686" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2124 | <a href="introduction-2.xhtml#noteref-687" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2127 | <a href="introduction-2.xhtml#noteref-688" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2130 | <a href="introduction-2.xhtml#noteref-689" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2133 | <a href="introduction-2.xhtml#noteref-690" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2136 | <a href="introduction-2.xhtml#noteref-691" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2139 | <a href="introduction-2.xhtml#noteref-692" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2142 | <a href="introduction-2.xhtml#noteref-693" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2145 | <a href="chapter-99.xhtml#noteref-694" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2148 | <a href="chapter-99.xhtml#noteref-695" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2151 | <a href="chapter-99.xhtml#noteref-696" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2154 | <a href="chapter-99.xhtml#noteref-697" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2157 | <a href="chapter-99.xhtml#noteref-698" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2160 | <a href="chapter-99.xhtml#noteref-699" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2163 | <a href="chapter-99.xhtml#noteref-700" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2166 | <a href="chapter-99.xhtml#noteref-701" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2169 | <a href="chapter-99.xhtml#noteref-702" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2172 | <a href="chapter-99.xhtml#noteref-703" epub:type="backlink"> |
+| s-057 | Error | endnotes.xhtml | Line 2175 | <a href="chapter-99.xhtml#noteref-704" epub:type="backlink"> |
 | s-060 | Manual Review | endnotes.xhtml |  | Italics on name that requires quotes instead. |
 | s-060 | Manual Review | endnotes.xhtml | Line 1432 | <i epub:type="se:name.publication.short-story">Room Below Stairs</i> |
 | s-060 | Manual Review | endnotes.xhtml | Line 2022 | <i epub:type="se:name.music.song">Woodman’s Song</i> |
@@ -315,357 +640,12 @@
 | x-013 | Error | endnotes.xhtml | Line 301 | <a class="pginternal" href="#Page_19"> |
 | x-013 | Error | endnotes.xhtml |  | CSS class found in XHTML, but not any CSS file. |
 | x-013 | Error | endnotes.xhtml | Line 1268 | <dfn class="normal"> |
-| x-017 | Error | endnotes.xhtml |  | @id attribute value used more than once in ebook. |
-| x-017 | Error | endnotes.xhtml | Line 1105 | <li id="note-364"> |
-| x-017 | Error | endnotes.xhtml | Line 1108 | <li id="note-364"> |
 | x-018 | Error | endnotes.xhtml |  | Unused @id attribute. |
 | x-018 | Error | endnotes.xhtml | Line 117 | <li id="note-36"> |
 | x-018 | Error | endnotes.xhtml | Line 123 | <li id="note-38"> |
 | x-018 | Error | endnotes.xhtml | Line 184 | <a href="endnotes.xhtml#note-35" id="noteref-35a"> |
 | x-019 | Error | endnotes.xhtml |  | Unexpected value of @id attribute. |
 | x-019 | Error | endnotes.xhtml | Line 184 | Found: noteref-35a Expected: note-58-a-1 |
-| x-019 | Error | endnotes.xhtml | Line 1108 | Found: note-364 Expected: note-365 |
-| x-019 | Error | endnotes.xhtml | Line 1111 | Found: note-365 Expected: note-366 |
-| x-019 | Error | endnotes.xhtml | Line 1114 | Found: note-366 Expected: note-367 |
-| x-019 | Error | endnotes.xhtml | Line 1117 | Found: note-367 Expected: note-368 |
-| x-019 | Error | endnotes.xhtml | Line 1120 | Found: note-368 Expected: note-369 |
-| x-019 | Error | endnotes.xhtml | Line 1123 | Found: note-369 Expected: note-370 |
-| x-019 | Error | endnotes.xhtml | Line 1126 | Found: note-370 Expected: note-371 |
-| x-019 | Error | endnotes.xhtml | Line 1129 | Found: note-371 Expected: note-372 |
-| x-019 | Error | endnotes.xhtml | Line 1132 | Found: note-372 Expected: note-373 |
-| x-019 | Error | endnotes.xhtml | Line 1135 | Found: note-373 Expected: note-374 |
-| x-019 | Error | endnotes.xhtml | Line 1138 | Found: note-374 Expected: note-375 |
-| x-019 | Error | endnotes.xhtml | Line 1141 | Found: note-375 Expected: note-376 |
-| x-019 | Error | endnotes.xhtml | Line 1144 | Found: note-376 Expected: note-377 |
-| x-019 | Error | endnotes.xhtml | Line 1147 | Found: note-377 Expected: note-378 |
-| x-019 | Error | endnotes.xhtml | Line 1150 | Found: note-378 Expected: note-379 |
-| x-019 | Error | endnotes.xhtml | Line 1153 | Found: note-379 Expected: note-380 |
-| x-019 | Error | endnotes.xhtml | Line 1156 | Found: note-380 Expected: note-381 |
-| x-019 | Error | endnotes.xhtml | Line 1159 | Found: note-381 Expected: note-382 |
-| x-019 | Error | endnotes.xhtml | Line 1162 | Found: note-382 Expected: note-383 |
-| x-019 | Error | endnotes.xhtml | Line 1165 | Found: note-383 Expected: note-384 |
-| x-019 | Error | endnotes.xhtml | Line 1168 | Found: note-384 Expected: note-385 |
-| x-019 | Error | endnotes.xhtml | Line 1171 | Found: note-385 Expected: note-386 |
-| x-019 | Error | endnotes.xhtml | Line 1174 | Found: note-386 Expected: note-387 |
-| x-019 | Error | endnotes.xhtml | Line 1177 | Found: note-387 Expected: note-388 |
-| x-019 | Error | endnotes.xhtml | Line 1180 | Found: note-388 Expected: note-389 |
-| x-019 | Error | endnotes.xhtml | Line 1183 | Found: note-389 Expected: note-390 |
-| x-019 | Error | endnotes.xhtml | Line 1186 | Found: note-390 Expected: note-391 |
-| x-019 | Error | endnotes.xhtml | Line 1189 | Found: note-391 Expected: note-392 |
-| x-019 | Error | endnotes.xhtml | Line 1192 | Found: note-392 Expected: note-393 |
-| x-019 | Error | endnotes.xhtml | Line 1195 | Found: note-393 Expected: note-394 |
-| x-019 | Error | endnotes.xhtml | Line 1198 | Found: note-394 Expected: note-395 |
-| x-019 | Error | endnotes.xhtml | Line 1201 | Found: note-395 Expected: note-396 |
-| x-019 | Error | endnotes.xhtml | Line 1204 | Found: note-396 Expected: note-397 |
-| x-019 | Error | endnotes.xhtml | Line 1207 | Found: note-397 Expected: note-398 |
-| x-019 | Error | endnotes.xhtml | Line 1210 | Found: note-398 Expected: note-399 |
-| x-019 | Error | endnotes.xhtml | Line 1213 | Found: note-399 Expected: note-400 |
-| x-019 | Error | endnotes.xhtml | Line 1216 | Found: note-400 Expected: note-401 |
-| x-019 | Error | endnotes.xhtml | Line 1219 | Found: note-401 Expected: note-402 |
-| x-019 | Error | endnotes.xhtml | Line 1222 | Found: note-402 Expected: note-403 |
-| x-019 | Error | endnotes.xhtml | Line 1225 | Found: note-403 Expected: note-404 |
-| x-019 | Error | endnotes.xhtml | Line 1228 | Found: note-404 Expected: note-405 |
-| x-019 | Error | endnotes.xhtml | Line 1231 | Found: note-405 Expected: note-406 |
-| x-019 | Error | endnotes.xhtml | Line 1234 | Found: note-406 Expected: note-407 |
-| x-019 | Error | endnotes.xhtml | Line 1237 | Found: note-407 Expected: note-408 |
-| x-019 | Error | endnotes.xhtml | Line 1240 | Found: note-408 Expected: note-409 |
-| x-019 | Error | endnotes.xhtml | Line 1243 | Found: note-409 Expected: note-410 |
-| x-019 | Error | endnotes.xhtml | Line 1246 | Found: note-410 Expected: note-411 |
-| x-019 | Error | endnotes.xhtml | Line 1249 | Found: note-411 Expected: note-412 |
-| x-019 | Error | endnotes.xhtml | Line 1252 | Found: note-412 Expected: note-413 |
-| x-019 | Error | endnotes.xhtml | Line 1255 | Found: note-413 Expected: note-414 |
-| x-019 | Error | endnotes.xhtml | Line 1258 | Found: note-414 Expected: note-415 |
-| x-019 | Error | endnotes.xhtml | Line 1261 | Found: note-415 Expected: note-416 |
-| x-019 | Error | endnotes.xhtml | Line 1264 | Found: note-416 Expected: note-417 |
-| x-019 | Error | endnotes.xhtml | Line 1267 | Found: note-417 Expected: note-418 |
-| x-019 | Error | endnotes.xhtml | Line 1270 | Found: note-418 Expected: note-419 |
-| x-019 | Error | endnotes.xhtml | Line 1273 | Found: note-419 Expected: note-420 |
-| x-019 | Error | endnotes.xhtml | Line 1276 | Found: note-420 Expected: note-421 |
-| x-019 | Error | endnotes.xhtml | Line 1279 | Found: note-421 Expected: note-422 |
-| x-019 | Error | endnotes.xhtml | Line 1282 | Found: note-422 Expected: note-423 |
-| x-019 | Error | endnotes.xhtml | Line 1285 | Found: note-423 Expected: note-424 |
-| x-019 | Error | endnotes.xhtml | Line 1299 | Found: note-424 Expected: note-425 |
-| x-019 | Error | endnotes.xhtml | Line 1302 | Found: note-425 Expected: note-426 |
-| x-019 | Error | endnotes.xhtml | Line 1305 | Found: note-426 Expected: note-427 |
-| x-019 | Error | endnotes.xhtml | Line 1308 | Found: note-427 Expected: note-428 |
-| x-019 | Error | endnotes.xhtml | Line 1311 | Found: note-428 Expected: note-429 |
-| x-019 | Error | endnotes.xhtml | Line 1314 | Found: note-429 Expected: note-430 |
-| x-019 | Error | endnotes.xhtml | Line 1317 | Found: note-430 Expected: note-431 |
-| x-019 | Error | endnotes.xhtml | Line 1320 | Found: note-431 Expected: note-432 |
-| x-019 | Error | endnotes.xhtml | Line 1323 | Found: note-432 Expected: note-433 |
-| x-019 | Error | endnotes.xhtml | Line 1326 | Found: note-433 Expected: note-434 |
-| x-019 | Error | endnotes.xhtml | Line 1329 | Found: note-434 Expected: note-435 |
-| x-019 | Error | endnotes.xhtml | Line 1332 | Found: note-435 Expected: note-436 |
-| x-019 | Error | endnotes.xhtml | Line 1335 | Found: note-436 Expected: note-437 |
-| x-019 | Error | endnotes.xhtml | Line 1338 | Found: note-437 Expected: note-438 |
-| x-019 | Error | endnotes.xhtml | Line 1341 | Found: note-438 Expected: note-439 |
-| x-019 | Error | endnotes.xhtml | Line 1344 | Found: note-439 Expected: note-440 |
-| x-019 | Error | endnotes.xhtml | Line 1347 | Found: note-440 Expected: note-441 |
-| x-019 | Error | endnotes.xhtml | Line 1350 | Found: note-441 Expected: note-442 |
-| x-019 | Error | endnotes.xhtml | Line 1353 | Found: note-442 Expected: note-443 |
-| x-019 | Error | endnotes.xhtml | Line 1356 | Found: note-443 Expected: note-444 |
-| x-019 | Error | endnotes.xhtml | Line 1368 | Found: note-444 Expected: note-445 |
-| x-019 | Error | endnotes.xhtml | Line 1371 | Found: note-445 Expected: note-446 |
-| x-019 | Error | endnotes.xhtml | Line 1374 | Found: note-446 Expected: note-447 |
-| x-019 | Error | endnotes.xhtml | Line 1377 | Found: note-447 Expected: note-448 |
-| x-019 | Error | endnotes.xhtml | Line 1380 | Found: note-448 Expected: note-449 |
-| x-019 | Error | endnotes.xhtml | Line 1383 | Found: note-449 Expected: note-450 |
-| x-019 | Error | endnotes.xhtml | Line 1386 | Found: note-450 Expected: note-451 |
-| x-019 | Error | endnotes.xhtml | Line 1389 | Found: note-451 Expected: note-452 |
-| x-019 | Error | endnotes.xhtml | Line 1392 | Found: note-452 Expected: note-453 |
-| x-019 | Error | endnotes.xhtml | Line 1395 | Found: note-453 Expected: note-454 |
-| x-019 | Error | endnotes.xhtml | Line 1398 | Found: note-454 Expected: note-455 |
-| x-019 | Error | endnotes.xhtml | Line 1401 | Found: note-455 Expected: note-456 |
-| x-019 | Error | endnotes.xhtml | Line 1404 | Found: note-456 Expected: note-457 |
-| x-019 | Error | endnotes.xhtml | Line 1407 | Found: note-457 Expected: note-458 |
-| x-019 | Error | endnotes.xhtml | Line 1410 | Found: note-458 Expected: note-459 |
-| x-019 | Error | endnotes.xhtml | Line 1413 | Found: note-459 Expected: note-460 |
-| x-019 | Error | endnotes.xhtml | Line 1416 | Found: note-460 Expected: note-461 |
-| x-019 | Error | endnotes.xhtml | Line 1419 | Found: note-461 Expected: note-462 |
-| x-019 | Error | endnotes.xhtml | Line 1422 | Found: note-462 Expected: note-463 |
-| x-019 | Error | endnotes.xhtml | Line 1425 | Found: note-463 Expected: note-464 |
-| x-019 | Error | endnotes.xhtml | Line 1428 | Found: note-464 Expected: note-465 |
-| x-019 | Error | endnotes.xhtml | Line 1431 | Found: note-465 Expected: note-466 |
-| x-019 | Error | endnotes.xhtml | Line 1434 | Found: note-466 Expected: note-467 |
-| x-019 | Error | endnotes.xhtml | Line 1437 | Found: note-467 Expected: note-468 |
-| x-019 | Error | endnotes.xhtml | Line 1440 | Found: note-468 Expected: note-469 |
-| x-019 | Error | endnotes.xhtml | Line 1443 | Found: note-469 Expected: note-470 |
-| x-019 | Error | endnotes.xhtml | Line 1446 | Found: note-470 Expected: note-471 |
-| x-019 | Error | endnotes.xhtml | Line 1449 | Found: note-471 Expected: note-472 |
-| x-019 | Error | endnotes.xhtml | Line 1452 | Found: note-472 Expected: note-473 |
-| x-019 | Error | endnotes.xhtml | Line 1455 | Found: note-473 Expected: note-474 |
-| x-019 | Error | endnotes.xhtml | Line 1458 | Found: note-474 Expected: note-475 |
-| x-019 | Error | endnotes.xhtml | Line 1461 | Found: note-475 Expected: note-476 |
-| x-019 | Error | endnotes.xhtml | Line 1464 | Found: note-476 Expected: note-477 |
-| x-019 | Error | endnotes.xhtml | Line 1467 | Found: note-477 Expected: note-478 |
-| x-019 | Error | endnotes.xhtml | Line 1470 | Found: note-478 Expected: note-479 |
-| x-019 | Error | endnotes.xhtml | Line 1473 | Found: note-479 Expected: note-480 |
-| x-019 | Error | endnotes.xhtml | Line 1476 | Found: note-480 Expected: note-481 |
-| x-019 | Error | endnotes.xhtml | Line 1479 | Found: note-481 Expected: note-482 |
-| x-019 | Error | endnotes.xhtml | Line 1482 | Found: note-482 Expected: note-483 |
-| x-019 | Error | endnotes.xhtml | Line 1485 | Found: note-483 Expected: note-484 |
-| x-019 | Error | endnotes.xhtml | Line 1488 | Found: note-484 Expected: note-485 |
-| x-019 | Error | endnotes.xhtml | Line 1491 | Found: note-485 Expected: note-486 |
-| x-019 | Error | endnotes.xhtml | Line 1494 | Found: note-486 Expected: note-487 |
-| x-019 | Error | endnotes.xhtml | Line 1497 | Found: note-487 Expected: note-488 |
-| x-019 | Error | endnotes.xhtml | Line 1500 | Found: note-488 Expected: note-489 |
-| x-019 | Error | endnotes.xhtml | Line 1503 | Found: note-489 Expected: note-490 |
-| x-019 | Error | endnotes.xhtml | Line 1506 | Found: note-490 Expected: note-491 |
-| x-019 | Error | endnotes.xhtml | Line 1509 | Found: note-491 Expected: note-492 |
-| x-019 | Error | endnotes.xhtml | Line 1512 | Found: note-492 Expected: note-493 |
-| x-019 | Error | endnotes.xhtml | Line 1515 | Found: note-493 Expected: note-494 |
-| x-019 | Error | endnotes.xhtml | Line 1518 | Found: note-494 Expected: note-495 |
-| x-019 | Error | endnotes.xhtml | Line 1521 | Found: note-495 Expected: note-496 |
-| x-019 | Error | endnotes.xhtml | Line 1524 | Found: note-496 Expected: note-497 |
-| x-019 | Error | endnotes.xhtml | Line 1527 | Found: note-497 Expected: note-498 |
-| x-019 | Error | endnotes.xhtml | Line 1530 | Found: note-498 Expected: note-499 |
-| x-019 | Error | endnotes.xhtml | Line 1533 | Found: note-499 Expected: note-500 |
-| x-019 | Error | endnotes.xhtml | Line 1536 | Found: note-500 Expected: note-501 |
-| x-019 | Error | endnotes.xhtml | Line 1539 | Found: note-501 Expected: note-502 |
-| x-019 | Error | endnotes.xhtml | Line 1542 | Found: note-502 Expected: note-503 |
-| x-019 | Error | endnotes.xhtml | Line 1545 | Found: note-503 Expected: note-504 |
-| x-019 | Error | endnotes.xhtml | Line 1548 | Found: note-504 Expected: note-505 |
-| x-019 | Error | endnotes.xhtml | Line 1551 | Found: note-505 Expected: note-506 |
-| x-019 | Error | endnotes.xhtml | Line 1554 | Found: note-506 Expected: note-507 |
-| x-019 | Error | endnotes.xhtml | Line 1557 | Found: note-507 Expected: note-508 |
-| x-019 | Error | endnotes.xhtml | Line 1560 | Found: note-508 Expected: note-509 |
-| x-019 | Error | endnotes.xhtml | Line 1563 | Found: note-509 Expected: note-510 |
-| x-019 | Error | endnotes.xhtml | Line 1566 | Found: note-510 Expected: note-511 |
-| x-019 | Error | endnotes.xhtml | Line 1569 | Found: note-511 Expected: note-512 |
-| x-019 | Error | endnotes.xhtml | Line 1572 | Found: note-512 Expected: note-513 |
-| x-019 | Error | endnotes.xhtml | Line 1575 | Found: note-513 Expected: note-514 |
-| x-019 | Error | endnotes.xhtml | Line 1579 | Found: note-514 Expected: note-515 |
-| x-019 | Error | endnotes.xhtml | Line 1582 | Found: note-515 Expected: note-516 |
-| x-019 | Error | endnotes.xhtml | Line 1585 | Found: note-516 Expected: note-517 |
-| x-019 | Error | endnotes.xhtml | Line 1588 | Found: note-517 Expected: note-518 |
-| x-019 | Error | endnotes.xhtml | Line 1592 | Found: note-518 Expected: note-519 |
-| x-019 | Error | endnotes.xhtml | Line 1596 | Found: note-519 Expected: note-520 |
-| x-019 | Error | endnotes.xhtml | Line 1599 | Found: note-520 Expected: note-521 |
-| x-019 | Error | endnotes.xhtml | Line 1602 | Found: note-521 Expected: note-522 |
-| x-019 | Error | endnotes.xhtml | Line 1605 | Found: note-522 Expected: note-523 |
-| x-019 | Error | endnotes.xhtml | Line 1608 | Found: note-523 Expected: note-524 |
-| x-019 | Error | endnotes.xhtml | Line 1611 | Found: note-524 Expected: note-525 |
-| x-019 | Error | endnotes.xhtml | Line 1614 | Found: note-525 Expected: note-526 |
-| x-019 | Error | endnotes.xhtml | Line 1617 | Found: note-526 Expected: note-527 |
-| x-019 | Error | endnotes.xhtml | Line 1620 | Found: note-527 Expected: note-528 |
-| x-019 | Error | endnotes.xhtml | Line 1623 | Found: note-528 Expected: note-529 |
-| x-019 | Error | endnotes.xhtml | Line 1626 | Found: note-529 Expected: note-530 |
-| x-019 | Error | endnotes.xhtml | Line 1629 | Found: note-530 Expected: note-531 |
-| x-019 | Error | endnotes.xhtml | Line 1632 | Found: note-531 Expected: note-532 |
-| x-019 | Error | endnotes.xhtml | Line 1635 | Found: note-532 Expected: note-533 |
-| x-019 | Error | endnotes.xhtml | Line 1638 | Found: note-533 Expected: note-534 |
-| x-019 | Error | endnotes.xhtml | Line 1641 | Found: note-534 Expected: note-535 |
-| x-019 | Error | endnotes.xhtml | Line 1644 | Found: note-535 Expected: note-536 |
-| x-019 | Error | endnotes.xhtml | Line 1647 | Found: note-536 Expected: note-537 |
-| x-019 | Error | endnotes.xhtml | Line 1650 | Found: note-537 Expected: note-538 |
-| x-019 | Error | endnotes.xhtml | Line 1653 | Found: note-538 Expected: note-539 |
-| x-019 | Error | endnotes.xhtml | Line 1656 | Found: note-539 Expected: note-540 |
-| x-019 | Error | endnotes.xhtml | Line 1659 | Found: note-540 Expected: note-541 |
-| x-019 | Error | endnotes.xhtml | Line 1662 | Found: note-541 Expected: note-542 |
-| x-019 | Error | endnotes.xhtml | Line 1665 | Found: note-542 Expected: note-543 |
-| x-019 | Error | endnotes.xhtml | Line 1669 | Found: note-543 Expected: note-544 |
-| x-019 | Error | endnotes.xhtml | Line 1673 | Found: note-544 Expected: note-545 |
-| x-019 | Error | endnotes.xhtml | Line 1676 | Found: note-545 Expected: note-546 |
-| x-019 | Error | endnotes.xhtml | Line 1679 | Found: note-546 Expected: note-547 |
-| x-019 | Error | endnotes.xhtml | Line 1682 | Found: note-547 Expected: note-548 |
-| x-019 | Error | endnotes.xhtml | Line 1685 | Found: note-548 Expected: note-549 |
-| x-019 | Error | endnotes.xhtml | Line 1688 | Found: note-549 Expected: note-550 |
-| x-019 | Error | endnotes.xhtml | Line 1691 | Found: note-550 Expected: note-551 |
-| x-019 | Error | endnotes.xhtml | Line 1694 | Found: note-551 Expected: note-552 |
-| x-019 | Error | endnotes.xhtml | Line 1697 | Found: note-552 Expected: note-553 |
-| x-019 | Error | endnotes.xhtml | Line 1701 | Found: note-553 Expected: note-554 |
-| x-019 | Error | endnotes.xhtml | Line 1705 | Found: note-554 Expected: note-555 |
-| x-019 | Error | endnotes.xhtml | Line 1708 | Found: note-555 Expected: note-556 |
-| x-019 | Error | endnotes.xhtml | Line 1711 | Found: note-556 Expected: note-557 |
-| x-019 | Error | endnotes.xhtml | Line 1714 | Found: note-557 Expected: note-558 |
-| x-019 | Error | endnotes.xhtml | Line 1717 | Found: note-558 Expected: note-559 |
-| x-019 | Error | endnotes.xhtml | Line 1720 | Found: note-559 Expected: note-560 |
-| x-019 | Error | endnotes.xhtml | Line 1723 | Found: note-560 Expected: note-561 |
-| x-019 | Error | endnotes.xhtml | Line 1726 | Found: note-561 Expected: note-562 |
-| x-019 | Error | endnotes.xhtml | Line 1729 | Found: note-562 Expected: note-563 |
-| x-019 | Error | endnotes.xhtml | Line 1732 | Found: note-563 Expected: note-564 |
-| x-019 | Error | endnotes.xhtml | Line 1735 | Found: note-564 Expected: note-565 |
-| x-019 | Error | endnotes.xhtml | Line 1738 | Found: note-565 Expected: note-566 |
-| x-019 | Error | endnotes.xhtml | Line 1741 | Found: note-566 Expected: note-567 |
-| x-019 | Error | endnotes.xhtml | Line 1744 | Found: note-567 Expected: note-568 |
-| x-019 | Error | endnotes.xhtml | Line 1747 | Found: note-568 Expected: note-569 |
-| x-019 | Error | endnotes.xhtml | Line 1750 | Found: note-569 Expected: note-570 |
-| x-019 | Error | endnotes.xhtml | Line 1753 | Found: note-570 Expected: note-571 |
-| x-019 | Error | endnotes.xhtml | Line 1756 | Found: note-571 Expected: note-572 |
-| x-019 | Error | endnotes.xhtml | Line 1759 | Found: note-572 Expected: note-573 |
-| x-019 | Error | endnotes.xhtml | Line 1762 | Found: note-573 Expected: note-574 |
-| x-019 | Error | endnotes.xhtml | Line 1765 | Found: note-574 Expected: note-575 |
-| x-019 | Error | endnotes.xhtml | Line 1768 | Found: note-575 Expected: note-576 |
-| x-019 | Error | endnotes.xhtml | Line 1771 | Found: note-576 Expected: note-577 |
-| x-019 | Error | endnotes.xhtml | Line 1775 | Found: note-577 Expected: note-578 |
-| x-019 | Error | endnotes.xhtml | Line 1779 | Found: note-578 Expected: note-579 |
-| x-019 | Error | endnotes.xhtml | Line 1782 | Found: note-579 Expected: note-580 |
-| x-019 | Error | endnotes.xhtml | Line 1785 | Found: note-580 Expected: note-581 |
-| x-019 | Error | endnotes.xhtml | Line 1788 | Found: note-581 Expected: note-582 |
-| x-019 | Error | endnotes.xhtml | Line 1791 | Found: note-582 Expected: note-583 |
-| x-019 | Error | endnotes.xhtml | Line 1794 | Found: note-583 Expected: note-584 |
-| x-019 | Error | endnotes.xhtml | Line 1797 | Found: note-584 Expected: note-585 |
-| x-019 | Error | endnotes.xhtml | Line 1800 | Found: note-585 Expected: note-586 |
-| x-019 | Error | endnotes.xhtml | Line 1803 | Found: note-586 Expected: note-587 |
-| x-019 | Error | endnotes.xhtml | Line 1806 | Found: note-587 Expected: note-588 |
-| x-019 | Error | endnotes.xhtml | Line 1809 | Found: note-588 Expected: note-589 |
-| x-019 | Error | endnotes.xhtml | Line 1812 | Found: note-589 Expected: note-590 |
-| x-019 | Error | endnotes.xhtml | Line 1815 | Found: note-590 Expected: note-591 |
-| x-019 | Error | endnotes.xhtml | Line 1818 | Found: note-591 Expected: note-592 |
-| x-019 | Error | endnotes.xhtml | Line 1821 | Found: note-592 Expected: note-593 |
-| x-019 | Error | endnotes.xhtml | Line 1824 | Found: note-593 Expected: note-594 |
-| x-019 | Error | endnotes.xhtml | Line 1827 | Found: note-594 Expected: note-595 |
-| x-019 | Error | endnotes.xhtml | Line 1830 | Found: note-595 Expected: note-596 |
-| x-019 | Error | endnotes.xhtml | Line 1833 | Found: note-596 Expected: note-597 |
-| x-019 | Error | endnotes.xhtml | Line 1836 | Found: note-597 Expected: note-598 |
-| x-019 | Error | endnotes.xhtml | Line 1839 | Found: note-598 Expected: note-599 |
-| x-019 | Error | endnotes.xhtml | Line 1842 | Found: note-599 Expected: note-600 |
-| x-019 | Error | endnotes.xhtml | Line 1845 | Found: note-600 Expected: note-601 |
-| x-019 | Error | endnotes.xhtml | Line 1849 | Found: note-601 Expected: note-602 |
-| x-019 | Error | endnotes.xhtml | Line 1853 | Found: note-602 Expected: note-603 |
-| x-019 | Error | endnotes.xhtml | Line 1856 | Found: note-603 Expected: note-604 |
-| x-019 | Error | endnotes.xhtml | Line 1859 | Found: note-604 Expected: note-605 |
-| x-019 | Error | endnotes.xhtml | Line 1862 | Found: note-605 Expected: note-606 |
-| x-019 | Error | endnotes.xhtml | Line 1865 | Found: note-606 Expected: note-607 |
-| x-019 | Error | endnotes.xhtml | Line 1868 | Found: note-607 Expected: note-608 |
-| x-019 | Error | endnotes.xhtml | Line 1871 | Found: note-608 Expected: note-609 |
-| x-019 | Error | endnotes.xhtml | Line 1874 | Found: note-609 Expected: note-610 |
-| x-019 | Error | endnotes.xhtml | Line 1877 | Found: note-610 Expected: note-611 |
-| x-019 | Error | endnotes.xhtml | Line 1880 | Found: note-611 Expected: note-612 |
-| x-019 | Error | endnotes.xhtml | Line 1883 | Found: note-612 Expected: note-613 |
-| x-019 | Error | endnotes.xhtml | Line 1886 | Found: note-613 Expected: note-614 |
-| x-019 | Error | endnotes.xhtml | Line 1889 | Found: note-614 Expected: note-615 |
-| x-019 | Error | endnotes.xhtml | Line 1892 | Found: note-615 Expected: note-616 |
-| x-019 | Error | endnotes.xhtml | Line 1895 | Found: note-616 Expected: note-617 |
-| x-019 | Error | endnotes.xhtml | Line 1898 | Found: note-617 Expected: note-618 |
-| x-019 | Error | endnotes.xhtml | Line 1901 | Found: note-618 Expected: note-619 |
-| x-019 | Error | endnotes.xhtml | Line 1905 | Found: note-619 Expected: note-620 |
-| x-019 | Error | endnotes.xhtml | Line 1909 | Found: note-620 Expected: note-621 |
-| x-019 | Error | endnotes.xhtml | Line 1912 | Found: note-621 Expected: note-622 |
-| x-019 | Error | endnotes.xhtml | Line 1915 | Found: note-622 Expected: note-623 |
-| x-019 | Error | endnotes.xhtml | Line 1918 | Found: note-623 Expected: note-624 |
-| x-019 | Error | endnotes.xhtml | Line 1921 | Found: note-624 Expected: note-625 |
-| x-019 | Error | endnotes.xhtml | Line 1924 | Found: note-625 Expected: note-626 |
-| x-019 | Error | endnotes.xhtml | Line 1927 | Found: note-626 Expected: note-627 |
-| x-019 | Error | endnotes.xhtml | Line 1931 | Found: note-627 Expected: note-628 |
-| x-019 | Error | endnotes.xhtml | Line 1935 | Found: note-628 Expected: note-629 |
-| x-019 | Error | endnotes.xhtml | Line 1938 | Found: note-629 Expected: note-630 |
-| x-019 | Error | endnotes.xhtml | Line 1941 | Found: note-630 Expected: note-631 |
-| x-019 | Error | endnotes.xhtml | Line 1944 | Found: note-631 Expected: note-632 |
-| x-019 | Error | endnotes.xhtml | Line 1947 | Found: note-632 Expected: note-633 |
-| x-019 | Error | endnotes.xhtml | Line 1950 | Found: note-633 Expected: note-634 |
-| x-019 | Error | endnotes.xhtml | Line 1953 | Found: note-634 Expected: note-635 |
-| x-019 | Error | endnotes.xhtml | Line 1956 | Found: note-635 Expected: note-636 |
-| x-019 | Error | endnotes.xhtml | Line 1960 | Found: note-636 Expected: note-637 |
-| x-019 | Error | endnotes.xhtml | Line 1964 | Found: note-637 Expected: note-638 |
-| x-019 | Error | endnotes.xhtml | Line 1967 | Found: note-638 Expected: note-639 |
-| x-019 | Error | endnotes.xhtml | Line 1970 | Found: note-639 Expected: note-640 |
-| x-019 | Error | endnotes.xhtml | Line 1973 | Found: note-640 Expected: note-641 |
-| x-019 | Error | endnotes.xhtml | Line 1976 | Found: note-641 Expected: note-642 |
-| x-019 | Error | endnotes.xhtml | Line 1979 | Found: note-642 Expected: note-643 |
-| x-019 | Error | endnotes.xhtml | Line 1982 | Found: note-643 Expected: note-644 |
-| x-019 | Error | endnotes.xhtml | Line 1985 | Found: note-644 Expected: note-645 |
-| x-019 | Error | endnotes.xhtml | Line 1988 | Found: note-645 Expected: note-646 |
-| x-019 | Error | endnotes.xhtml | Line 1991 | Found: note-646 Expected: note-647 |
-| x-019 | Error | endnotes.xhtml | Line 1994 | Found: note-647 Expected: note-648 |
-| x-019 | Error | endnotes.xhtml | Line 1997 | Found: note-648 Expected: note-649 |
-| x-019 | Error | endnotes.xhtml | Line 2000 | Found: note-649 Expected: note-650 |
-| x-019 | Error | endnotes.xhtml | Line 2003 | Found: note-650 Expected: note-651 |
-| x-019 | Error | endnotes.xhtml | Line 2006 | Found: note-651 Expected: note-652 |
-| x-019 | Error | endnotes.xhtml | Line 2009 | Found: note-652 Expected: note-653 |
-| x-019 | Error | endnotes.xhtml | Line 2013 | Found: note-653 Expected: note-654 |
-| x-019 | Error | endnotes.xhtml | Line 2017 | Found: note-654 Expected: note-655 |
-| x-019 | Error | endnotes.xhtml | Line 2020 | Found: note-655 Expected: note-656 |
-| x-019 | Error | endnotes.xhtml | Line 2027 | Found: note-656 Expected: note-657 |
-| x-019 | Error | endnotes.xhtml | Line 2030 | Found: note-657 Expected: note-658 |
-| x-019 | Error | endnotes.xhtml | Line 2033 | Found: note-658 Expected: note-659 |
-| x-019 | Error | endnotes.xhtml | Line 2036 | Found: note-659 Expected: note-660 |
-| x-019 | Error | endnotes.xhtml | Line 2039 | Found: note-660 Expected: note-661 |
-| x-019 | Error | endnotes.xhtml | Line 2043 | Found: note-661 Expected: note-662 |
-| x-019 | Error | endnotes.xhtml | Line 2047 | Found: note-662 Expected: note-663 |
-| x-019 | Error | endnotes.xhtml | Line 2050 | Found: note-663 Expected: note-664 |
-| x-019 | Error | endnotes.xhtml | Line 2053 | Found: note-664 Expected: note-665 |
-| x-019 | Error | endnotes.xhtml | Line 2056 | Found: note-665 Expected: note-666 |
-| x-019 | Error | endnotes.xhtml | Line 2059 | Found: note-666 Expected: note-667 |
-| x-019 | Error | endnotes.xhtml | Line 2062 | Found: note-667 Expected: note-668 |
-| x-019 | Error | endnotes.xhtml | Line 2065 | Found: note-668 Expected: note-669 |
-| x-019 | Error | endnotes.xhtml | Line 2068 | Found: note-669 Expected: note-670 |
-| x-019 | Error | endnotes.xhtml | Line 2071 | Found: note-670 Expected: note-671 |
-| x-019 | Error | endnotes.xhtml | Line 2074 | Found: note-671 Expected: note-672 |
-| x-019 | Error | endnotes.xhtml | Line 2077 | Found: note-672 Expected: note-673 |
-| x-019 | Error | endnotes.xhtml | Line 2080 | Found: note-673 Expected: note-674 |
-| x-019 | Error | endnotes.xhtml | Line 2084 | Found: note-674 Expected: note-675 |
-| x-019 | Error | endnotes.xhtml | Line 2087 | Found: note-675 Expected: note-676 |
-| x-019 | Error | endnotes.xhtml | Line 2090 | Found: note-676 Expected: note-677 |
-| x-019 | Error | endnotes.xhtml | Line 2093 | Found: note-677 Expected: note-678 |
-| x-019 | Error | endnotes.xhtml | Line 2096 | Found: note-678 Expected: note-679 |
-| x-019 | Error | endnotes.xhtml | Line 2099 | Found: note-679 Expected: note-680 |
-| x-019 | Error | endnotes.xhtml | Line 2102 | Found: note-680 Expected: note-681 |
-| x-019 | Error | endnotes.xhtml | Line 2105 | Found: note-681 Expected: note-682 |
-| x-019 | Error | endnotes.xhtml | Line 2108 | Found: note-682 Expected: note-683 |
-| x-019 | Error | endnotes.xhtml | Line 2111 | Found: note-683 Expected: note-684 |
-| x-019 | Error | endnotes.xhtml | Line 2114 | Found: note-684 Expected: note-685 |
-| x-019 | Error | endnotes.xhtml | Line 2117 | Found: note-685 Expected: note-686 |
-| x-019 | Error | endnotes.xhtml | Line 2120 | Found: note-686 Expected: note-687 |
-| x-019 | Error | endnotes.xhtml | Line 2123 | Found: note-687 Expected: note-688 |
-| x-019 | Error | endnotes.xhtml | Line 2126 | Found: note-688 Expected: note-689 |
-| x-019 | Error | endnotes.xhtml | Line 2129 | Found: note-689 Expected: note-690 |
-| x-019 | Error | endnotes.xhtml | Line 2132 | Found: note-690 Expected: note-691 |
-| x-019 | Error | endnotes.xhtml | Line 2135 | Found: note-691 Expected: note-692 |
-| x-019 | Error | endnotes.xhtml | Line 2138 | Found: note-692 Expected: note-693 |
-| x-019 | Error | endnotes.xhtml | Line 2141 | Found: note-693 Expected: note-694 |
-| x-019 | Error | endnotes.xhtml | Line 2144 | Found: note-694 Expected: note-695 |
-| x-019 | Error | endnotes.xhtml | Line 2147 | Found: note-695 Expected: note-696 |
-| x-019 | Error | endnotes.xhtml | Line 2150 | Found: note-696 Expected: note-697 |
-| x-019 | Error | endnotes.xhtml | Line 2153 | Found: note-697 Expected: note-698 |
-| x-019 | Error | endnotes.xhtml | Line 2156 | Found: note-698 Expected: note-699 |
-| x-019 | Error | endnotes.xhtml | Line 2159 | Found: note-699 Expected: note-700 |
-| x-019 | Error | endnotes.xhtml | Line 2162 | Found: note-700 Expected: note-701 |
-| x-019 | Error | endnotes.xhtml | Line 2165 | Found: note-701 Expected: note-702 |
-| x-019 | Error | endnotes.xhtml | Line 2168 | Found: note-702 Expected: note-703 |
-| x-019 | Error | endnotes.xhtml | Line 2171 | Found: note-703 Expected: note-704 |
-| x-019 | Error | endnotes.xhtml | Line 2174 | Found: note-704 Expected: note-705 |
-| x-019 | Error | endnotes.xhtml | Line 2177 | Found: note-705 Expected: note-706 |
 | y-028 | Manual Review | endnotes.xhtml |  | Possible typo: <abbr> directly preceded or followed by letter. |
 | y-028 | Manual Review | endnotes.xhtml | Line 184 | <abbr>p.</abbr> |
 | m-030 | Manual Review | family-tree-1.xhtml |  | introduction semantic inflection found, but no MARC relator win (Writer of introduction). |
@@ -708,6 +688,8 @@
 | x-013 | Error | introduction-1.xhtml | Line 65 | <p class="mt2 noi smcap"> |
 | x-013 | Error | introduction-1.xhtml |  | CSS class found in XHTML, but not any CSS file. |
 | x-013 | Error | introduction-1.xhtml | Line 65 | <p class="mt2 noi smcap"> |
+| x-018 | Error | introduction-1.xhtml |  | Unused @id attribute. |
+| x-018 | Error | introduction-1.xhtml | Line 66 | <a href="endnotes.xhtml#note-705" id="noteref-705" epub:type="noteref"> |
 | x-024 | Error | introduction-1.xhtml |  | Illegal character in @id attribute. |
 | x-024 | Error | introduction-1.xhtml | Line 11 | <section id="fiction-in-Japan" epub:type="z3998:subchapter"> |
 | m-030 | Manual Review | introduction-2.xhtml |  | introduction semantic inflection found, but no MARC relator win (Writer of introduction). |

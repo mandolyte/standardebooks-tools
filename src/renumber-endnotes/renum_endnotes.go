@@ -21,17 +21,27 @@ func main() {
 		os.Exit(1)
 	}
 
-	// Match <li ... id="note-<digits>" ...> regardless of attribute order
-	liIDRe := regexp.MustCompile(`(<li\b[^>]*\bid="note-)\d+(")`)
+	// Match each <li ... id="note-<digits>" ...>...</li> block across multiple lines
+	liBlockRe := regexp.MustCompile(`(?s)<li\b[^>]*\bid="note-\d+"[^>]*>.*?</li>`)
+	// Anchor to ^ so only the opening <li> tag of the block is modified
+	liIDRe := regexp.MustCompile(`^(<li\b[^>]*\bid="note-)\d+(")`)
+	// Match any <a> tag containing epub:type="backlink" regardless of attribute order
+	backlinkAnchorRe := regexp.MustCompile(`<a\b[^>]*\bepub:type="backlink"[^>]*>`)
+	noterefRe := regexp.MustCompile(`(#noteref-)\d+`)
 
 	currentNum := 1
 	count := 0
 
-	updated := liIDRe.ReplaceAllFunc(data, func(match []byte) []byte {
+	updated := liBlockRe.ReplaceAllFunc(data, func(block []byte) []byte {
 		numStr := strconv.Itoa(currentNum)
 		currentNum++
 		count++
-		return liIDRe.ReplaceAll(match, []byte("${1}"+numStr+"${2}"))
+
+		res := liIDRe.ReplaceAll(block, []byte("${1}"+numStr+"${2}"))
+		res = backlinkAnchorRe.ReplaceAllFunc(res, func(anchor []byte) []byte {
+			return noterefRe.ReplaceAll(anchor, []byte("${1}"+numStr))
+		})
+		return res
 	})
 
 	if err := os.WriteFile(filePath, updated, 0644); err != nil {
@@ -39,5 +49,5 @@ func main() {
 		os.Exit(1)
 	}
 
-	fmt.Printf("Done. Renumbered %d endnote(s) from note-1 to note-%d.\n", count, count)
+	fmt.Printf("Done. Renumbered %d endnote(s) and their backlinks from 1 to %d.\n", count, count)
 }
