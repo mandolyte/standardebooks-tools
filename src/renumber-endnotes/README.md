@@ -32,7 +32,11 @@ There are duplicate id numbers in the file, so simply renumber all the id number
 
 ### Requirements
 
-Write a goland program that parses the XHTML file and renumbers the id attribute value for each "li" element. 
+Write a goland program that parses the XHTML file and renumbers the id attribute value for each "li" element.
+
+In the "li" element, the id and the noteref numbers are related. In the examples above, "note-1" is the id for the "li" element and the noteref number in the href attribute of the enclosed "a" element is "noteref-1".
+
+Similarly, a value of "note-55" in the "li" element  would have "noteref-55" in the "a" element.
 
 - Input: the filename to renumber
 - Output: the same XHTML file unmodified except for the new renumbered id values
