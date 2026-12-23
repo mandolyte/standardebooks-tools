@@ -3,6 +3,7 @@ package main
 import (
 	"bufio"
 	"encoding/csv"
+	"flag"
 	"fmt"
 	"io"
 	"os"
@@ -131,9 +132,25 @@ func ParseUnicodeTable(r io.Reader) ([][]string, error) {
 	return rows, scanner.Err()
 }
 
+// FilterByCode keeps the header row (index 0) and only data rows whose Code
+// (column 0) matches targetCode. If targetCode is empty, all rows are returned.
+func FilterByCode(rows [][]string, targetCode string) [][]string {
+	if targetCode == "" || len(rows) <= 1 {
+		return rows
+	}
+
+	filtered := [][]string{rows[0]}
+	for _, row := range rows[1:] {
+		if row[0] == targetCode {
+			filtered = append(filtered, row)
+		}
+	}
+	return filtered
+}
+
 // SortRows sorts data rows (leaving the header row at index 0) by:
 // 1. Code (column 0)
-// 2. File name (column 2)
+// 2. File name length, then lexical value (column 2)
 // 3. Line number (column 3, sorted numerically)
 func SortRows(rows [][]string) {
 	if len(rows) <= 2 {
@@ -146,7 +163,10 @@ func SortRows(rows [][]string) {
 		if data[i][0] != data[j][0] {
 			return data[i][0] < data[j][0]
 		}
-		// 2. File name (col 2)
+		// 2. File name (col 2): length first, then lexical value
+		if len(data[i][2]) != len(data[j][2]) {
+			return len(data[i][2]) < len(data[j][2])
+		}
 		if data[i][2] != data[j][2] {
 			return data[i][2] < data[j][2]
 		}
@@ -300,6 +320,14 @@ func isHorizontalBorder(s string) bool {
 }
 
 func main() {
+	codeFilter := flag.String("code", "", "Optional code value from column 1 to filter rows by")
+	flag.Parse()
+
+	// Also allow passing the code as a positional argument (e.g., `go run . m-045`)
+	if *codeFilter == "" && flag.NArg() > 0 {
+		*codeFilter = flag.Arg(0)
+	}
+
 	inFile, err := os.Open("lint.txt")
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error opening input: %v\n", err)
@@ -312,6 +340,9 @@ func main() {
 		fmt.Fprintf(os.Stderr, "Parsing failed: %v\n", err)
 		return
 	}
+
+	// Filter rows by optional code argument before sorting and writing
+	rows = FilterByCode(rows, strings.TrimSpace(*codeFilter))
 
 	// Sort data rows in place before writing either output format
 	SortRows(rows)

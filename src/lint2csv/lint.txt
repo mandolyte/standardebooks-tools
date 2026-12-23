@@ -1,14 +1,6 @@
 ┏━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃ Code  ┃ Severity      ┃ File                      ┃ Message                                                                                 ┃
 ┡━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
-│ t-003 │ Manual Review │ chapter-5.xhtml           │ “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p>        │
-│       │               │                           │ elements, it’s correct grammar to omit closing ” until the last <p> of dialog.          │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 28 │ “I have only this small request to make: that you will carry to your mistress the       │
-│       │               │                           │ following poem: “                                                                       │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 42 │ “Why did you not tell me this before? “                                                 │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ t-064 │ Manual Review │ chapter-5.xhtml           │ Title not correctly titlecased. Hint: Non-English titles should have an @xml:lang       │
 │       │               │                           │ attribute as they have different titlecasing rules.                                     │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
