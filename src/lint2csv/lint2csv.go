@@ -6,6 +6,8 @@ import (
 	"fmt"
 	"io"
 	"os"
+	"sort"
+	"strconv"
 	"strings"
 	"unicode/utf8"
 )
@@ -127,6 +129,44 @@ func ParseUnicodeTable(r io.Reader) ([][]string, error) {
 	}
 
 	return rows, scanner.Err()
+}
+
+// SortRows sorts data rows (leaving the header row at index 0) by:
+// 1. Code (column 0)
+// 2. File name (column 2)
+// 3. Line number (column 3, sorted numerically)
+func SortRows(rows [][]string) {
+	if len(rows) <= 2 {
+		return
+	}
+
+	data := rows[1:]
+	sort.SliceStable(data, func(i, j int) bool {
+		// 1. Code (col 0)
+		if data[i][0] != data[j][0] {
+			return data[i][0] < data[j][0]
+		}
+		// 2. File name (col 2)
+		if data[i][2] != data[j][2] {
+			return data[i][2] < data[j][2]
+		}
+		// 3. Line number (col 3) - numeric comparison
+		return parseLineNumber(data[i][3]) < parseLineNumber(data[j][3])
+	})
+}
+
+// parseLineNumber extracts the numeric value from strings like "Line 10".
+// Empty or non-numeric entries return -1 so they sort before numbered lines.
+func parseLineNumber(s string) int {
+	s = strings.TrimSpace(strings.TrimPrefix(s, "Line"))
+	if s == "" {
+		return -1
+	}
+	n, err := strconv.Atoi(s)
+	if err != nil {
+		return -1
+	}
+	return n
 }
 
 // WriteCSV writes parsed rows to an io.Writer in RFC 4180 CSV format.
@@ -272,6 +312,9 @@ func main() {
 		fmt.Fprintf(os.Stderr, "Parsing failed: %v\n", err)
 		return
 	}
+
+	// Sort data rows in place before writing either output format
+	SortRows(rows)
 
 	// Write CSV output
 	csvFile, err := os.Create("lint.csv")

@@ -1,38 +1,15 @@
 | Code | Severity | File | Line | Message |
 | --- | --- | --- | --- | --- |
-| y-031 | Manual Review | chapter-2.xhtml |  | Possible typo: Dialog tag missing punctuation. |
-| y-031 | Manual Review | chapter-2.xhtml | Line 39 | <p>Tō no Chūjō nodded. “Some” he said “have imagined that by arousing a baseless suspicion in the mind of the beloved we can revive a waning devotion. But this experiment is very dangerous. Those who recommend it are confident that so long as resentment is groundless one need only suffer it in silence and all will soon be well. I have observed however that this is by no means the case.</p> |
-| y-031 | Manual Review | chapter-2.xhtml | Line 83 | <p>“Well” said Genji “and did she write a message to go with it?” “Oh nothing very out-of-the-ordinary,” said Tō no Chūjō. “She wrote: ‘Though tattered be the hillman’s hedge, deign sometimes to look with kindness upon the Child-flower that grows so sweetly there.’ This brought me to her side. As usual she did not reproach me, but she looked sad enough, and when I considered the dreary desolation of this home where every object wore an aspect no less depressing than the wailing voices of the crickets in the grass, she seemed to me like some unhappy princess in an ancient story, and wishing her to feel that it was for the mother’s sake and not the child’s that I had come, I answered with a poem in which I called the Child-flower by its other name ‘Bed-flower,’ and she replied with a poem that darkly hinted at the cruel tempest which had attended this Bed-flower’s birth. She spoke lightly and did not seem to be downright angry with me; and when a few tears fell she was at great pains to hide them, and seemed more distressed at the thought that I might imagine her to be unhappy than actually resentful of my conduct towards her. So I went away with an easy mind and it was some while before I came again. When at last I returned she had utterly disappeared, and if she is alive she must be living a wretched vagrant life. If while I still loved her she had but shown some outward sign of her resentment, she would not have ended thus as an outcast and wanderer; for I should never have dared to leave her so long neglected, and might in the end have acknowledged her and made her mine forever. The child too was a sweet creature, and I have spent much time in searching for them, but still without success.</p> |
-| y-031 | Manual Review | chapter-2.xhtml | Line 123 | <p>Next day, Genji again sent for the boy, who went to his sister saying “I am going to Prince Genji. Where is your answer to his letter?” “Tell him” she answered “that there is no one here who reads such letters.” The boy burst out laughing. “Why, you silly, how could I say such a thing to him. He told me himself to be sure to bring an answer.” It infuriated her to think that Genji should have thus taken the boy into his confidence and she answered angrily, “He has no business to talk to you about such things at your age. If that is what you talk about you had better not go to him any more.” “But he sent for me” said the boy, and started off.</p> |
-| t-003 | Manual Review | chapter-3.xhtml |  | “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p> elements, it’s correct grammar to omit closing ” until the last <p> of dialog. |
-| t-003 | Manual Review | chapter-3.xhtml | Line 21 | “And am I now to go home again? “ |
-| y-031 | Manual Review | chapter-3.xhtml |  | Possible typo: Dialog tag missing punctuation. |
-| y-031 | Manual Review | chapter-3.xhtml | Line 32 | <p>He went to wake his page who was lying not far away. The boy sprang instantly to his feet, for he was sleeping very lightly, not knowing when his help might be required. He opened the door as quietly as he could. “Who is that?” someone called out in great alarm. It was the voice of an old woman who worked in the house. “It is I” answered the boy uneasily. “What are you walking about here for at this time of night?” and scolding as she came, she began to advance towards the door. “Bother her” thought the boy, but he answered hastily “It’s all right, I am only going outside for a minute;” but just as Genji passed through the door, the moon of dawn suddenly emerged in all her brightness. Seeing a grown man’s figure appear in the doorway “Whom have you got with you?” the old lady asked, and then answering her own question “Why it is Mimbu! what an outrageous height that girl has grown to!” and continuing to imagine that the boy was walking with Mimbu, a maidservant whose lankiness was a standing joke in the house, “and you will soon be as big as she is, little Master!” she cried, and so saying came out through the door that they had just passed through. Genji felt very uncomfortable, and making no answer on the supposed Mimbu’s behalf, he stood in the shadow at the end of the corridor, hiding himself as best he could. “You have been on duty, haven’t you dear?” said the old lady as she came towards them. “I have been terribly bad with the colic since yesterday and was lying up, but they were shorthanded last night, and I had to go and help, though I did feel very queer all the while.” And then, without waiting for them to answer, “Oh, my pain, my poor pain,” she muttered “I can’t stop here talking like this” and she hobbled past them without looking up.</p> |
-| t-003 | Manual Review | chapter-4.xhtml |  | “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p> elements, it’s correct grammar to omit closing ” until the last <p> of dialog. |
-| t-003 | Manual Review | chapter-4.xhtml | Line 54 | “is not that an omen that our love shall last through many lives to come? “ |
-| y-031 | Manual Review | chapter-4.xhtml |  | Possible typo: Dialog tag missing punctuation. |
-| y-031 | Manual Review | chapter-4.xhtml | Line 19 | <p>“I heard some days ago” said Genji “that you were very dangerously ill, and was in great anxiety. It is sad now to find you in this penitential garb. You must live longer yet, and see me rise in the world, that you may be born again high in the ninth sphere of Amida’s Paradise. For they say that those who died with longings unfulfilled are burdened with an evil Karma in their life to come.”</p> |
-| y-031 | Manual Review | chapter-4.xhtml | Line 21 | <p>The old lady’s children thought it very improper that their mother, having taken holy orders, should show so lively an interest in a human career. Certain that Genji himself would be very much shocked, they exchanged uneasy glances. He was on the contrary deeply touched. “When I was a child” he said “those who were dearest to me were early taken away, and although there were many who gave a hand to my upbringing, it was to you only, dear nurse, that I was deeply and tenderly attached. When I grew up I could not any longer be often in your company. I have not even been able to come here and see you as often as I wanted to. But in all the long time which has passed since I was last here, I have thought a great deal about you and wished that life did not force so many bitter partings upon us.”</p> |
-| y-031 | Manual Review | chapter-4.xhtml | Line 59 | <p>The mist was gradually clearing away. They left the coach and went into the room which had been prepared for them. Though so quickly improvised, their quarters were admirably clean and well-provided, for the steward’s son had previously been a trusted house-servant of Genji’s and had also worked at the Great Hall. Coming now to their room he offered to send for some of Genji’s gentlemen, “For” he said “I cannot bear to see you going unattended.” “Do nothing of the kind,” said Genji; “I have come here because I do not wish to be disturbed. No one but yourself is to know that I have used this house,” and he exacted a promise of absolute secrecy. No regular meal had been prepared, but the steward brought them a little rice porridge. Then they lay down again to sleep together for the first time in this unfamiliar and so strangely different place.</p> |
-| y-031 | Manual Review | chapter-4.xhtml | Line 62 | <p>What were the people at the Palace thinking? Would he have been sent for? How far would the messengers pursue their search? He became quite agitated. Then there was the great lady in the Sixth Ward.<a href="endnotes.xhtml#note-53" id="noteref-53" epub:type="noteref">53</a> What a frenzy she must be in! This time, however, she really had good cause to be jealous. These and other unpleasant considerations were crowding into his head, when looking at the girl who lay beside him so trustfully, unconscious of all that was going on in his mind, he was suddenly filled with an overwhelming tenderness towards her. How tiresome the other was, with her eternal susceptibilities, jealousies and suspicions! For a while at any rate he would stop seeing her. As the night wore on they began sometimes to doze. Suddenly Genji saw standing over him the figure of a woman, tall and majestic: “You who think yourself so fine, how comes it that you have brought to toy with you here this worthless common creature, picked up at random in the streets? I am astonished and displeased,” and with this she made as though to drag the lady from his side. Thinking that this was some nightmare or hallucination, he roused himself and sat up. The lamp had gone out. Somewhat agitated he drew his sword and laid it beside him, calling as he did so for Ukon. She came at once, looking a good deal scared herself. “Please wake the watchman in the cross-wing,” he said, “and tell him to bring a candle.” “All in the dark like this? How can I?” she answered. “Don’t be childish,” said Genji laughing and clapped his hands.<a href="endnotes.xhtml#note-54" id="noteref-54" epub:type="noteref">54</a> The sound echoed desolately through the empty house. He could not make anyone hear; and meanwhile he noticed that his mistress was trembling from head to foot. What should he do? He was still undecided, when suddenly she burst out into a cold sweat. She seemed to be losing consciousness. “Do not fear, Sir” said Ukon “all her life she has been subject to these nightmare fits.” He remembered now how tired she had seemed in the morning and how she had lain with her eyes turned upwards as though in pain. “I will go myself and wake someone,” he said; “I am tired of clapping with only echoes to answer me. Do not leave her!” and drawing Ukon towards the bed he went in the direction of the main western door. But when he opened it, he found that the lamp in the cross-wing had also gone out. A wind had risen. The few attendants he had brought with him were already in bed. There was indeed only the steward’s son (the young man who had once been Genji’s body-servant), and the one young courtier who had attended him on all his visits. They answered when he called and sprang to their feet. “Come with a candle,” he said to the steward’s son, “and tell my man to get his bow and keep on twanging the string as loud as he can. I wonder anyone should sleep so soundly in such a deserted place. What has happened to Koremitsu?” “He waited for some time, but as you seemed to have no need of him, he went home, saying he would be back at daybreak.”</p> |
-| y-031 | Manual Review | chapter-4.xhtml | Line 64 | <p>He groped his way back into the room. She was lying just as he had left her, with Ukon face downwards beside her. “What are you doing there,” he cried? “Have you gone mad with fright? You have heard no doubt that in such lonely places as this, fox-spirits sometimes try to cast a spell upon men. But, dear people, you need not fear. I have come back, and will not let such creatures harm you.” And so saying he dragged Ukon from the bed. “Oh, Sir” she said “I felt so queer and frightened that I fell flat down upon my face; and what my poor lady must be going through I dare not think.” “Then try not to add to her fright,” said Genji, and pushing her aside bent over the prostate form. The girl was scarcely breathing. He touched her; she was quite limp. She did not know him.</p> |
-| y-031 | Manual Review | chapter-4.xhtml | Line 78 | <p>At dusk Koremitsu came. The story of Genji’s pollution had turned all visitors from the door, and Koremitsu found his palace utterly deserted. “What happened?” said Genji, summoning him, “you are sure that she is dead?” and holding his sleeve before his face he wept. “All is over; of that there is no doubt,” said Koremitsu, also in tears; “and since it is not possible for them to keep the body long, I have arranged with a very respectable aged priest who is my friend that the ceremony shall take place tomorrow, since tomorrow chances to be a good calendar day.” “And what of her gentlewoman?” asked Genji. “I fear she will not live,” said Koremitsu. “She cries out that she must follow her mistress and this morning, had I not held her, she would have cast herself from a high rock. She threatened to tell the servants at my lady’s house, but I prevailed upon her to think the matter over quietly before she did this.” “Poor thing,” said Genji, “small wonder that she should be thus distracted. I too am feeling strangely disordered and do not know what will become of me.” “Torment yourself no more,” said Koremitsu. “All things happen as they must. Here is one who will handle this matter very prudently for you, and none shall be the wiser.” “Happen as they must. You are right,” said Genji “and so I try to persuade myself. But in the pursuit of one’s own wanton pleasures to have done harm and to have caused someone’s death⁠—that is a hideous crime; a terrible load of sin to bear with me through the world. Do not tell even your sister; much less your mother the nun, for I am ashamed that she should even know I have ever done that kind of thing.”<a href="endnotes.xhtml#note-56" id="noteref-56" epub:type="noteref">56</a> “Do not fear” answered Koremitsu. “Even to the priests, who must to a certain extent be let into the secret, I have told a long made-up tale” and Genji felt a little easier in his mind.</p> |
-| y-031 | Manual Review | chapter-4.xhtml | Line 98 | <p>Yes, this was all just as Tō no Chūjō had described. “I think there was some mention of a child that Chūjō was vexed to have lost sight of,” said Genji more interested than ever; “am I right?” “Yes, indeed,” she answered “it was born in the spring of last year, a girl, and a fine child it was.” “Where is it now?” asked Genji. “Could you get hold of it and bring it to me here without letting anyone know where you were taking it? It would be a great comfort to me in my present misery to have some remembrance of her near me;” and he added, “I ought of course to tell Chūjō, but that would lead to useless and painful discussions about what has happened. Somehow or other I will manage to bring her up here in my palace. I think there can be no harm in that. And you will easily enough find some story to tell to whatever people are now looking after her.” “I am very glad that this has entered your head,” said Ukon, “it would be a poor lookout for her to grow up in the quarter where she is now living. With no one properly belonging to her and in such a part of the town.⁠ ⁠…”</p> |
 | t-003 | Manual Review | chapter-5.xhtml |  | “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p> elements, it’s correct grammar to omit closing ” until the last <p> of dialog. |
 | t-003 | Manual Review | chapter-5.xhtml | Line 28 | “I have only this small request to make: that you will carry to your mistress the following poem: “ |
 | t-003 | Manual Review | chapter-5.xhtml | Line 42 | “Why did you not tell me this before? “ |
 | t-064 | Manual Review | chapter-5.xhtml |  | Title not correctly titlecased. Hint: Non-English titles should have an @xml:lang attribute as they have different titlecasing rules. |
 | t-064 | Manual Review | chapter-5.xhtml | Line 66 | <i epub:type="se:name.publication.poem">Musashi-no</i> |
-| y-031 | Manual Review | chapter-5.xhtml |  | Possible typo: Dialog tag missing punctuation. |
-| y-031 | Manual Review | chapter-5.xhtml | Line 16 | <p>During a great part of the morning Genji was busy with his cure. When at last the ceremony was completed his attendants, dreading the hour at which the fever usually returned, strove to distract his attention by taking him a little way across the mountain to a point from which the Capital could be seen. “How lovely” cried Genji “are those distances half lost in haze, and that blur of shimmering woods that stretches out on every side. How could anyone be unhappy for a single instant who lived in such a place?” “This is nothing,” said one of his men. “If I could but show you the lakes and mountains of other provinces, you would soon see how far they excel all that you here admire”; and he began to tell him first of Mount Fuji and many another famous peak, and then of the West Country with all its pleasant bays and shores, till he quite forgot that it was the hour of his fever. “Yonder, nearest to us” the man continued, pointing to the sea “is the bay of Akashi in Harima. Note it well; for though it is not a very out-of-the-way place, yet the feeling one has there of being shut off from everything save one huge waste of sea makes it the strangest and most desolate spot I know. And there it is that the daughter of a lay priest who was once governor of the province presides over a mansion of quite disproportionate and unexpected magnificence. He is the descendant of a Prime Minister and was expected to cut a great figure in the world. But he is a man of very singular disposition and is averse to all society. For a time he was an officer in the Palace Guard, but he gave this up and accepted the province of Harima. However he soon quarrelled with the local people and, announcing that he had been badly treated and was going back to the Capital, he did nothing of the sort, but shaved his head and became a lay priest. Then instead of settling, as is usually done, on some secluded hillside, he built himself a house on the seashore, which may seem to you a very strange thing to do; but as a matter of fact, whereas in that province in one place or another a good many recluses have taken up their abode, the mountain-country is far more dull and lonely and would sorely have tried the patience of his young wife and child; and so as a compromise he chose the seashore. Once when I was travelling in the province of Harima I took occasion to visit his house and noted that, though at the Capital he had lived in a very modest style, here he had built on the most magnificent and lavish scale; as though determined in spite of what had happened (now that he was free from the bother of governing the province) to spend the rest of his days in the greatest comfort imaginable. But all the while he was making great preparations for the life to come and no ordained priest could have led a more austere and pious life.”</p> |
 | t-003 | Manual Review | chapter-6.xhtml |  | “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p> elements, it’s correct grammar to omit closing ” until the last <p> of dialog. |
 | t-003 | Manual Review | chapter-6.xhtml | Line 54 | “Why, when I might be playing with a beautiful child, do I spend my time with an ugly woman? “ |
 | t-041 | Error | chapter-7.xhtml |  | Illegal space before punctuation. |
 | t-041 | Error | chapter-7.xhtml | Line 45 | > ; admirably |
 | t-041 | Error | chapter-7.xhtml | Line 45 | t ;<a href="e |
-| y-031 | Manual Review | chapter-7.xhtml |  | Possible typo: Dialog tag missing punctuation. |
-| y-031 | Manual Review | chapter-7.xhtml | Line 30 | <p>He came to have a look at her before going off to the New Year’s Day reception at Court. “From today onwards you are a grown-up lady,” he said, and as he stood smiling at her he looked so charming and friendly that she could not bear him to go, and hoping that he would stay and play with her a little while longer she got out her toys. There was a doll’s kitchen only three feet high but fitted out with all the proper utensils, and a whole collection of little houses which Genji had made for her. Now she had got them all spread out over the floor so that it was difficult to move without treading on them. “Little Inu broke them yesterday,” she explained “when he was pretending to drive out the Old Year’s demons, and I am mending them.” She was evidently in great trouble. “What a tiresome child he is,” said Genji. “I will get them mended for you. Come, you must not cry on New Year’s Day,” and he went out. Many of the servants had collected at the end of the corridor to see him starting out for the Court in all his splendour. Murasaki too went out and watched him. When she came back she put a grand dress on one of her dolls and did a performance with it which she called “Prince Genji visiting the Emperor.” “This year,” said Shōnagon, looking on with disapproval, “you must really try not to be such a baby. It is time little girls stopped playing with dolls when they are ten years old, and now that you have got a kind gentleman wanting to be your husband you ought to try and show him that you can behave like a nice little grown-up lady or he will get tired of waiting.” She said this because she thought that it must be painful for Genji to see the child still so intent upon her games and be thus reminded that she was a mere baby. Her admonishment had the effect of making Murasaki for the first time aware that Genji was to be her husband. She knew all about husbands. Many of the maidservants had them, but such ugly ones! She was very glad that hers was so much younger and handsomer. Nevertheless the mere fact that she thought about the matter at all showed that she was beginning to grow up a little. Her childish ways and appearance were by no means so great a misfortune as Shōnagon supposed, for they went a long way towards allaying the suspicions which the child’s presence might otherwise have aroused in Genji’s somewhat puzzled household.</p> |
-| y-031 | Manual Review | chapter-7.xhtml | Line 46 | <p>It was intolerable, thought Tō no Chūjō, that Genji should be praised as a quiet and serious young man and should constantly rebuke him for his frivolity, while all the time he was carrying on a multiplicity of interesting intrigues which out of mere churlishness he kept entirely hidden from all his friends. For a long while Chūjō had been waiting for an opportunity to expose this sanctimonious imposture, and when he saw Genji enter the gentlewoman’s apartment you may be sure he was delighted. To scare him a little at such a moment would be an excellent way to punish him for his unfriendliness. He slackened his pace and watched. The wind sighed in the trees. It was getting very late. Surely Genji would soon begin to doze? And indeed he did now look as though he had fallen asleep. Chūjō stole on tiptoe into the room; but Genji who was only half dreaming instantly heard him, and not knowing that Chūjō had followed him got it into his head that it was a certain Commissioner of Works who years ago had been supposed to be an admirer of the lady. The idea of being discovered in such a situation by this important old gentleman filled him with horror. Furious with his companion for having exposed him to the chance of such a predicament: “This is too bad,” he whispered “I am going home. What possessed you to let me in on a night when you knew that someone else was coming?” He had only time to snatch up his cloak and hide behind a long folding screen before Chūjō entered the room and going straight up to the screen began in a businesslike manner to fold it up. Though she was no longer young the lady did not lose her head in this alarming crisis. Being a woman of fashion she had on more than one occasion found herself in an equally agitating position, and now despite her astonishment, after considering for a moment what had best be done with the intruder, she seized him by the back of his coat and with a practised though trembling hand pulled him away from the screen. Genji had still no idea that it was Chūjō. He had half a mind to show himself, but quickly remembered that he was oddly and inadequately clad, with his headdress all awry. He felt that if he ran for it he would cut much too strange a figure as he left the room, and for a moment he hesitated. Wondering how much longer Genji would take to recognize him Chūjō did not say a word but putting on the most ferocious air imaginable drew his sword from the scabbard. Whereupon the lady crying “Gentlemen! Gentlemen!” flung herself between them in an attitude of romantic supplication. They could hardly refrain from bursting into laughter. It was only by day when very carefully painted and bedizened that she still retained a certain superficial air of youth and charm. But now this woman of fifty-seven or eight, disturbed by a sudden brawl in the midst of her amours, created the most astonishing spectacle as she knelt at the feet of two young men in their ’teens beseeching them not to die for her. Chūjō however refrained from showing the slightest sign of amusement and continued to look as alarming and ferocious as he could. But he was now in full view and Genji realized in a moment that Chūjō had all the while known who he was and had been amusing himself at his expense. Much relieved at this discovery he grabbed at the scabbard from which Chūjō had drawn the sword and held it fast lest his friend should attempt to escape and then, despite his annoyance at having been followed, burst into an uncontrollable fit of laughter. “Are you in your right mind?” said Genji at last. “This is really a very poor sort of joke. Do you mind letting me get into my cloak?” Whereupon Chūjō snatched the cloak from him and would not give it back. “Very well then,” said Genji; “if you are to have my cloak I must have yours,” and so saying he pulled open the clasp of Chūjō’s belt and began tugging his cloak from his shoulders. Chūjō resisted and a long tussle followed in which the cloak was torn to shreds. “Should you now get it in exchange for yours, this tattered cloak will but reveal the secrets it is meant to hide,” recited Tō no Chūjō; to which Genji replied with an acrostic poem in which he complained that Chūjō with whom he shared so many secrets should have thought it necessary to spy upon him in this fashion. But neither was really angry with the other and setting their disordered costumes to rights they both took their departure. Genji discovered when he was alone that it had indeed upset him very much to find his movements had been watched, and he could not sleep. The lady felt utterly bewildered. On the floor she found a belt and a buckle which she sent to Genji next day with a complicated acrostic poem in which she compared these stranded properties to the weeds which after their straining and tugging the waves leave upon the shore. She added an allusion to the crystal river of her tears. He was irritated by her persistency but distressed at the shock to which she had been subjected by Chūjō’s foolish joke, and he answered with the poem: “At the antics of the prancing wave you have good cause to be angry; but blameless indeed is the shore on whose sands it lashed.” The belt was Chūjō’s; that was plain for it was darker in colour than his own cloak. And as he examined his cloak he noticed that the lower half of one sleeve was torn away. What a mess everything was in! He told himself with disgust that he was becoming a rowdy, a vulgar night-brawler. Such people, he knew, were always tearing their clothes and making themselves ridiculous. It was time to reform.</p> |
 | s-060 | Manual Review | chapter-8.xhtml |  | Italics on name that requires quotes instead. |
 | s-060 | Manual Review | chapter-8.xhtml | Line 17 | <i epub:type="se:name.music.song">Oborozuki-yo</i> |
 | t-064 | Manual Review | chapter-8.xhtml |  | Title not correctly titlecased. Hint: Non-English titles should have an @xml:lang attribute as they have different titlecasing rules. |
@@ -49,11 +26,6 @@
 | x-013 | Error | chapter-8.xhtml | Line 38 | <div class="small_92 stanza"> |
 | x-013 | Error | chapter-8.xhtml |  | CSS class found in XHTML, but not any CSS file. |
 | x-013 | Error | chapter-8.xhtml | Line 39 | <div class="i0"> |
-| y-031 | Manual Review | chapter-8.xhtml |  | Possible typo: Dialog tag missing punctuation. |
-| y-031 | Manual Review | chapter-8.xhtml | Line 47 | <p>But for “belt” he substituted “fan” and by this means he sought to discover which of the ladies was his friend. “Why, you have got it wrong! I never heard of <em>that</em> Korean” one of them cried. Certainly it was not she. But there was another who though she remained silent seemed to him to be sighing softly to herself. He stole towards the curtain-of-state behind which she was sitting and taking her hand in his at a venture he whispered the poem: “If on this day of shooting my arrow went astray, ’twas that in dim morning twilight only the mark had glimmered in my view.” And she, unable any longer to hide that she knew him, answered with the verse: “Had it been with the arrows of the heart that you had shot, though from the moon’s slim bow no brightness came would you have missed your mark?” Yes, it was her voice. He was delighted, and yet.⁠ ⁠…</p> |
-| y-031 | Manual Review | chapter-9.xhtml |  | Possible typo: Dialog tag missing punctuation. |
-| y-031 | Manual Review | chapter-9.xhtml | Line 52 | <p>Among the withered undergrowth in the garden Genji found to his delight a few gentians still blossoming and after Chūjō was gone he plucked some and bade the wet-nurse Saisō give them to the child’s grandmother, together with the verse: “This gentian flower that lingered amid the withered grasses of the hedge I send you in remembrance of the autumn that is passed.” “To you” he added “it will seem a poor thing in contrast to the flowers that are gone.” The Princess looked at her grandson’s innocent smiling face and thought that in beauty he was not far behind the child she had lost. Already her tears were pouring faster than a stormy wind shakes down the dry leaves from a tree, and when she read Genji’s message they flowed faster still. This was her answer: “New tears, but tears of joy it brings⁠—this blossom from a meadow that is now laid waste.”</p> |
-| y-031 | Manual Review | chapter-9.xhtml | Line 56 | <p>There was among these gentlewomen a little orphan girl who had been Aoi’s favourite among all her maids. Well knowing how desolate the child must now be feeling he said to her kindly: “Whose business is it now but mine to look after little Miss Até?” The girl burst into tears. In her short tunic, darker than the dresses the others were wearing, with black neckerchief and dark blue breeches she was a charming figure. “I hope” continued Genji “that there are some who despite the dull times they are likely to have in this house will choose, in memory of the past, to devote themselves to the care of the little prince whom I am leaving behind. If all who knew his mother are now to be dispersed his plight will be more wretched than before.” Again he promised never to forget them, but they knew well enough that his visits would be few and far between, and felt very despondent.</p> |
 | s-060 | Manual Review | chapter-10.xhtml |  | Italics on name that requires quotes instead. |
 | s-060 | Manual Review | chapter-10.xhtml | Line 89 | <i epub:type="se:name.music.song">Ballad of Takasago</i> |
 | s-032 | Error | chapter-12.xhtml |  | Invalid value for @epub:type attribute. |
@@ -145,8 +117,6 @@
 | x-013 | Error | chapter-23.xhtml | Line 21 | <div class="indent0 verse"> |
 | x-013 | Error | chapter-23.xhtml |  | CSS class found in XHTML, but not any CSS file. |
 | x-013 | Error | chapter-23.xhtml | Line 21 | <div class="indent0 verse"> |
-| x-018 | Error | chapter-23.xhtml |  | Unused @id attribute. |
-| x-018 | Error | chapter-23.xhtml | Line 48 | <a href="endnotes.xhtml#note-435" id="noteref-435" epub:type="noteref"> |
 | s-060 | Manual Review | chapter-24.xhtml |  | Italics on name that requires quotes instead. |
 | s-060 | Manual Review | chapter-24.xhtml | Line 17 | <i epub:type="se:name.music.song">The Royal Deer</i> |
 | s-060 | Manual Review | chapter-24.xhtml | Line 20 | <i epub:type="se:name.music.song">Gay Springtide Pleasures</i> |
@@ -186,14 +156,10 @@
 | c-008 | Manual Review | chapter-33.xhtml | Line 21 | <hr class="invisible"> |
 | x-013 | Error | chapter-33.xhtml |  | CSS class found in XHTML, but not any CSS file. |
 | x-013 | Error | chapter-33.xhtml | Line 21 | <hr class="invisible"> |
-| x-018 | Error | chapter-33.xhtml |  | Unused @id attribute. |
-| x-018 | Error | chapter-33.xhtml | Line 14 | <a href="endnotes.xhtml#note-554" id="noteref-554" epub:type="noteref"> |
 | t-041 | Error | chapter-34.xhtml |  | Illegal space before punctuation. |
 | t-041 | Error | chapter-34.xhtml | Line 82 | > ; but as so |
 | x-013 | Error | chapter-34.xhtml |  | CSS class found in XHTML, but not any CSS file. |
 | x-013 | Error | chapter-34.xhtml | Line 68 | <div class="poetry-container small90"> |
-| x-018 | Error | chapter-41.xhtml |  | Unused @id attribute. |
-| x-018 | Error | chapter-41.xhtml | Line 20 | <a href="endnotes.xhtml#note-663" id="noteref-663" epub:type="noteref"> |
 | m-036 | Error | colophon.xhtml |  | Variable not replaced with value. |
 | m-036 | Error | colophon.xhtml | Line 15 | YEAR |
 | m-036 | Error | colophon.xhtml | Line 17 | ORIGINAL_LANGUAGE |
@@ -257,353 +223,11 @@
 | s-056 | Error | endnotes.xhtml |  | Last <p> child of endnote missing backlink. |
 | s-056 | Error | endnotes.xhtml | Line 1285 | <li id="note-424"> |
 | s-056 | Error | endnotes.xhtml | Line 1356 | <li id="note-444"> |
-| s-057 | Error | endnotes.xhtml |  | Backlink noteref fragment identifier doesn’t match endnote number. |
-| s-057 | Error | endnotes.xhtml | Line 1109 | <a href="chapter-21.xhtml#noteref-364" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1112 | <a href="chapter-21.xhtml#noteref-365" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1115 | <a href="chapter-21.xhtml#noteref-366" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1118 | <a href="chapter-21.xhtml#noteref-367" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1121 | <a href="chapter-21.xhtml#noteref-368" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1124 | <a href="chapter-21.xhtml#noteref-369" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1127 | <a href="chapter-21.xhtml#noteref-370" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1130 | <a href="chapter-21.xhtml#noteref-371" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1133 | <a href="chapter-21.xhtml#noteref-372" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1136 | <a href="chapter-21.xhtml#noteref-373" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1139 | <a href="chapter-21.xhtml#noteref-374" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1142 | <a href="chapter-21.xhtml#noteref-375" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1145 | <a href="chapter-21.xhtml#noteref-376" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1148 | <a href="chapter-21.xhtml#noteref-377" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1151 | <a href="chapter-21.xhtml#noteref-378" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1154 | <a href="chapter-21.xhtml#noteref-379" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1157 | <a href="chapter-21.xhtml#noteref-380" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1160 | <a href="chapter-21.xhtml#noteref-381" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1163 | <a href="chapter-21.xhtml#noteref-382" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1166 | <a href="chapter-21.xhtml#noteref-383" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1169 | <a href="chapter-21.xhtml#noteref-384" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1172 | <a href="chapter-21.xhtml#noteref-385" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1175 | <a href="chapter-21.xhtml#noteref-386" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1178 | <a href="chapter-21.xhtml#noteref-387" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1181 | <a href="chapter-21.xhtml#noteref-388" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1184 | <a href="chapter-21.xhtml#noteref-389" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1187 | <a href="chapter-21.xhtml#noteref-390" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1190 | <a href="chapter-21.xhtml#noteref-391" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1193 | <a href="chapter-21.xhtml#noteref-392" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1196 | <a href="chapter-22.xhtml#noteref-393" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1199 | <a href="chapter-22.xhtml#noteref-394" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1202 | <a href="chapter-22.xhtml#noteref-395" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1205 | <a href="chapter-22.xhtml#noteref-396" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1208 | <a href="chapter-22.xhtml#noteref-397" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1211 | <a href="chapter-22.xhtml#noteref-398" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1214 | <a href="chapter-22.xhtml#noteref-399" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1217 | <a href="chapter-22.xhtml#noteref-400" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1220 | <a href="chapter-22.xhtml#noteref-401" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1223 | <a href="chapter-22.xhtml#noteref-402" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1226 | <a href="chapter-22.xhtml#noteref-403" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1229 | <a href="chapter-22.xhtml#noteref-404" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1232 | <a href="chapter-22.xhtml#noteref-405" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1235 | <a href="chapter-22.xhtml#noteref-406" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1238 | <a href="chapter-22.xhtml#noteref-407" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1241 | <a href="chapter-22.xhtml#noteref-408" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1244 | <a href="chapter-22.xhtml#noteref-409" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1247 | <a href="chapter-22.xhtml#noteref-410" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1250 | <a href="chapter-22.xhtml#noteref-411" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1253 | <a href="chapter-23.xhtml#noteref-412" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1256 | <a href="chapter-23.xhtml#noteref-413" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1259 | <a href="chapter-23.xhtml#noteref-414" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1262 | <a href="chapter-23.xhtml#noteref-415" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1265 | <a href="chapter-23.xhtml#noteref-416" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1268 | <a href="chapter-23.xhtml#noteref-417" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1271 | <a href="chapter-23.xhtml#noteref-418" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1274 | <a href="chapter-23.xhtml#noteref-419" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1277 | <a href="chapter-23.xhtml#noteref-420" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1280 | <a href="chapter-23.xhtml#noteref-421" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1283 | <a href="chapter-23.xhtml#noteref-422" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1297 | <a href="chapter-23.xhtml#noteref-423" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1300 | <a href="chapter-23.xhtml#noteref-423" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1303 | <a href="chapter-23.xhtml#noteref-424" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1306 | <a href="chapter-23.xhtml#noteref-425" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1309 | <a href="chapter-23.xhtml#noteref-426" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1312 | <a href="chapter-23.xhtml#noteref-427" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1315 | <a href="chapter-23.xhtml#noteref-428" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1318 | <a href="chapter-23.xhtml#noteref-429" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1321 | <a href="chapter-23.xhtml#noteref-430" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1324 | <a href="chapter-23.xhtml#noteref-431" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1327 | <a href="chapter-23.xhtml#noteref-432" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1330 | <a href="chapter-23.xhtml#noteref-433" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1333 | <a href="chapter-23.xhtml#noteref-434" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1336 | <a href="chapter-24.xhtml#noteref-436" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1339 | <a href="chapter-24.xhtml#noteref-437" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1342 | <a href="chapter-24.xhtml#noteref-438" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1345 | <a href="chapter-24.xhtml#noteref-439" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1348 | <a href="chapter-24.xhtml#noteref-440" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1351 | <a href="chapter-24.xhtml#noteref-441" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1354 | <a href="chapter-24.xhtml#noteref-442" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1366 | <a href="chapter-24.xhtml#noteref-443" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1369 | <a href="chapter-24.xhtml#noteref-444" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1372 | <a href="chapter-24.xhtml#noteref-445" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1375 | <a href="chapter-24.xhtml#noteref-446" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1378 | <a href="chapter-24.xhtml#noteref-447" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1381 | <a href="chapter-24.xhtml#noteref-448" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1384 | <a href="chapter-24.xhtml#noteref-449" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1387 | <a href="chapter-24.xhtml#noteref-450" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1390 | <a href="chapter-24.xhtml#noteref-451" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1393 | <a href="chapter-24.xhtml#noteref-452" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1396 | <a href="chapter-25.xhtml#noteref-453" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1399 | <a href="chapter-25.xhtml#noteref-454" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1402 | <a href="chapter-25.xhtml#noteref-455" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1405 | <a href="chapter-25.xhtml#noteref-456" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1408 | <a href="chapter-25.xhtml#noteref-457" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1411 | <a href="chapter-25.xhtml#noteref-458" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1414 | <a href="chapter-25.xhtml#noteref-459" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1417 | <a href="chapter-25.xhtml#noteref-460" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1420 | <a href="chapter-25.xhtml#noteref-461" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1423 | <a href="chapter-25.xhtml#noteref-462" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1426 | <a href="chapter-25.xhtml#noteref-463" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1429 | <a href="chapter-25.xhtml#noteref-464" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1432 | <a href="chapter-25.xhtml#noteref-465" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1435 | <a href="chapter-25.xhtml#noteref-466" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1438 | <a href="chapter-25.xhtml#noteref-467" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1441 | <a href="chapter-25.xhtml#noteref-468" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1444 | <a href="chapter-25.xhtml#noteref-469" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1447 | <a href="chapter-25.xhtml#noteref-470" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1450 | <a href="chapter-25.xhtml#noteref-471" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1453 | <a href="chapter-25.xhtml#noteref-472" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1456 | <a href="chapter-26.xhtml#noteref-473" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1459 | <a href="chapter-26.xhtml#noteref-474" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1462 | <a href="chapter-26.xhtml#noteref-475" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1465 | <a href="chapter-26.xhtml#noteref-476" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1468 | <a href="chapter-26.xhtml#noteref-477" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1471 | <a href="chapter-26.xhtml#noteref-478" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1474 | <a href="chapter-26.xhtml#noteref-479" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1477 | <a href="chapter-26.xhtml#noteref-480" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1480 | <a href="chapter-26.xhtml#noteref-481" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1483 | <a href="chapter-26.xhtml#noteref-482" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1486 | <a href="chapter-26.xhtml#noteref-483" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1489 | <a href="chapter-26.xhtml#noteref-484" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1492 | <a href="chapter-26.xhtml#noteref-485" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1495 | <a href="chapter-26.xhtml#noteref-486" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1498 | <a href="chapter-27.xhtml#noteref-487" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1501 | <a href="chapter-27.xhtml#noteref-488" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1504 | <a href="chapter-28.xhtml#noteref-489" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1507 | <a href="chapter-28.xhtml#noteref-490" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1510 | <a href="chapter-28.xhtml#noteref-491" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1513 | <a href="chapter-28.xhtml#noteref-492" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1516 | <a href="chapter-28.xhtml#noteref-493" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1519 | <a href="chapter-28.xhtml#noteref-494" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1522 | <a href="chapter-29.xhtml#noteref-495" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1525 | <a href="chapter-29.xhtml#noteref-496" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1528 | <a href="chapter-29.xhtml#noteref-497" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1531 | <a href="chapter-29.xhtml#noteref-498" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1534 | <a href="chapter-29.xhtml#noteref-499" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1537 | <a href="chapter-29.xhtml#noteref-500" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1540 | <a href="chapter-29.xhtml#noteref-501" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1543 | <a href="chapter-29.xhtml#noteref-502" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1546 | <a href="chapter-29.xhtml#noteref-503" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1549 | <a href="chapter-29.xhtml#noteref-504" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1552 | <a href="chapter-29.xhtml#noteref-505" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1555 | <a href="chapter-29.xhtml#noteref-506" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1558 | <a href="chapter-29.xhtml#noteref-507" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1561 | <a href="chapter-29.xhtml#noteref-508" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1564 | <a href="chapter-29.xhtml#noteref-509" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1567 | <a href="chapter-29.xhtml#noteref-510" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1570 | <a href="chapter-29.xhtml#noteref-511" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1573 | <a href="chapter-29.xhtml#noteref-512" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1577 | <a href="chapter-30.xhtml#noteref-513" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1580 | <a href="chapter-30.xhtml#noteref-514" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1583 | <a href="chapter-30.xhtml#noteref-515" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1586 | <a href="chapter-30.xhtml#noteref-516" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1590 | <a href="chapter-30.xhtml#noteref-517" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1594 | <a href="chapter-31.xhtml#noteref-518" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1597 | <a href="chapter-31.xhtml#noteref-519" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1600 | <a href="chapter-31.xhtml#noteref-520" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1603 | <a href="chapter-31.xhtml#noteref-521" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1606 | <a href="chapter-31.xhtml#noteref-522" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1609 | <a href="chapter-31.xhtml#noteref-523" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1612 | <a href="chapter-31.xhtml#noteref-524" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1615 | <a href="chapter-31.xhtml#noteref-525" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1618 | <a href="chapter-31.xhtml#noteref-526" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1621 | <a href="chapter-31.xhtml#noteref-527" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1624 | <a href="chapter-31.xhtml#noteref-528" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1627 | <a href="chapter-31.xhtml#noteref-529" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1630 | <a href="chapter-31.xhtml#noteref-530" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1633 | <a href="chapter-31.xhtml#noteref-531" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1636 | <a href="chapter-31.xhtml#noteref-532" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1639 | <a href="chapter-31.xhtml#noteref-533" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1642 | <a href="chapter-31.xhtml#noteref-534" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1645 | <a href="chapter-31.xhtml#noteref-535" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1648 | <a href="chapter-31.xhtml#noteref-536" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1651 | <a href="chapter-31.xhtml#noteref-537" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1654 | <a href="chapter-31.xhtml#noteref-538" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1657 | <a href="chapter-31.xhtml#noteref-539" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1660 | <a href="chapter-31.xhtml#noteref-540" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1663 | <a href="chapter-31.xhtml#noteref-541" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1667 | <a href="chapter-31.xhtml#noteref-542" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1671 | <a href="chapter-32.xhtml#noteref-543" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1674 | <a href="chapter-32.xhtml#noteref-544" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1677 | <a href="chapter-32.xhtml#noteref-545" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1680 | <a href="chapter-32.xhtml#noteref-546" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1683 | <a href="chapter-32.xhtml#noteref-547" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1686 | <a href="chapter-32.xhtml#noteref-548" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1689 | <a href="chapter-32.xhtml#noteref-549" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1692 | <a href="chapter-32.xhtml#noteref-550" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1695 | <a href="chapter-32.xhtml#noteref-551" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1699 | <a href="chapter-32.xhtml#noteref-552" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1703 | <a href="chapter-33.xhtml#noteref-553" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1706 | <a href="chapter-33.xhtml#noteref-553" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1709 | <a href="chapter-33.xhtml#noteref-555" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1712 | <a href="chapter-33.xhtml#noteref-556" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1715 | <a href="chapter-33.xhtml#noteref-557" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1718 | <a href="chapter-33.xhtml#noteref-558" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1721 | <a href="chapter-33.xhtml#noteref-559" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1724 | <a href="chapter-33.xhtml#noteref-560" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1727 | <a href="chapter-33.xhtml#noteref-561" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1730 | <a href="chapter-33.xhtml#noteref-562" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1733 | <a href="chapter-33.xhtml#noteref-563" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1736 | <a href="chapter-33.xhtml#noteref-564" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1739 | <a href="chapter-33.xhtml#noteref-565" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1742 | <a href="chapter-33.xhtml#noteref-566" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1745 | <a href="chapter-33.xhtml#noteref-567" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1748 | <a href="chapter-33.xhtml#noteref-568" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1751 | <a href="chapter-33.xhtml#noteref-569" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1754 | <a href="chapter-33.xhtml#noteref-570" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1757 | <a href="chapter-33.xhtml#noteref-571" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1760 | <a href="chapter-33.xhtml#noteref-572" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1763 | <a href="chapter-33.xhtml#noteref-573" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1766 | <a href="chapter-33.xhtml#noteref-574" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1769 | <a href="chapter-33.xhtml#noteref-575" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1773 | <a href="chapter-33.xhtml#noteref-576" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1777 | <a href="chapter-34.xhtml#noteref-577" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1780 | <a href="chapter-34.xhtml#noteref-578" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1783 | <a href="chapter-34.xhtml#noteref-579" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1786 | <a href="chapter-34.xhtml#noteref-580" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1789 | <a href="chapter-34.xhtml#noteref-581" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1792 | <a href="chapter-34.xhtml#noteref-582" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1795 | <a href="chapter-34.xhtml#noteref-583" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1798 | <a href="chapter-34.xhtml#noteref-584" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1801 | <a href="chapter-34.xhtml#noteref-585" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1804 | <a href="chapter-34.xhtml#noteref-586" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1807 | <a href="chapter-34.xhtml#noteref-587" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1810 | <a href="chapter-34.xhtml#noteref-588" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1813 | <a href="chapter-34.xhtml#noteref-589" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1816 | <a href="chapter-34.xhtml#noteref-590" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1819 | <a href="chapter-34.xhtml#noteref-591" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1822 | <a href="chapter-34.xhtml#noteref-592" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1825 | <a href="chapter-34.xhtml#noteref-593" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1828 | <a href="chapter-34.xhtml#noteref-594" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1831 | <a href="chapter-34.xhtml#noteref-595" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1834 | <a href="chapter-34.xhtml#noteref-596" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1837 | <a href="chapter-34.xhtml#noteref-597" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1840 | <a href="chapter-34.xhtml#noteref-598" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1843 | <a href="chapter-34.xhtml#noteref-599" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1847 | <a href="chapter-34.xhtml#noteref-600" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1851 | <a href="chapter-35.xhtml#noteref-601" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1854 | <a href="chapter-35.xhtml#noteref-602" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1857 | <a href="chapter-35.xhtml#noteref-603" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1860 | <a href="chapter-35.xhtml#noteref-604" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1863 | <a href="chapter-35.xhtml#noteref-605" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1866 | <a href="chapter-35.xhtml#noteref-606" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1869 | <a href="chapter-35.xhtml#noteref-607" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1872 | <a href="chapter-35.xhtml#noteref-608" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1875 | <a href="chapter-35.xhtml#noteref-609" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1878 | <a href="chapter-35.xhtml#noteref-610" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1881 | <a href="chapter-35.xhtml#noteref-611" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1884 | <a href="chapter-35.xhtml#noteref-612" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1887 | <a href="chapter-35.xhtml#noteref-613" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1890 | <a href="chapter-35.xhtml#noteref-614" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1893 | <a href="chapter-35.xhtml#noteref-615" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1896 | <a href="chapter-35.xhtml#noteref-616" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1899 | <a href="chapter-35.xhtml#noteref-617" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1903 | <a href="chapter-35.xhtml#noteref-618" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1907 | <a href="chapter-36.xhtml#noteref-619" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1910 | <a href="chapter-36.xhtml#noteref-620" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1913 | <a href="chapter-36.xhtml#noteref-621" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1916 | <a href="chapter-36.xhtml#noteref-622" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1919 | <a href="chapter-36.xhtml#noteref-623" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1922 | <a href="chapter-36.xhtml#noteref-624" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1925 | <a href="chapter-36.xhtml#noteref-625" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1929 | <a href="chapter-36.xhtml#noteref-626" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1933 | <a href="chapter-37.xhtml#noteref-627" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1936 | <a href="chapter-37.xhtml#noteref-628" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1939 | <a href="chapter-37.xhtml#noteref-629" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1942 | <a href="chapter-37.xhtml#noteref-630" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1945 | <a href="chapter-37.xhtml#noteref-631" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1948 | <a href="chapter-37.xhtml#noteref-632" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1951 | <a href="chapter-37.xhtml#noteref-633" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1954 | <a href="chapter-37.xhtml#noteref-634" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1958 | <a href="chapter-37.xhtml#noteref-635" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1962 | <a href="chapter-39.xhtml#noteref-636" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1965 | <a href="chapter-39.xhtml#noteref-637" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1968 | <a href="chapter-39.xhtml#noteref-638" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1971 | <a href="chapter-39.xhtml#noteref-639" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1974 | <a href="chapter-39.xhtml#noteref-640" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1977 | <a href="chapter-39.xhtml#noteref-641" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1980 | <a href="chapter-39.xhtml#noteref-642" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1983 | <a href="chapter-39.xhtml#noteref-643" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1986 | <a href="chapter-39.xhtml#noteref-644" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1989 | <a href="chapter-39.xhtml#noteref-645" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1992 | <a href="chapter-39.xhtml#noteref-646" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1995 | <a href="chapter-39.xhtml#noteref-647" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 1998 | <a href="chapter-39.xhtml#noteref-648" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2001 | <a href="chapter-39.xhtml#noteref-649" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2004 | <a href="chapter-39.xhtml#noteref-650" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2007 | <a href="chapter-39.xhtml#noteref-651" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2011 | <a href="chapter-39.xhtml#noteref-652" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2015 | <a href="chapter-40.xhtml#noteref-653" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2018 | <a href="chapter-40.xhtml#noteref-654" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2024 | <a href="chapter-40.xhtml#noteref-655" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2028 | <a href="chapter-40.xhtml#noteref-656" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2031 | <a href="chapter-40.xhtml#noteref-657" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2034 | <a href="chapter-40.xhtml#noteref-658" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2037 | <a href="chapter-40.xhtml#noteref-659" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2041 | <a href="chapter-40.xhtml#noteref-660" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2045 | <a href="chapter-41.xhtml#noteref-661" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2048 | <a href="chapter-41.xhtml#noteref-662" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2051 | <a href="chapter-41.xhtml#noteref-632" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2054 | <a href="chapter-41.xhtml#noteref-664" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2057 | <a href="chapter-41.xhtml#noteref-665" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2060 | <a href="chapter-41.xhtml#noteref-666" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2063 | <a href="chapter-41.xhtml#noteref-667" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2066 | <a href="chapter-41.xhtml#noteref-668" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2069 | <a href="chapter-41.xhtml#noteref-669" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2072 | <a href="chapter-41.xhtml#noteref-670" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2075 | <a href="chapter-41.xhtml#noteref-671" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2078 | <a href="chapter-41.xhtml#noteref-672" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2082 | <a href="chapter-41.xhtml#noteref-673" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2085 | <a href="introduction-2.xhtml#noteref-674" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2088 | <a href="introduction-2.xhtml#noteref-675" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2091 | <a href="introduction-2.xhtml#noteref-676" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2094 | <a href="introduction-2.xhtml#noteref-677" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2097 | <a href="introduction-2.xhtml#noteref-678" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2100 | <a href="introduction-2.xhtml#noteref-679" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2103 | <a href="introduction-2.xhtml#noteref-680" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2106 | <a href="introduction-2.xhtml#noteref-681" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2109 | <a href="introduction-2.xhtml#noteref-682" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2112 | <a href="introduction-2.xhtml#noteref-683" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2115 | <a href="introduction-2.xhtml#noteref-684" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2118 | <a href="introduction-2.xhtml#noteref-685" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2121 | <a href="introduction-2.xhtml#noteref-686" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2124 | <a href="introduction-2.xhtml#noteref-687" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2127 | <a href="introduction-2.xhtml#noteref-688" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2130 | <a href="introduction-2.xhtml#noteref-689" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2133 | <a href="introduction-2.xhtml#noteref-690" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2136 | <a href="introduction-2.xhtml#noteref-691" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2139 | <a href="introduction-2.xhtml#noteref-692" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2142 | <a href="introduction-2.xhtml#noteref-693" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2145 | <a href="chapter-99.xhtml#noteref-694" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2148 | <a href="chapter-99.xhtml#noteref-695" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2151 | <a href="chapter-99.xhtml#noteref-696" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2154 | <a href="chapter-99.xhtml#noteref-697" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2157 | <a href="chapter-99.xhtml#noteref-698" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2160 | <a href="chapter-99.xhtml#noteref-699" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2163 | <a href="chapter-99.xhtml#noteref-700" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2166 | <a href="chapter-99.xhtml#noteref-701" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2169 | <a href="chapter-99.xhtml#noteref-702" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2172 | <a href="chapter-99.xhtml#noteref-703" epub:type="backlink"> |
-| s-057 | Error | endnotes.xhtml | Line 2175 | <a href="chapter-99.xhtml#noteref-704" epub:type="backlink"> |
 | s-060 | Manual Review | endnotes.xhtml |  | Italics on name that requires quotes instead. |
 | s-060 | Manual Review | endnotes.xhtml | Line 1432 | <i epub:type="se:name.publication.short-story">Room Below Stairs</i> |
 | s-060 | Manual Review | endnotes.xhtml | Line 2022 | <i epub:type="se:name.music.song">Woodman’s Song</i> |
 | s-064 | Manual Review | endnotes.xhtml |  | Endnote citation not wrapped in <cite>. Hint: Em dashes go within <cite> and it are preceded by exactly one space. |
-| s-064 | Manual Review | endnotes.xhtml | Line 2048 | <p>“Would that my sleeve were wide enough to cover the spaces of the sky; then should the wind no longer at his pleasure scatter the flowers in Spring.”⁠—Anon. <a href="chapter-41.xhtml#noteref-662" epub:type="backlink">↩</a></p> |
+| s-064 | Manual Review | endnotes.xhtml | Line 2048 | <p>“Would that my sleeve were wide enough to cover the spaces of the sky; then should the wind no longer at his pleasure scatter the flowers in Spring.”⁠—Anon. <a href="chapter-41.xhtml#noteref-663" epub:type="backlink">↩</a></p> |
 | s-102 | Error | endnotes.xhtml |  | @lang attribute detected. Hint: Use @xml:lang instead. |
 | s-102 | Error | endnotes.xhtml | Line 979 | <span lang="el"> |
 | s-102 | Error | endnotes.xhtml | Line 1998 | <i lang="fr" epub:type="se:name.publication.book"> |
@@ -688,8 +312,6 @@
 | x-013 | Error | introduction-1.xhtml | Line 65 | <p class="mt2 noi smcap"> |
 | x-013 | Error | introduction-1.xhtml |  | CSS class found in XHTML, but not any CSS file. |
 | x-013 | Error | introduction-1.xhtml | Line 65 | <p class="mt2 noi smcap"> |
-| x-018 | Error | introduction-1.xhtml |  | Unused @id attribute. |
-| x-018 | Error | introduction-1.xhtml | Line 66 | <a href="endnotes.xhtml#note-705" id="noteref-705" epub:type="noteref"> |
 | x-024 | Error | introduction-1.xhtml |  | Illegal character in @id attribute. |
 | x-024 | Error | introduction-1.xhtml | Line 11 | <section id="fiction-in-Japan" epub:type="z3998:subchapter"> |
 | m-030 | Manual Review | introduction-2.xhtml |  | introduction semantic inflection found, but no MARC relator win (Writer of introduction). |
