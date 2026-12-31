@@ -7,7 +7,7 @@ se lint . > $LINTLOC/lint.txt
 
 # now convert lint output to a CSV file
 cd $LINTLOC
-go run lint2csv.go
+go run lint2csv.go $1
 
 # now launch spreadsheet
 ACHOME=$HOME/bin/artcraft

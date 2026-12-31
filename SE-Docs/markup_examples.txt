@@ -1,4 +1,17 @@
-<play>
+<poem>  -- or z3998:poem or z3998:song
+				<blockquote epub:type="z3998:verse">
+					<p>
+						<span>LINE</span>
+						<br/>
+						<span>LINE</span>
+						<br/>
+						<span>LINE</span>
+						<br/>
+						<span>LINE</span>
+					</p>
+                </blockquote>
+
+<header - play>
 		<section data-parent="book-1" id="chapter-1" epub:type="chapter">
 			<header>
 				<hgroup>
@@ -17,7 +30,7 @@
 				</blockquote>
 			</header>
 
-<quote>
+<header - quote>
 		<section data-parent="book-1" id="chapter-2" epub:type="chapter">
 			<header>
 				<hgroup>
@@ -35,7 +48,7 @@
 			</header>
 
             
-<poem>            
+<header - poem>            
 		<section data-parent="book-1" id="chapter-2" epub:type="chapter">
 			<header>
 				<hgroup>
@@ -58,7 +71,7 @@
 				</blockquote>
 			</header>
 
-<drama>
+<header - drama>
 		<section data-parent="book-2" id="chapter-15" epub:type="chapter">
 			<header>
 				<hgroup>

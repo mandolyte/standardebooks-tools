@@ -6,72 +6,47 @@
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 66 │ <i epub:type="se:name.publication.poem">Musashi-no</i>                                  │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-003 │ Manual Review │ chapter-6.xhtml           │ “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p>        │
-│       │               │                           │ elements, it’s correct grammar to omit closing ” until the last <p> of dialog.          │
+│ t-020 │ Manual Review │ chapter-7.xhtml           │ Endnote link inside punctuation. Hint: Endnote links must be outside of punctuation,    │
+│       │               │                           │ including quotation marks.                                                              │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 54 │ “Why, when I might be playing with a beautiful child, do I spend my time with an ugly   │
-│       │               │                           │ woman? “                                                                                │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-041 │ Error         │ chapter-7.xhtml           │ Illegal space before punctuation.                                                       │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 45 │ > ; admirably                                                                           │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 45 │ t ;<a href="e                                                                           │
+│       │               │                   Line 45 │ <a href="endnotes.xhtml#note-110" id="noteref-110" epub:type="noteref">                 │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ s-060 │ Manual Review │ chapter-8.xhtml           │ Italics on name that requires quotes instead.                                           │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 17 │ <i epub:type="se:name.music.song">Oborozuki-yo</i>                                      │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│ t-001 │ Error         │ chapter-8.xhtml           │ Illegal double spacing. Hint: Sentences should be single-spaced. Spaces might include   │
+│       │               │                           │ Unicode hair spaces and no-break spaces.                                                │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│       │               │                   Line 37 │                                                                                         │
+│       │               │                           │                                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ t-064 │ Manual Review │ chapter-8.xhtml           │ Title not correctly titlecased. Hint: Non-English titles should have an @xml:lang       │
 │       │               │                           │ attribute as they have different titlecasing rules.                                     │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 17 │ <i epub:type="se:name.music.song">Oborozuki-yo</i>                                      │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ x-011 │ Error         │ chapter-8.xhtml           │ Illegal underscore in attribute. Hint: Use dashes instead of underscores.               │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 38 │ <div class="small_92 stanza">                                                           │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ x-013 │ Error         │ chapter-8.xhtml           │ CSS class found in XHTML, but not any CSS file.                                         │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 36 │ <div class="poem-container">                                                            │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ x-013 │ Error         │ chapter-8.xhtml           │ CSS class found in XHTML, but not any CSS file.                                         │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 37 │ <div class="poem">                                                                      │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ x-013 │ Error         │ chapter-8.xhtml           │ CSS class found in XHTML, but not any CSS file.                                         │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 38 │ <div class="small_92 stanza">                                                           │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ x-013 │ Error         │ chapter-8.xhtml           │ CSS class found in XHTML, but not any CSS file.                                         │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 38 │ <div class="small_92 stanza">                                                           │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ x-013 │ Error         │ chapter-8.xhtml           │ CSS class found in XHTML, but not any CSS file.                                         │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 39 │ <div class="i0">                                                                        │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ s-060 │ Manual Review │ chapter-10.xhtml          │ Italics on name that requires quotes instead.                                           │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 89 │ <i epub:type="se:name.music.song">Ballad of Takasago</i>                                │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-032 │ Error         │ chapter-12.xhtml          │ Invalid value for @epub:type attribute.                                                 │
+│ t-001 │ Error         │ chapter-12.xhtml          │ Illegal double spacing. Hint: Sentences should be single-spaced. Spaces might include   │
+│       │               │                           │ Unicode hair spaces and no-break spaces.                                                │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 90 │ name.publication.poem                                                                   │
+│       │               │                   Line 77 │                                                                                         │
+│       │               │                           │                                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ x-011 │ Error         │ chapter-12.xhtml          │ Illegal underscore in attribute. Hint: Use dashes instead of underscores.               │
+│       │               │                   Line 79 │                                                                                         │
+│       │               │                           │                                                                                         │
+│       │               │                           │                                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 80 │ <div class="small_92 stanza">                                                           │
+│       │               │                   Line 80 │                                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 93 │ <div class="small_92 stanza">                                                           │
+│       │               │                   Line 93 │                                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ x-013 │ Error         │ chapter-12.xhtml          │ CSS class found in XHTML, but not any CSS file.                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 62 │ <p class="continue">                                                                    │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ x-013 │ Error         │ chapter-12.xhtml          │ CSS class found in XHTML, but not any CSS file.                                         │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                  Line 102 │ <p class="noindent">                                                                    │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ y-019 │ Manual Review │ chapter-12.xhtml          │ Possible typo: ” without opening “.                                                     │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
@@ -103,33 +78,17 @@
 │       │               │                           │ prince, and though our daughter is a country-bred girl, I do not think you will find he │
 │       │               │                           │ turns up his nose at her.⁠ ⁠…”                                                            │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-041 │ Error         │ chapter-13.xhtml          │ Illegal space before punctuation.                                                       │
+│ t-001 │ Error         │ chapter-13.xhtml          │ Illegal double spacing. Hint: Sentences should be single-spaced. Spaces might include   │
+│       │               │                           │ Unicode hair spaces and no-break spaces.                                                │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 21 │ > ; but on th                                                                           │
+│       │               │                   Line 28 │                                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 25 │ > : and felt                                                                            │
+│ t-020 │ Manual Review │ chapter-13.xhtml          │ Endnote link inside punctuation. Hint: Endnote links must be outside of punctuation,    │
+│       │               │                           │ including quotation marks.                                                              │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ x-011 │ Error         │ chapter-13.xhtml          │ Illegal underscore in attribute. Hint: Use dashes instead of underscores.               │
+│       │               │                   Line 21 │ <a href="endnotes.xhtml#note-229" id="noteref-229" epub:type="noteref">                 │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 28 │ <div class="small_92 stanza">                                                           │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ y-019 │ Manual Review │ chapter-13.xhtml          │ Possible typo: ” without opening “.                                                     │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 39 │ Forgive this letter which, written as in a dream, may well say much which a waking mind │
-│       │               │                           │ can scarcely apprehend.” It was written distractedly and with a shaking hand: but those │
-│       │               │                           │ who were with him could not forbear from peeping a little as he wrote, such was their   │
-│       │               │                           │ curiosity to know what he would say to one who held so great a sway over his            │
-│       │               │                           │ affections. And presently, having seen what they could, his servants too began their    │
-│       │               │                           │ own letter-writing, each of them having some dear one at the City from whom he was      │
-│       │               │                           │ anxious to obtain news.                                                                 │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-032 │ Error         │ chapter-15.xhtml          │ Invalid value for @epub:type attribute.                                                 │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 20 │ name.visual-art.illustration                                                            │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 20 │ name.visual-art.illustration                                                            │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 20 │ name.visual-art.illustration                                                            │
+│       │               │                   Line 25 │ <a href="endnotes.xhtml#note-231" id="noteref-231" epub:type="noteref">                 │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ y-019 │ Manual Review │ chapter-15.xhtml          │ Possible typo: ” without opening “.                                                     │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
@@ -215,53 +174,32 @@
 │       │               │                           │ getting quite dark!” Hardly knowing what she did, Jijū climbed into the coach and as it │
 │       │               │                           │ drove away stared helplessly at the dilapidated house.                                  │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-032 │ Error         │ chapter-17.xhtml          │ Invalid value for @epub:type attribute.                                                 │
+│ t-001 │ Error         │ chapter-17.xhtml          │ Illegal double spacing. Hint: Sentences should be single-spaced. Spaces might include   │
+│       │               │                           │ Unicode hair spaces and no-break spaces.                                                │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 53 │ name.publication.book                                                                   │
+│       │               │                   Line 15 │                                                                                         │
+│       │               │                           │                                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 57 │ name.publication.book                                                                   │
+│       │               │                   Line 17 │                                                                                         │
+│       │               │                           │                                                                                         │
+│       │               │                           │                                                                                         │
+│       │               │                           │                                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 57 │ name.publication.book                                                                   │
+│       │               │                   Line 18 │                                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 60 │ name.publication.book                                                                   │
+│       │               │                   Line 33 │                                                                                         │
+│       │               │                           │                                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 60 │ name.publication.book                                                                   │
+│       │               │                   Line 35 │                                                                                         │
+│       │               │                           │                                                                                         │
+│       │               │                           │                                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ x-011 │ Error         │ chapter-17.xhtml          │ Illegal underscore in attribute. Hint: Use dashes instead of underscores.               │
+│       │               │                   Line 36 │                                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 18 │ <div class="small_92 stanza">                                                           │
+│ t-020 │ Manual Review │ chapter-18.xhtml          │ Endnote link inside punctuation. Hint: Endnote links must be outside of punctuation,    │
+│       │               │                           │ including quotation marks.                                                              │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 33 │ <div class="small_92 stanza">                                                           │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-032 │ Error         │ chapter-18.xhtml          │ Invalid value for @epub:type attribute.                                                 │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 30 │ name.publication.book                                                                   │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-003 │ Manual Review │ chapter-18.xhtml          │ “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p>        │
-│       │               │                           │ elements, it’s correct grammar to omit closing ” until the last <p> of dialog.          │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 28 │ “I have been in great anxiety concerning this “                                         │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-041 │ Error         │ chapter-18.xhtml          │ Illegal space before punctuation.                                                       │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 20 │ > ?” The moth                                                                           │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-003 │ Manual Review │ chapter-19.xhtml          │ “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p>        │
-│       │               │                           │ elements, it’s correct grammar to omit closing ” until the last <p> of dialog.          │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 46 │ “How much I should like to retire to some quiet place⁠—to know that for the rest of my   │
-│       │               │                           │ life on earth I should have no more anxieties or cares and could devote myself for as   │
-│       │               │                           │ long as I liked each day to preparation for the life to come. But of course all this    │
-│       │               │                           │ would be very dull if one had nothing interesting to look back upon. There are many     │
-│       │               │                           │ things to be thought of first. For example, I have young children, whose place in the   │
-│       │               │                           │ world is very insecure; it will be a long time before I can establish them              │
-│       │               │                           │ satisfactorily. And here you can be of great use to me; for should you⁠—forgive me for   │
-│       │               │                           │ speaking of such a thing⁠—one day bring increase to his Majesty’s house, it would be in  │
-│       │               │                           │ your power to render considerable services to my children, even though I should chance  │
-│       │               │                           │ no longer to be with you.⁠ ⁠… It was evident that this sort of conversation was far more  │
-│       │               │                           │ to her liking. She did not indeed say more than a word or two at a time; but her manner │
-│       │               │                           │ was friendly and encouraging, and they were still immersed in these domestic projects   │
-│       │               │                           │ when darkness began to fall. “                                                          │
+│       │               │                   Line 20 │ <a href="endnotes.xhtml#note-305" id="noteref-305" epub:type="noteref">                 │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ y-026 │ Manual Review │ chapter-19.xhtml          │ Possible typo: No punctuation before conjunction But/And/For/Nor/Yet/Or.                │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
@@ -284,143 +222,35 @@
 │       │               │                           │ would in the long run have grown to regard with indifference, had embittered her whole  │
 │       │               │                           │ life.</p>                                                                               │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-003 │ Manual Review │ chapter-20.xhtml          │ “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p>        │
-│       │               │                           │ elements, it’s correct grammar to omit closing ” until the last <p> of dialog.          │
+│ t-020 │ Manual Review │ chapter-20.xhtml          │ Endnote link inside punctuation. Hint: Endnote links must be outside of punctuation,    │
+│       │               │                           │ including quotation marks.                                                              │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 26 │ “that those old days are becoming very dim in my mind, and anything that recalls them   │
-│       │               │                           │ to me is therefore very precious. I am delighted to hear your voice again. Pray         │
-│       │               │                           │ remember that, like the traveller whom Prince Shōtoku<a href="endnotes.xhtml#note-347"  │
-│       │               │                           │ id="noteref-347" epub:type="noteref">347</a> found lying at the wayside, I have “       │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-041 │ Error         │ chapter-20.xhtml          │ Illegal space before punctuation.                                                       │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 43 │ > ; she remai                                                                           │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ y-019 │ Manual Review │ chapter-20.xhtml          │ Possible typo: ” without opening “.                                                     │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 26 │  found lying at the wayside, I have “no parent to succour me” and must therefore look   │
-│       │               │                           │ to old friends such as you for shelter from the world’s unkindness.” It was             │
-│       │               │                           │ extraordinary how little she had changed in appearance, and her manner was certainly as │
-│       │               │                           │ arch and coquettish as ever. Her utterance, indeed, suggested that she now had very few │
-│       │               │                           │ teeth left in her head; but she still managed to impart to her words the same           │
-│       │               │                           │ insinuating and caressing tone as of old. It amused him that she spoke of herself as    │
-│       │               │                           │ though she had been a mere girl when they first met and that she continually apologized │
-│       │               │                           │ for the changes which he must now be noticing in her. He was amused, but also saddened. │
-│       │               │                           │ For he could not help thinking that of all the gentlewomen who had been this lady’s     │
-│       │               │                           │ rivals scarce one was now left at Court. Most were dead; others had fallen into         │
-│       │               │                           │ disgrace and were eking out a miserable existence no one knew where. Or again, that a   │
-│       │               │                           │ creature such as Lady Fujitsubo should vanish so soon, while this absurd grandam, even  │
-│       │               │                           │ in her younger days totally devoid of charm or intelligence, should be left behind! And │
-│       │               │                           │ judging by her appearance, there was every prospect that she would go on happily        │
-│       │               │                           │ pottering about and telling her rosary for another twenty years. No; there was no       │
-│       │               │                           │ sense, no purpose in all this.                                                          │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-025 │ Error         │ chapter-21.xhtml          │ Illegal scare quotes or ending punctuation in title of media. Hint: surrounding         │
-│       │               │                           │ punctuation isn’t a part of a title.                                                    │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 78 │ <span epub:type="se:name.music.song">“Warbling of the Spring Nightingales,”</span>      │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-032 │ Error         │ chapter-21.xhtml          │ Invalid value for @epub:type attribute.                                                 │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 30 │ name.publication.book                                                                   │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 30 │ name.publication.book                                                                   │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 41 │ name.music.song                                                                         │
+│       │               │                   Line 43 │ <a href="endnotes.xhtml#note-351" id="noteref-351" epub:type="noteref">                 │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ s-060 │ Manual Review │ chapter-21.xhtml          │ Italics on name that requires quotes instead.                                           │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│       │               │                   Line 41 │ <i epub:type="se:name.music.song">The Autumn Wind</i>                                   │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 78 │ <i epub:type="se:name.music.song">Was ever such a day!</i>                              │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 78 │ <i epub:type="se:name.music.song">Cherry Man</i>                                        │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-003 │ Manual Review │ chapter-21.xhtml          │ “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p>        │
-│       │               │                           │ elements, it’s correct grammar to omit closing ” until the last <p> of dialog.          │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 42 │ “because he does not want her to hear the little gentleman play on the zithern. There   │
-│       │               │                           │ will be a sad awakening for him one day, if he goes on treating them like that.⁠ ⁠… When  │
-│       │               │                           │ Tō no Chūjō at length withdrew, he remembered that he had not given certain             │
-│       │               │                           │ instructions to one of the Princess’s ladies, and stealing back into the room he        │
-│       │               │                           │ delivered his message as quietly as possible and was on his way out of the room again,  │
-│       │               │                           │ when he caught the sound of his own name. A group of ancient gentlewomen at the far end │
-│       │               │                           │ of the apartment had not noticed his return and their whispering had gone on            │
-│       │               │                           │ uninterrupted. He stood still and, listening intently, heard the words: “               │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 44 │ “I am afraid your servants must think it very strange. I know I am not so competent as  │
-│       │               │                           │ my father and cannot look after you as he did; but we have always seen a great deal of  │
-│       │               │                           │ one another and, I hope, always shall. Look back over all that time, and I do not think │
-│       │               │                           │ you will be able to recall one occasion upon which there has been any sort of breach or │
-│       │               │                           │ misunderstanding between us. It never occurred to me as possible that I should ever     │
-│       │               │                           │ come here with the express purpose of scolding you, least of all about an affair of     │
-│       │               │                           │ this particular sort; but that is why I am here.⁠ ⁠… The old princess opened her eyes     │
-│       │               │                           │ very wide and, under all the powder and paint that she had hurriedly applied when she   │
-│       │               │                           │ heard of his coming, she visibly changed colour. “                                      │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 74 │ “Why should I go to Court if I do not choose to? As a matter of fact, it is very        │
-│       │               │                           │ unpleasant to be only in the Sixth Rank. People notice it and make remarks. I know it   │
-│       │               │                           │ is only for the present; but all the same I had rather stay at home. I am sure that if  │
-│       │               │                           │ my grandfather were alive, he would never allow me to be treated like this. One would   │
-│       │               │                           │ think my father might do something about it; but he does not seem to care what becomes  │
-│       │               │                           │ of me. I saw little enough of him before; but now he has put me to live right away in   │
-│       │               │                           │ the new eastern wing, and never comes near me at all. The only person who takes any     │
-│       │               │                           │ trouble about me is this “                                                              │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ t-017 │ Manual Review │ chapter-21.xhtml          │ Ending punctuation inside formatting like bold, small caps, or italics. Hint: Ending    │
 │       │               │                           │ punctuation is only allowed within formatting if the phrase is an independent clause.   │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 78 │ <i epub:type="se:name.music.song">Was ever such a day!</i>                              │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-041 │ Error         │ chapter-21.xhtml          │ Illegal space before punctuation.                                                       │
+│ t-020 │ Manual Review │ chapter-21.xhtml          │ Endnote link inside punctuation. Hint: Endnote links must be outside of punctuation,    │
+│       │               │                           │ including quotation marks.                                                              │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 39 │ > ; and there                                                                           │
+│       │               │                   Line 39 │ <a href="endnotes.xhtml#note-371" id="noteref-371" epub:type="noteref">                 │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 89 │ > ; in front                                                                            │
+│       │               │                   Line 89 │ <a href="endnotes.xhtml#note-389" id="noteref-389" epub:type="noteref">                 │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ t-064 │ Manual Review │ chapter-21.xhtml          │ Title not correctly titlecased. Hint: Non-English titles should have an @xml:lang       │
 │       │               │                           │ attribute as they have different titlecasing rules.                                     │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 78 │ <i epub:type="se:name.music.song">Was ever such a day!</i>                              │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ y-019 │ Manual Review │ chapter-21.xhtml          │ Possible typo: ” without opening “.                                                     │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 74 │  he could not deny. But it did not seem to interest him very much. “I don’t know why    │
-│       │               │                           │ you have ordered all these clothes,” he said at last; “I have no intention of going to  │
-│       │               │                           │ Court at all on New Year’s day. Why did you suppose I meant to?” “What a way to talk!”  │
-│       │               │                           │ she said in bitter disappointment. “One would think you were already an old gentleman   │
-│       │               │                           │ hardly able to drag yourself about!” “One can have the feeling that one’s life is over, │
-│       │               │                           │ without being old,” he muttered, his eyes filling with tears. She knew quite well what  │
-│       │               │                           │ was on his mind, and felt very sorry for him. But she thought it better not to discuss  │
-│       │               │                           │ the matter and said gently: “A man ought to bear himself with pride even if he knows    │
-│       │               │                           │ that he deserves a higher rank than that which for the moment has been accorded to him. │
-│       │               │                           │ You must not let it depress you so much. Why do you go about looking so wretched        │
-│       │               │                           │ nowadays? It really becomes quite insufferable.” “I don’t know what you are talking     │
-│       │               │                           │ about,” answered Yūgiri. “Why should I go to Court if I do not choose to? As a matter   │
-│       │               │                           │ of fact, it is very unpleasant to be only in the Sixth Rank. People notice it and make  │
-│       │               │                           │ remarks. I know it is only for the present; but all the same I had rather stay at home. │
-│       │               │                           │ I am sure that if my grandfather were alive, he would never allow me to be treated like │
-│       │               │                           │ this. One would think my father might do something about it; but he does not seem to    │
-│       │               │                           │ care what becomes of me. I saw little enough of him before; but now he has put me to    │
-│       │               │                           │ live right away in the new eastern wing, and never comes near me at all. The only       │
-│       │               │                           │ person who takes any trouble about me is this “Falling Flowers” whom he keeps there.⁠ ⁠…” │
-│       │               │                           │ “Poor child,” said Princess Ōmiya, “it is a terrible misfortune to have no mother, in   │
-│       │               │                           │ whatever rank of life one may be. But before long you will be old enough to go out into │
-│       │               │                           │ the world and shift for yourself. Then people will soon learn to respect you. Meanwhile │
-│       │               │                           │ you must try to be patient and not take these things so much to heart. Your grandfather │
-│       │               │                           │ would indeed have done more for you if he were here. For though your father holds the   │
-│       │               │                           │ same position, he does not seem to have the same influence over people as your poor     │
-│       │               │                           │ grandfather did. They still tell me that your uncle Tō no Chūjō is a man of very        │
-│       │               │                           │ remarkable talents, and I used to think so myself. But I have noticed a change in him   │
-│       │               │                           │ lately, and it becomes greater every day. However, things must indeed be in a bad way   │
-│       │               │                           │ if a young boy like you, with all his life before him, can talk so gloomily about the   │
-│       │               │                           │ future.⁠ ⁠…”                                                                              │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-003 │ Manual Review │ chapter-22.xhtml          │ “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p>        │
-│       │               │                           │ elements, it’s correct grammar to omit closing ” until the last <p> of dialog.          │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 84 │ “I see now how splendidly you would have served for the same purpose. It was silly of   │
-│       │               │                           │ me not to think of it; but, somehow or other, I preferred to keep you all to myself.    │
-│       │               │                           │ She flushed slightly as he said this, looking younger and more charming than ever.      │
-│       │               │                           │ Sending for his ink-stone Genji now wrote on a practising-slip the poem: “              │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ y-019 │ Manual Review │ chapter-22.xhtml          │ Possible typo: ” without opening “.                                                     │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
@@ -446,7 +276,7 @@
 │       │               │                           │ to the more unprincipled among your friends. It is monstrous!” “If only I had thought   │
 │       │               │                           │ of it in time,” he laughed, “I see now how splendidly you would have served for the     │
 │       │               │                           │ same purpose. It was silly of me not to think of it; but, somehow or other, I preferred │
-│       │               │                           │ to keep you all to myself. She flushed slightly as he said this, looking younger and    │
+│       │               │                           │ to keep you all to myself.” She flushed slightly as he said this, looking younger and   │
 │       │               │                           │ more charming than ever. Sending for his ink-stone Genji now wrote on a practising-slip │
 │       │               │                           │ the poem: “Save that both she and I have common cause to mourn, my own is she no more   │
 │       │               │                           │ than a false lock worn upon an aged head.”                                              │
@@ -507,6 +337,10 @@
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ x-013 │ Error         │ chapter-23.xhtml          │ CSS class found in XHTML, but not any CSS file.                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│       │               │                   Line 20 │ <div class="stanza">                                                                    │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│ x-013 │ Error         │ chapter-23.xhtml          │ CSS class found in XHTML, but not any CSS file.                                         │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 21 │ <div class="indent0 verse">                                                             │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ x-013 │ Error         │ chapter-23.xhtml          │ CSS class found in XHTML, but not any CSS file.                                         │
@@ -531,71 +365,9 @@
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 19 │ <i epub:type="se:name.music">Was ever such a day?</i>                                   │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-003 │ Manual Review │ chapter-25.xhtml          │ “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p>        │
-│       │               │                           │ elements, it’s correct grammar to omit closing ” until the last <p> of dialog.          │
+│ y-022 │ Manual Review │ chapter-25.xhtml          │ Possible typo: Consecutive quotations without intervening text, e.g. “…” “…”.           │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 33 │ “Perhaps, she said, “                                                                   │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 36 │ “The outward forms of this art will not of course be everywhere the same. At the Court  │
-│       │               │                           │ of China and in other foreign lands both the genius of the writers and their actual     │
-│       │               │                           │ methods of composition are necessarily very different from ours; and even here in Japan │
-│       │               │                           │ the art of story-telling has in course of time undergone great changes. There will,     │
-│       │               │                           │ too, always be a distinction between the lighter and the more serious forms of fiction.⁠ │
-│       │               │                           │ ⁠… Well, I have said enough to show that when at the beginning of our conversation I     │
-│       │               │                           │ spoke of romances as though they were mere frivolous fabrications, I was only teasing   │
-│       │               │                           │ you. Some people have taken exception on moral grounds to an art in which the perfect   │
-│       │               │                           │ and imperfect are set side by side. But even in the discourses which Buddha in his      │
-│       │               │                           │ bounty allowed to be recorded, certain passages contain what the learned call Upāya or  │
-│       │               │                           │ “                                                                                       │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 32 │ “I sometimes think that young ladies exist for no other purpose than to provide         │
-│       │               │                           │ purveyors of the absurd and improbable with a market for their wares. I am sure that    │
-│       │               │                           │ the book you are now so intent upon is full of the wildest nonsense. Yet knowing this   │
-│       │               │                           │ all the time, you are completely captivated by its extravagances and follow them with   │
-│       │               │                           │ the utmost excitement: why, here you are on this hot day, so hard at work that, though  │
-│       │               │                           │ I am sure you have not the least idea of it, your hair is in the most extraordinary     │
-│       │               │                           │ tangle.⁠ ⁠… But there; I know quite well that these old tales are indispensable during    │
-│       │               │                           │ such weather as this. How else would you all manage to get through the day? Now for a   │
-│       │               │                           │ confession. I too have lately been studying these books and have, I must tell you, been │
-│       │               │                           │ amazed by the delight which they have given me. There is, it seems, an art of so        │
-│       │               │                           │ fitting each part of the narrative into the next that, though all is mere invention,    │
-│       │               │                           │ the reader is persuaded that such things might easily have happened and is as deeply    │
-│       │               │                           │ moved as though they were actually going on around him. We may know with one part of    │
-│       │               │                           │ our minds that every incident has been invented for the express purpose of impressing   │
-│       │               │                           │ us; but (if the plot is constructed with the requisite skill) we may all the while in   │
-│       │               │                           │ another part of our minds be burning with indignation at the wrongs endured by some     │
-│       │               │                           │ wholly imaginary princess. Or again we may be persuaded by a writer’s eloquence into    │
-│       │               │                           │ accepting the crudest absurdities, our judgment being as it were dazzled by sheer       │
-│       │               │                           │ splendour of language.</p>                                                              │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-051 │ Manual Review │ chapter-25.xhtml          │ Dialog in <p> that continues to the next <p>, but the next <p> doesn’t begin with “.    │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 32 │ <p>One day Genji, going the round with a number of romances which he had promised to    │
-│       │               │                           │ lend, came to Tamakatsura’s room and found her, as usual, hardly able to lift her eyes  │
-│       │               │                           │ from the book in front of her. “Really, you are incurable,” he said, laughing. “I       │
-│       │               │                           │ sometimes think that young ladies exist for no other purpose than to provide purveyors  │
-│       │               │                           │ of the absurd and improbable with a market for their wares. I am sure that the book you │
-│       │               │                           │ are now so intent upon is full of the wildest nonsense. Yet knowing this all the time,  │
-│       │               │                           │ you are completely captivated by its extravagances and follow them with the utmost      │
-│       │               │                           │ excitement: why, here you are on this hot day, so hard at work that, though I am sure   │
-│       │               │                           │ you have not the least idea of it, your hair is in the most extraordinary tangle.⁠ ⁠… But │
-│       │               │                           │ there; I know quite well that these old tales are indispensable during such weather as  │
-│       │               │                           │ this. How else would you all manage to get through the day? Now for a confession. I too │
-│       │               │                           │ have lately been studying these books and have, I must tell you, been amazed by the     │
-│       │               │                           │ delight which they have given me. There is, it seems, an art of so fitting each part of │
-│       │               │                           │ the narrative into the next that, though all is mere invention, the reader is persuaded │
-│       │               │                           │ that such things might easily have happened and is as deeply moved as though they were  │
-│       │               │                           │ actually going on around him. We may know with one part of our minds that every         │
-│       │               │                           │ incident has been invented for the express purpose of impressing us; but (if the plot   │
-│       │               │                           │ is constructed with the requisite skill) we may all the while in another part of our    │
-│       │               │                           │ minds be burning with indignation at the wrongs endured by some wholly imaginary        │
-│       │               │                           │ princess. Or again we may be persuaded by a writer’s eloquence into accepting the       │
-│       │               │                           │ crudest absurdities, our judgment being as it were dazzled by sheer splendour of        │
-│       │               │                           │ language.</p>                                                                           │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ y-019 │ Manual Review │ chapter-25.xhtml          │ Possible typo: ” without opening “.                                                     │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 33 │ I have lately sometimes stopped and listened to one of our young people reading out     │
+│       │               │                   Line 33 │ <p>“I have lately sometimes stopped and listened to one of our young people reading out │
 │       │               │                           │ loud to her companions and have been amazed at the advances which this art of fiction   │
 │       │               │                           │ is now making. How do you suppose that our new writers come by this talent? It used to  │
 │       │               │                           │ be thought that the authors of successful romances were merely particularly untruthful  │
@@ -603,20 +375,11 @@
 │       │               │                           │ But that is clearly unfair.⁠ ⁠…” “Perhaps, she said, “only people who are themselves much │
 │       │               │                           │ occupied in practising deception have the habit of thus dipping below the surface. I    │
 │       │               │                           │ can assure you that for my part, when I read a story, I always accept it as an account  │
-│       │               │                           │ of something that has really and actually happened.”                                    │
+│       │               │                           │ of something that has really and actually happened.”</p>                                │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ s-060 │ Manual Review │ chapter-26.xhtml          │ Italics on name that requires quotes instead.                                           │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 24 │ <i epub:type="se:name.music.song">Sōfuren</i>                                           │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-003 │ Manual Review │ chapter-26.xhtml          │ “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p>        │
-│       │               │                           │ elements, it’s correct grammar to omit closing ” until the last <p> of dialog.          │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 14 │ “So it is true! thought Genji, wondering whether Tō no Chūjō could have been so misled  │
-│       │               │                           │ as to suppose that it was Yūgao’s child whom he had rediscovered. “                     │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 45 │ “to think that we should have been at close quarters for so long without arranging to   │
-│       │               │                           │ meet. By all means come.⁠ ⁠… And at the side she wrote the poem: “                        │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ t-051 │ Manual Review │ chapter-26.xhtml          │ Dialog in <p> that continues to the next <p>, but the next <p> doesn’t begin with “.    │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
@@ -659,18 +422,15 @@
 │       │               │                           │ combed out her hair, which being, as I have said, unusually fine and abundant, really   │
 │       │               │                           │ looked very nice when she took sufficient trouble about it.                             │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-003 │ Manual Review │ chapter-28.xhtml          │ “ missing matching ”. Hint: When dialog from the same speaker spans multiple <p>        │
-│       │               │                           │ elements, it’s correct grammar to omit closing ” until the last <p> of dialog.          │
+│ t-020 │ Manual Review │ chapter-29.xhtml          │ Endnote link inside punctuation. Hint: Endnote links must be outside of punctuation,    │
+│       │               │                           │ including quotation marks.                                                              │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 28 │ “I remember said Genji, “                                                               │
+│       │               │                   Line 16 │ <a href="endnotes.xhtml#note-499" id="noteref-499" epub:type="noteref">                 │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-041 │ Error         │ chapter-29.xhtml          │ Illegal space before punctuation.                                                       │
+│ t-020 │ Manual Review │ chapter-31.xhtml          │ Endnote link inside punctuation. Hint: Endnote links must be outside of punctuation,    │
+│       │               │                           │ including quotation marks.                                                              │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 16 │ > ; and also                                                                            │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-041 │ Error         │ chapter-31.xhtml          │ Illegal space before punctuation.                                                       │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 38 │ > ; dawn foun                                                                           │
+│       │               │                   Line 38 │ <a href="endnotes.xhtml#note-523" id="noteref-523" epub:type="noteref">                 │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ s-060 │ Manual Review │ chapter-32.xhtml          │ Italics on name that requires quotes instead.                                           │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
@@ -684,13 +444,18 @@
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 21 │ <hr class="invisible">                                                                  │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-041 │ Error         │ chapter-34.xhtml          │ Illegal space before punctuation.                                                       │
+│ t-020 │ Manual Review │ chapter-34.xhtml          │ Endnote link inside punctuation. Hint: Endnote links must be outside of punctuation,    │
+│       │               │                           │ including quotation marks.                                                              │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 82 │ > ; but as so                                                                           │
+│       │               │                   Line 82 │ <a href="endnotes.xhtml#note-589" id="noteref-589" epub:type="noteref">                 │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ x-013 │ Error         │ chapter-34.xhtml          │ CSS class found in XHTML, but not any CSS file.                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 68 │ <div class="poetry-container small90">                                                  │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│ x-013 │ Error         │ chapter-41.xhtml          │ CSS class found in XHTML, but not any CSS file.                                         │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│       │               │                   Line 34 │ <p class="noindent">                                                                    │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ m-036 │ Error         │ colophon.xhtml            │ Variable not replaced with value.                                                       │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
@@ -796,72 +561,49 @@
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ c-008 │ Manual Review │ endnotes.xhtml            │ CSS class only used once. Hint: Craft a selector instead of a single-use class.         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 1268 │ <dfn class="normal">                                                                    │
+│       │               │                 Line 1285 │ <dfn class="normal">                                                                    │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ m-033 │ Manual Review │ endnotes.xhtml            │ endnotes semantic inflection found, but no MARC relator ann (Annotator).                │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-025 │ Error         │ endnotes.xhtml            │ Illegal scare quotes or ending punctuation in title of media. Hint: surrounding         │
-│       │               │                           │ punctuation isn’t a part of a title.                                                    │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                  Line 721 │ <i epub:type="se:name.publication.poem">The Lute Girl’s Song.</i>                       │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-032 │ Error         │ endnotes.xhtml            │ Invalid value for @epub:type attribute.                                                 │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 1286 │ verse                                                                                   │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 1357 │ verse                                                                                   │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-046 │ Manual Review │ endnotes.xhtml            │ <p> element containing only <span> and <br> elements, but its parent doesn’t have the   │
-│       │               │                           │ z3998:poem, z3998:verse, z3998:song, z3998:hymn, or z3998:lyrics semantic. Hint:        │
-│       │               │                           │ Multi-line clauses that aren’t verse don’t require <span>s.                             │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 1287 │ <p>                                                                                     │
-│       │               │                           │         <span>Well may this house grow rich and thrive⁠—</span>                          │
-│       │               │                           │         <br/>                                                                           │
-│       │               │                           │         <span>Oh, the saki-grass, the saki-grass so sweet⁠—</span>                       │
-│       │               │                           │         <br/>                                                                           │
-│       │               │                           │         <span>Of the saki-grass, three leaves, four leaves, so trim</span>              │
-│       │               │                           │         <br/>                                                                           │
-│       │               │                           │         <span>Are the walls of this house made.</span>                                  │
-│       │               │                           │ </p>                                                                                    │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 1358 │ <p>                                                                                     │
-│       │               │                           │         <span>“With a thread of green from the willow-tree⁠—Ohé!</span>                  │
-│       │               │                           │         <br/>                                                                           │
-│       │               │                           │         <span>The nightingale has stitched himself a hat⁠—Ohé!</span>                    │
-│       │               │                           │         <br/>                                                                           │
-│       │               │                           │         <span>A hat of plum-blossom, they say⁠—Ohé!</span>                               │
-│       │               │                           │ </p>                                                                                    │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-056 │ Error         │ endnotes.xhtml            │ Last <p> child of endnote missing backlink.                                             │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 1285 │ <li id="note-424">                                                                      │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 1356 │ <li id="note-444">                                                                      │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ s-060 │ Manual Review │ endnotes.xhtml            │ Italics on name that requires quotes instead.                                           │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 1432 │ <i epub:type="se:name.publication.short-story">Room Below Stairs</i>                    │
+│       │               │                 Line 1451 │ <i epub:type="se:name.publication.short-story">Room Below Stairs</i>                    │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 2022 │ <i epub:type="se:name.music.song">Woodman’s Song</i>                                    │
+│       │               │                 Line 2041 │ <i epub:type="se:name.music.song">Woodman’s Song</i>                                    │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ s-064 │ Manual Review │ endnotes.xhtml            │ Endnote citation not wrapped in <cite>. Hint: Em dashes go within <cite> and it are     │
 │       │               │                           │ preceded by exactly one space.                                                          │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 2048 │ <p>“Would that my sleeve were wide enough to cover the spaces of the sky; then should   │
+│       │               │                 Line 2067 │ <p>“Would that my sleeve were wide enough to cover the spaces of the sky; then should   │
 │       │               │                           │ the wind no longer at his pleasure scatter the flowers in Spring.”⁠—Anon. <a             │
 │       │               │                           │ href="chapter-41.xhtml#noteref-663" epub:type="backlink">↩</a></p>                      │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│ s-091 │ Error         │ endnotes.xhtml            │ <span> not followed by <br/> in poetry.                                                 │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│       │               │                  Line 440 │ <span>                                                                                  │
+│       │               │                           │         <q>Your waist was slender as the willow-trees that grow at Wu-ch‘ang.</q>       │
+│       │               │                           │ </span>                                                                                 │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│       │               │                  Line 443 │ <span>                                                                                  │
+│       │               │                           │         <q>My finding you and losing you were both like a dream;</q>                    │
+│       │               │                           │ </span>                                                                                 │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ s-102 │ Error         │ endnotes.xhtml            │ @lang attribute detected. Hint: Use @xml:lang instead.                                  │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                  Line 979 │ <span lang="el">                                                                        │
+│       │               │                  Line 996 │ <span lang="el">                                                                        │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 1998 │ <i lang="fr" epub:type="se:name.publication.book">                                      │
+│       │               │                 Line 2017 │ <i lang="fr" epub:type="se:name.publication.book">                                      │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-017 │ Manual Review │ endnotes.xhtml            │ Ending punctuation inside formatting like bold, small caps, or italics. Hint: Ending    │
-│       │               │                           │ punctuation is only allowed within formatting if the phrase is an independent clause.   │
+│ t-001 │ Error         │ endnotes.xhtml            │ Illegal double spacing. Hint: Sentences should be single-spaced. Spaces might include   │
+│       │               │                           │ Unicode hair spaces and no-break spaces.                                                │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                  Line 721 │ <i epub:type="se:name.publication.poem">The Lute Girl’s Song.</i>                       │
+│       │               │                 Line 1302 │                                                                                         │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│       │               │                 Line 1314 │                                                                                         │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│       │               │                 Line 1374 │                                                                                         │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│       │               │                 Line 1384 │                                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ t-027 │ Manual Review │ endnotes.xhtml            │ Endnote backlink not preceded by exactly one space.                                     │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
@@ -887,13 +629,19 @@
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 61 │ <a href="chapter-1.xhtml#noteref-17" epub:type="backlink">↩</a>                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│       │               │                  Line 433 │ <a href="chapter-9.xhtml#noteref-141" epub:type="backlink">↩</a>                        │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│       │               │                 Line 1314 │ <a href="chapter-23.xhtml#noteref-424" epub:type="backlink">↩</a>                       │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│       │               │                 Line 1384 │ <a href="chapter-24.xhtml#noteref-444" epub:type="backlink">↩</a>                       │
+├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ t-028 │ Manual Review │ endnotes.xhtml            │ Possible mis-curled quotation mark.                                                     │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                  Line 343 │ ch“                                                                                     │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                  Line 433 │ ch“                                                                                     │
+│       │               │                  Line 441 │ ch‘                                                                                     │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                  Line 568 │ Ch“                                                                                     │
+│       │               │                  Line 585 │ Ch“                                                                                     │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ t-057 │ Manual Review │ endnotes.xhtml            │ <p> starting with lowercase letter. Hint: <p> that continues text after a <blockquote>  │
 │       │               │                           │ requires the continued class; and use <br/> to split one clause over many lines.        │
@@ -911,13 +659,9 @@
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 64 │ <i epub:type="se:name.publication.book">Makura no Sōshi</i>                             │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 1998 │ <i lang="fr" epub:type="se:name.publication.book">Cinq Cent Contes et Apologues</i>     │
+│       │               │                 Line 2017 │ <i lang="fr" epub:type="se:name.publication.book">Cinq Cent Contes et Apologues</i>     │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 2028 │ <i epub:type="se:name.publication.book">The Ranryō-o</i>                                │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ x-011 │ Error         │ endnotes.xhtml            │ Illegal underscore in attribute. Hint: Use dashes instead of underscores.               │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                  Line 433 │ <div class="small_92 stanza">                                                           │
+│       │               │                 Line 2047 │ <i epub:type="se:name.publication.book">The Ranryō-o</i>                                │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ x-013 │ Error         │ endnotes.xhtml            │ CSS class found in XHTML, but not any CSS file.                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
@@ -929,7 +673,7 @@
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ x-013 │ Error         │ endnotes.xhtml            │ CSS class found in XHTML, but not any CSS file.                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                 Line 1268 │ <dfn class="normal">                                                                    │
+│       │               │                 Line 1285 │ <dfn class="normal">                                                                    │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ x-018 │ Error         │ endnotes.xhtml            │ Unused @id attribute.                                                                   │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
@@ -951,40 +695,8 @@
 │ m-030 │ Manual Review │ family-tree-1.xhtml       │ introduction semantic inflection found, but no MARC relator win (Writer of              │
 │       │               │                           │ introduction).                                                                          │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-022 │ Error         │ family-tree-1.xhtml       │ SVG <title> element doesn’t match its <img> @alt attribute text.                        │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 12 │ <img alt="Genealogical graph of the Emperor’s siblings, the Minister of the Right’s     │
-│       │               │                           │ family, a former emperor’s family, and Iyo no Kami’s family"                            │
-│       │               │                           │ src="../images/illustration-1.svg" epub:type="se:image.color-depth.black-on-transparent │
-│       │               │                           │ z3998:illustration"/>                                                                   │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-026 │ Error         │ family-tree-1.xhtml       │ @alt attribute doesn’t end with punctuation. Hint: @alt attributes must be composed of  │
-│       │               │                           │ complete sentences ending in appropriate punctuation.                                   │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 12 │ <img alt="Genealogical graph of the Emperor’s siblings, the Minister of the Right’s     │
-│       │               │                           │ family, a former emperor’s family, and Iyo no Kami’s family"                            │
-│       │               │                           │ src="../images/illustration-1.svg" epub:type="se:image.color-depth.black-on-transparent │
-│       │               │                           │ z3998:illustration">                                                                    │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ m-030 │ Manual Review │ family-tree-2.xhtml       │ introduction semantic inflection found, but no MARC relator win (Writer of              │
 │       │               │                           │ introduction).                                                                          │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-022 │ Error         │ family-tree-2.xhtml       │ SVG <title> element doesn’t match its <img> @alt attribute text.                        │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 12 │ <img alt="Genealogical graph of the Old Emperor’s siblings, the Minister of the Right’s │
-│       │               │                           │ family, and a former emperor’s family" src="../images/illustration-2.svg"               │
-│       │               │                           │ epub:type="se:image.color-depth.black-on-transparent z3998:illustration"/>              │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-036 │ Manual Review │ family-tree-2.xhtml       │ No frontmatter semantic inflection for what looks like a frontmatter file.              │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                    Line 9 │ <section id="family-tree-2" epub:type="introduction">                                   │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-026 │ Error         │ family-tree-2.xhtml       │ @alt attribute doesn’t end with punctuation. Hint: @alt attributes must be composed of  │
-│       │               │                           │ complete sentences ending in appropriate punctuation.                                   │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 12 │ <img alt="Genealogical graph of the Old Emperor’s siblings, the Minister of the Right’s │
-│       │               │                           │ family, and a former emperor’s family" src="../images/illustration-2.svg"               │
-│       │               │                           │ epub:type="se:image.color-depth.black-on-transparent z3998:illustration">               │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ x-014 │ Error         │ illustration-1.svg        │ Illegal @id attribute.                                                                  │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
@@ -1012,12 +724,6 @@
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ m-030 │ Manual Review │ introduction-1.xhtml      │ introduction semantic inflection found, but no MARC relator win (Writer of              │
 │       │               │                           │ introduction).                                                                          │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-032 │ Error         │ introduction-1.xhtml      │ Invalid value for @epub:type attribute.                                                 │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 60 │ se:name.publication.chapter                                                             │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 68 │ se:name.publication.chapter                                                             │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ t-007 │ Manual Review │ introduction-1.xhtml      │ Possessive ’s within name italics. Hint: If the name in italics is doing the            │
 │       │               │                           │ possessing, ’s goes outside italics.                                                    │
@@ -1052,16 +758,12 @@
 │ m-030 │ Manual Review │ introduction-2.xhtml      │ introduction semantic inflection found, but no MARC relator win (Writer of              │
 │       │               │                           │ introduction).                                                                          │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ s-023 │ Manual Review │ introduction-2.xhtml      │ Title not correctly titlecased.                                                         │
+│ t-020 │ Manual Review │ introduction-2.xhtml      │ Endnote link inside punctuation. Hint: Endnote links must be outside of punctuation,    │
+│       │               │                           │ including quotation marks.                                                              │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 53 │ Found: On the Time-scheme in Genji.                                                     │
-│       │               │                           │ Expected: On the Time-Scheme in Genji.                                                  │
+│       │               │                   Line 14 │ <a href="endnotes.xhtml#note-675" id="noteref-675" epub:type="noteref">                 │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ t-041 │ Error         │ introduction-2.xhtml      │ Illegal space before punctuation.                                                       │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 14 │ > : “When my                                                                            │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 16 │ > : “The Empr                                                                           │
+│       │               │                   Line 16 │ <a href="endnotes.xhtml#note-677" id="noteref-677" epub:type="noteref">                 │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ t-051 │ Manual Review │ introduction-2.xhtml      │ Dialog in <p> that continues to the next <p>, but the next <p> doesn’t begin with “.    │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
@@ -1085,7 +787,7 @@
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 48 │ <h3 epub:type="title">On Genji’s Household.</h3>                                        │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 53 │ <h3 epub:type="title">On the Time-scheme in Genji.</h3>                                 │
+│       │               │                   Line 53 │ <h3 epub:type="title">On the Time-Scheme in Genji.</h3>                                 │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ y-019 │ Manual Review │ introduction-2.xhtml      │ Possible typo: ” without opening “.                                                     │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
@@ -1102,12 +804,6 @@
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 23 │ figcaption p + p                                                                        │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 37 │ [epub|type~="z3998:poem"] p                                                             │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 44 │ [epub|type~="z3998:poem"] p > span                                                      │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│       │               │                   Line 52 │ [epub|type~="z3998:poem"] p > span + br                                                 │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 58 │ [epub|type~="z3998:poem"] p + p                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │       │               │                   Line 59 │ [epub|type~="z3998:song"] p + p                                                         │
@@ -1120,6 +816,4 @@
 │       │               │                           │ (Photographer).                                                                         │
 ├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
 │ m-031 │ Manual Review │ preface.xhtml             │ preface semantic inflection found, but no MARC relator wpr (Writer of preface).         │
-├───────┼───────────────┼───────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
-│ m-084 │ Error         │ production-notes.md       │ Empty file. Hint: Empty files should be deleted.                                        │
 └───────┴───────────────┴───────────────────────────┴─────────────────────────────────────────────────────────────────────────────────────────┘
